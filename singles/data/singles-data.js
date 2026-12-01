@@ -2026,6 +2026,157 @@
       ],
       "copyright_notice": "© 2026 The Shady River Bard / Shady River Homestead LLC. All rights reserved."
 }
+,
+
+    // =========================================================================
+    // SINGLE 08: GRACE'S LAST WALK AT KILMAINHAM
+    // Permalink: https://theshadyriverbard.com/singles/graces-last-walk-at-kilmainham/
+    // =========================================================================
+    {
+      "id": "graces-last-walk-at-kilmainham",
+      "slug": "graces-last-walk-at-kilmainham",
+      "permalink": "https://theshadyriverbard.com/singles/graces-last-walk-at-kilmainham/",
+      "relative_url": "graces-last-walk-at-kilmainham/",
+      "number": 8,
+      "number_padded": "08",
+      "badge": "STANDALONE SINGLE 08 // INTERNATIONAL SINGLES VOL. 1 • KILMAINHAM GAOL (MAY 3–4, 1916)",
+      "card_badge": "Single #08 • Out Now",
+      "key_tempo_badge": "Key of A Minor // 66 BPM Irish Celtic Folk-Rock Duet",
+      "key": "A Minor",
+      "bpm": 66,
+      "duration": "05:58",
+      "release_year": 2026,
+      "release_date_display": "December 1, 2026 (12/01/2026)",
+      "release_status": "Official Audio & Music Video Out Now",
+      "hasHistoryBook": true,
+      "historyBookTitle": "The Kilmainham Gaol & Grafton Street Historical Codex (1913–1955)",
+      "title": "Grace's Last Walk at Kilmainham",
+      "title_accent_split": [
+            "Grace's Last Walk",
+            "at Kilmainham"
+      ],
+      "subtitle": "May 3–4, 1916 (Grafton Street & Kilmainham Gaol, Dublin to 1923 & 1955): Five Hours Waiting in the Rain, A Soldier's Tallow Candle at Midnight, Fifteen Guards Counting Ten Minutes on a Pocket Watch, and Thirty-Nine Winters Faithful",
+      "location": "Grafton Street (Dublin) • Kilmainham Gaol Victorian Chapel • East Wing Condemned Cell • Stonebreakers' Yard • Glasnevin Cemetery",
+      "genre": "Cinematic Irish Celtic Folk-Rock Duet (Uilleann Pipes, Low D Whistle, Weeping Fiddle, Cello, Bodhrán & Overdriven Electric Guitar)",
+      "thesis": "On the rainy afternoon of May 3, 1916—hours after British firing squads executed her brother-in-law Thomas MacDonagh—twenty-eight-year-old Slade-trained Dublin artist Grace Evelyn Gifford walked into a Grafton Street jeweler under martial law and bought a plain gold wedding band for her condemned fiancé, mystic poet and Easter Rising signatory Joseph Mary Plunkett. Arriving at Kilmainham Gaol at 6:00 PM, Grace waited five and a half freezing hours until 11:30 PM, when soldiers holding flickering tallow candles and fixed bayonets led her into the pitch-dark prison chapel. Weak from emergency tuberculosis throat surgery and wrapped in white surgical neck linen, Joseph had his iron handcuffs unlocked solely for Father Eugene McCarthy to read the vows before guards separated them without a single private word. Awakened at 2:00 AM inside Joseph's narrow 8×10-foot stone cell packed with fifteen armed soldiers while an officer held an open pocket watch and announced 'Ten minutes,' Grace walked out to become a bride and dawn widow in a single night—returning to Kilmainham Gaol as a Republican prisoner herself in 1923 to paint the Mother and Child onto her cell plaster, and wearing her Grafton Street gold ring across thirty-nine winters until 1955.",
+      "thesis_attribution": "— Historical & Moral Thesis • Single #03 of International Singles Volume 1 • Anchored in Grace Gifford's Sworn 1949 Eyewitness Testimony (BMH W.S. 395)",
+      "dedication": "Dedicated to the enduring memory of Grace Evelyn Gifford Plunkett (1888–1955) and Joseph Mary Plunkett (1887–1916)—proof that a plain gold ring, a single candle, and an artist's brush outlive every empire.",
+      "telemetry": [
+            {
+                  "label": "Chapel Vigil",
+                  "value": "5.5-Hr Rain Wait",
+                  "color_cls": "text-retinal-400"
+            },
+            {
+                  "label": "2:00 AM Farewell",
+                  "value": "15 Guards • 10 Min",
+                  "color_cls": "text-rose-400"
+            },
+            {
+                  "label": "1923 Return",
+                  "value": "Cell Wall Fresco",
+                  "color_cls": "text-amber-400"
+            },
+            {
+                  "label": "Grafton Gold",
+                  "value": "39 Winters Worn",
+                  "color_cls": "text-emerald-400"
+            }
+      ],
+      "hero_art_caption_label": "Kilmainham Gaol Victorian Chapel • Dublin, May 3, 1916 (11:30 PM)",
+      "hero_art_caption_title": "Grace Gifford, Bandaged Poet Joseph Plunkett, One Tallow Candle & Silent Witness Bran",
+      "media": {
+            "youtubeVideoUrl": "https://youtu.be/_kGbli5nQGg",
+            "spotifyUrl": "[INSERT_SPOTIFY_URL_OR_LEAVE_PENDING]",
+            "appleMusicUrl": "[INSERT_APPLE_MUSIC_URL_OR_LEAVE_PENDING]",
+            "amazonMusicUrl": "[INSERT_AMAZON_MUSIC_URL_OR_LEAVE_PENDING]"
+      },
+      "art_banner": "assets/art/graces-last-walk-at-kilmainham-banner.webp",
+      "art_square": "assets/art/graces-last-walk-at-kilmainham-cover.webp",
+      "art_alt": "Inside the pitch-dark Victorian limestone chapel of Kilmainham Gaol in Dublin at 11:30 PM on May 3, 1916, illuminated solely by a single dripping tallow candle on the dark oak altar rail, 28-year-old Dublin artist Grace Gifford in a rain-damp charcoal wool cloche hat and coat extends her hand as slender gaunt poet Joseph Mary Plunkett—wearing wire-rimmed spectacles, white linen surgical bandages wrapped around his throat, and unlocked iron handcuffs—slides a plain gold Grafton Street wedding band onto her finger while armed 1916 British sentries with fixed bayonets stand behind oxidized emerald-patina prison bars.",
+      "pillar_badges": [
+            "Official Video Out Now",
+            "May 3–4, 1916 (BMH W.S. 395)",
+            "15 Guards & 10-Minute Watch",
+            "1923 Kilmainham Cell Mural",
+            "Interactive History Book"
+      ],
+      "tags": [
+            "KilmainhamGaol",
+            "GraceGifford",
+            "JosephPlunkett",
+            "IrishHistory",
+            "1916EasterRising",
+            "GraftonStreetGold",
+            "StonebreakersYard",
+            "InternationalSinglesVol1"
+      ],
+      "quote": "Ten minutes by a soldier's watch! (Candle in the dark)\nWith bayonets around the chapel rail!\nThey locked your wrists in iron cuffs and led me through Kilmainham Gaol!\nLet empires count the final breath (Ticking toward the dawn)\nNo firing squad can break the vow we made!\nThirty-nine winters on my hand — that Grafton gold will never fade!",
+      "bards_story": [
+            "At 6:00 PM on Wednesday, May 3, 1916, in a Dublin still smelling of cordite and wet brick ash from Easter Week, twenty-eight-year-old Slade-trained illustrator Grace Evelyn Gifford stepped through the fortress gates of Kilmainham Gaol. Tucked inside her rain-damp wool coat pocket was a plain gold wedding band she had bought hours earlier on Grafton Street under British martial law. What makes Grace's true story transcend every political and sectarian boundary of her era is where she began and how she finished: raised in an affluent Rathmines home by a Catholic solicitor father and a staunchly Protestant Unionist mother, she crossed every divide in Dublin to keep her vow to mystic poet and Proclamation signatory Joseph Mary Plunkett—hours after a dawn firing squad in the same prison yard had already executed her brother-in-law, Thomas MacDonagh.",
+            "Kept waiting alone in a freezing prison room for five and a half hours until 11:30 PM, Grace was finally led upstairs into Kilmainham's Victorian chapel where the lights had failed. In pitch darkness broken only by flickering tallow candles held in the hands of armed British soldiers—with twenty fixed bayonets lining the walls and St. James's curate Father Eugene McCarthy whispering the rite—gaunt, twenty-eight-year-old Joseph Plunkett, still wrapped in white surgical neck bandages from emergency tuberculosis throat surgery before Easter Week, had his iron handcuffs unlocked strictly for the exchange of the ring. Forbidden to speak a single private word at the altar rail, the newlyweds had the cuffs clicked shut again and were torn apart into the night.",
+            "Two hours later, around 2:00 AM on Thursday, May 4, military police roused Grace from nearby lodgings on Inchicore Road for their only married farewell inside Joseph's narrow eight-by-ten-foot stone cell. As Grace testified in her unsentimental 1949 sworn Bureau of Military History Witness Statement (Document No. W.S. 395), fifteen armed British soldiers packed the tiny cell while an officer held an open brass pocket watch in his palm and announced coldly: 'Ten minutes.' Walking alone back down that echoing iron-railed gallery into the rain, Grace heard the dawn volley ninety minutes later as Joseph fell in the Stonebreakers' Yard at age twenty-eight.",
+            "Most retellings end at dawn on May 4, 1916—missing the extraordinary thirty-nine-year second act that defines Grace Gifford Plunkett's quiet courage. Seven winters later during the Irish Civil War (February–May 1923), fellow Irishmen arrested and interned Grace without trial inside Kilmainham Gaol itself—walking the exact iron tiers yards from the chapel where she had become bride and widow. Rather than answering grief with bitterness, Grace borrowed pigment inside her cold cell and painted a luminous fresco of the Mother and Child ('The Kilmainham Grace') directly onto the rough prison lime—a sanctuary visitors still stand before today. She wore her plain Grafton Street gold ring faithfully across thirty-nine winters until her death in December 1955, borne to Glasnevin Cemetery with full military honors."
+      ],
+      "musical_direction": {
+            "summary": "Cinematic Irish Celtic Folk-Rock Duet in A Minor at 66 BPM (05:58).",
+            "details": "Anchored directly in Grace's sworn 1949 eyewitness testimony (BMH W.S. 395), the arrangement builds from a hushed, candlelit acoustic chamber opening—bowed cello, fingerpicked acoustic guitar, breathy Irish low D whistle, and weeping fiddle—into a soaring, defiant folk-rock chorus propelled by uilleann pipes, bodhrán pulse, and warm overdriven electric guitar. A clear, haunting Irish-accented female mezzo-soprano (Grace) trades sequential verses with a calm, tender, earnest Irish male baritone (Joseph) before their voices lock in rock harmony across the midnight chapel rail, trading uilleann pipes and electric guitar into her 1923 cell-painting triumph."
+      },
+      "pillars_section": {
+            "badge": "Interactive Framework I // 3-Pillar Historical Matrix",
+            "title": "Grafton Street Gold, The 2:00 AM Pocket Watch & The 1923 Cell Fresco (1916–1955)",
+            "intro": "Every verse of 'Grace's Last Walk at Kilmainham' is grounded in Grace Gifford's sworn 1949 Bureau of Military History Witness Statement (W.S. 395), Kilmainham Gaol archives, and primary 1916–1923 Dublin records—honoring an unbreakable human vow that transcended sectarian and political lines."
+      },
+      "pillars": [
+            {
+                  "number": "I",
+                  "code": "PILLAR I // THE RING & THE UNLIT CHAPEL (MAY 3, 1916)",
+                  "title": "Grafton Street Gold, 5.5 Hours Waiting & One Tallow Candle",
+                  "stat_highlight": "6:00 – 11:30 PM",
+                  "stat_sub": "Plain gold band under martial law • Lights failed in chapel • Handcuffs unlocked strictly for vows",
+                  "icon": "fa-solid fa-ring",
+                  "summary": "Hours after her brother-in-law Thomas MacDonagh fell at dawn, artist Grace Gifford bought a plain gold ring on shell-scarred Grafton Street, waited five and a half freezing hours inside Kilmainham Gaol, and married bandaged poet Joseph Plunkett in pitch darkness.",
+                  "analysis": "Because chapel lighting had failed, armed British soldiers held dripping tallow candles while twenty fixed bayonets lined the walls and St. James's curate Father Eugene McCarthy whispered the rite. Guards unlocked Joseph's cuffs solely to slide the ring onto Grace's finger—forbidding a single private word before locking the iron shut again.",
+                  "lyric_echo": "The chapel lamps had all gone dark / A soldier raised a tallow light / They slipped the cuffs off both my wrists / To make you mine before the night"
+            },
+            {
+                  "number": "II",
+                  "code": "PILLAR II // THE IMPERIAL FOIL (2:00 AM, MAY 4, 1916)",
+                  "title": "Fifteen Soldiers Inside an 8×10-Foot Cell & An Officer's Watch",
+                  "stat_highlight": "15 Guards • 10 Min",
+                  "stat_sub": "Verified verbatim in BMH W.S. 395 • Separate 2:00 AM cell farewell • Dawn volley at ~3:30–4:00 AM",
+                  "icon": "fa-solid fa-stopwatch",
+                  "summary": "Far from being left alone after the altar, Grace was woken at 2:00 AM for one final farewell inside Joseph's narrow condemned cell—crowded with fifteen armed British soldiers while an officer counted down seconds on an open brass pocket watch.",
+                  "analysis": "In her sworn 1949 testimony (W.S. 395), Grace recalled with piercing clarity: 'a man stood there, with his watch in his hand, and said: Ten minutes.' Ninety minutes after she walked down the echoing iron gallery alone, gunfire rang across the wet limestone of the Stonebreakers' Yard, taking Joseph at age twenty-eight.",
+                  "lyric_echo": "With fifteen soldiers round the door / To guard the last goodbye we tell / An officer held out his palm / And called ten minutes on the dial"
+            },
+            {
+                  "number": "III",
+                  "code": "PILLAR III // ARTISTIC DEFIANCE & 39 WINTERS (1923–1955)",
+                  "title": "Prisoner in Her Wedding Gaol, The Cell Mural & Glasnevin Honors",
+                  "stat_highlight": "1923 & 39 Winters",
+                  "stat_sub": "Interned 3 months in Kilmainham • Painted 'Mother and Child' on cell lime • Never took off the ring",
+                  "icon": "fa-solid fa-paintbrush",
+                  "summary": "Seven years after becoming a bride and dawn widow inside Kilmainham Gaol, Grace was arrested during the 1923 Irish Civil War and locked inside the very same fortress—answering confinement by painting the Mother and Child onto her rough cell wall.",
+                  "analysis": "Enduring years of poverty after Joseph's hurried final will lacked witnesses, Grace supported herself with her Slade-trained pen and brush, wore her plain Grafton Street wedding band faithfully for thirty-nine winters until December 13, 1955, and received full military honors at Glasnevin Cemetery.",
+                  "lyric_echo": "Seven winters turned to rain / They locked me in those walls alone! / I took a brush inside my cell / And painted grace upon the stone!"
+            }
+      ],
+      "clean_lyrics_stanzas": [
+            "[Spoken Intro]\nSix in the evening, May the third, nineteen sixteen, at the gates of Kilmainham Gaol in Dublin.\nIn her coat pocket lay a plain gold wedding band bought on Grafton Street under martial law.\nThey gave them a single candle at midnight, fifteen armed guards, and ten minutes by an officer's watch before dawn.",
+            "[Verse 1]\nThe Grafton jeweler closed his case\nAnd asked me who the band was for\nWhile rain ran down the blackened brick\nWhere shells had torn the week before\nAt six o'clock the iron gate\nClosed hard behind my soaked wool hem\nFive hours inside a freezing room\nI waited just to stand by him",
+            "[Verse 2]\nWhite linen wrapped around my throat\nFrom hospital to burning hall\nThey marched me down the iron tier\nBetween the rifles on the wall\nThe chapel lamps had all gone dark\nA soldier raised a tallow light\nThey slipped the cuffs off both my wrists\nTo make you mine before the night",
+            "[Pre-Chorus]\nFather McCarthy read the vows\nNo private word allowed to speak!\nJust warm gold sliding on your hand\nAnd cold steel gleaming near your cheek!",
+            "[Chorus]\nTen minutes by a soldier's watch!\n(Candle in the dark)\nWith bayonets around the chapel rail!\nThey locked your wrists in iron cuffs\nAnd led me through Kilmainham Gaol!\nLet empires count the final breath\n(Ticking toward the dawn)\nNo firing squad can break the vow we made!\nThirty-nine winters on my hand\nThat Grafton gold will never fade!",
+            "[Verse 3]\nAt two o'clock they brought you back\nInside my narrow eight-foot cell\nWith fifteen soldiers round the door\nTo guard the last goodbye we tell\nAn officer held out his palm\nAnd called ten minutes on the dial\nThen down that echoing iron walk\nI left behind your quiet smile!",
+            "[Chorus]\nTen minutes by a soldier's watch!\n(Candle in the dark)\nWith bayonets around the chapel rail!\nThey locked your wrists in iron cuffs\nAnd led me through Kilmainham Gaol!\nLet empires count the final breath\n(Ticking toward the dawn)\nNo firing squad can break the vow we made!\nThirty-nine winters on my hand\nThat Grafton gold will never fade!",
+            "[Bridge]\nSeven winters turned to rain\nThey locked me in those walls alone!\nI took a brush inside my cell\nAnd painted grace upon the stone!\nThe Mother and the Child in light\nAbove the yard where rifles rang\nStill shining on that prison lime\nLong after every jailer sang!",
+            "[Chorus]\nTen minutes by a soldier's watch!\n(Candle in the dark)\nWith bayonets around the chapel rail!\nThey locked your wrists in iron cuffs\nAnd led me through Kilmainham Gaol!\nLet empires count the final breath\n(Ticking toward the dawn)\nNo firing squad can break the vow we made!\nThirty-nine winters on my hand\nThat Grafton gold will never fade!",
+            "[Outro]\nI saw your blood upon the rose\nAlong my last walk home",
+            "[Spoken Outro]\nA man stood there with his watch in his hand, and said: Ten minutes.\nJoseph Plunkett fell at dawn in the Stonebreakers' Yard, age twenty-eight.\nAnd for thirty-nine winters, Grace never took off the ring."
+      ],
+      "copyright_notice": "© 2026 The Shady River Bard / Shady River Homestead LLC. All rights reserved."
+}
   ];
 
   const bySlug = {};
