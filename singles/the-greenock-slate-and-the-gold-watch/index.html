@@ -723,6 +723,17 @@
             <i class="fa-solid fa-link text-retinal-400 text-xs" aria-hidden="true"></i>
             <span>Copy Permanent URL</span>
           </button>
+          <button
+            type="button"
+            onclick="window.openBardNoteModal && window.openBardNoteModal(this.dataset.song, 'Singles Vault', ${single.number})"
+            data-song="${escapeHtml(single.title)}"
+            class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-amber-500/15 hover:bg-amber-500 text-amber-300 hover:text-clydeslate-950 border border-amber-400/50 font-mono text-xs font-bold transition-all shadow focus:outline-none focus:ring-2 focus:ring-amber-400"
+            aria-label="Message the Bard about ${escapeHtml(single.title)}"
+            title="Send an email note directly to the Bard about this song"
+          >
+            <i class="fa-regular fa-envelope text-xs" aria-hidden="true"></i>
+            <span>Message the Bard</span>
+          </button>
         `;
 
         bar.innerHTML = html;
@@ -1063,7 +1074,7 @@
                       title="Drop a note to the bard"
                     >
                       <svg class="bard-note-icon" width="16" height="16" style="width: 16px; height: 16px;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
-                      <span class="bard-note-tooltip">Drop a note to the bard</span>
+                      <span class="bard-note-tooltip">Message the Bard</span>
                     </button>
 
                     <button

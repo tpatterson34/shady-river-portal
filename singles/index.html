@@ -255,6 +255,15 @@
           <i class="fa-solid fa-record-vinyl text-xs" aria-hidden="true"></i>
           <span>Browse Singles (8)</span>
         </a>
+        <button
+          type="button"
+          onclick="window.openBardNoteModal && window.openBardNoteModal('', 'The Singles Vault')"
+          class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-lg bg-amber-500/15 hover:bg-amber-500 text-amber-300 hover:text-clydeslate-950 border border-amber-400/50 font-mono text-xs font-bold transition-all shadow-md"
+          title="Send an email note directly to the Bard"
+        >
+          <i class="fa-regular fa-envelope text-xs" aria-hidden="true"></i>
+          <span>Message the Bard</span>
+        </button>
       </div>
     </div>
   </header>
@@ -518,7 +527,8 @@
                   ${ytId ? `
                     <button
                       type="button"
-                      onclick="openVideoModal('${ytId}', '${escapeHtml(s.title)}')"
+                      data-song="${escapeHtml(s.title)}"
+                      onclick="openVideoModal('${ytId}', this.dataset.song)"
                       class="px-3.5 py-1.5 rounded-lg bg-red-600 hover:bg-red-500 text-white font-mono text-xs font-bold inline-flex items-center gap-1.5 shadow transition-all"
                     >
                       <i class="fa-solid fa-play text-[10px]" aria-hidden="true"></i>
@@ -548,6 +558,17 @@
                   >
                     Card &amp; Lyrics &darr;
                   </a>
+                  <button
+                    type="button"
+                    onclick="window.openBardNoteModal && window.openBardNoteModal(this.dataset.song, 'Singles Vault', ${s.number})"
+                    data-song="${escapeHtml(s.title)}"
+                    class="px-3 py-1.5 rounded-lg bg-amber-500/15 hover:bg-amber-500 text-amber-300 hover:text-clydeslate-950 border border-amber-400/40 font-mono text-xs font-bold inline-flex items-center gap-1.5 transition-colors"
+                    aria-label="Message the Bard about ${escapeHtml(s.title)}"
+                    title="Send an email note directly to the Bard about ${escapeHtml(s.title)}"
+                  >
+                    <i class="fa-regular fa-envelope text-[10px]" aria-hidden="true"></i>
+                    <span>Message the Bard</span>
+                  </button>
                 </div>
 
                 <div class="flex flex-wrap items-center gap-2">
@@ -608,7 +629,8 @@
             videoOverlayCta = `
               <button
                 type="button"
-                onclick="openVideoModal('${ytId}', '${escapeHtml(single.title)}')"
+                data-song="${escapeHtml(single.title)}"
+                        onclick="openVideoModal('${ytId}', this.dataset.song)"
                 class="px-4 py-2 rounded-xl bg-red-600 hover:bg-red-500 text-white font-mono text-xs font-bold flex items-center gap-2 shadow-2xl transition-all hover:scale-105 focus:outline-none focus:ring-2 focus:ring-white"
                 title="Watch Official Video in Accessible Modal Player"
                 aria-label="Watch ${escapeHtml(single.title)} Official Video"
@@ -849,12 +871,12 @@
                         type="button"
                         onclick="window.openBardNoteModal && window.openBardNoteModal(this.dataset.song, 'Singles Vault', ${single.number})"
                         data-song="${escapeHtml(single.title)}"
-                        class="bard-note-btn"
-                        aria-label="Drop a note to the bard about ${escapeHtml(single.title)}"
-                        title="Drop a note to the bard"
+                        class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-amber-500/15 hover:bg-amber-500 text-amber-300 hover:text-clydeslate-950 border border-amber-400/50 text-xs font-mono font-bold transition-colors focus:outline-none focus:ring-2 focus:ring-amber-400"
+                        aria-label="Message the Bard about ${escapeHtml(single.title)}"
+                        title="Send an email note directly to the Bard about this song"
                       >
-                        <svg class="bard-note-icon" width="16" height="16" style="width: 16px; height: 16px;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
-                        <span class="bard-note-tooltip">Drop a note to the bard</span>
+                        <i aria-hidden="true" class="fa-regular fa-envelope"></i>
+                        <span>Message the Bard</span>
                       </button>
 
                       <button
