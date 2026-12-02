@@ -350,7 +350,22 @@
     return false;
   }
 
-  // Universal defense-in-depth: silence any local media element if Cast is actively streaming
+  // Universal defense-in-depth:
+  // 1. Silence any local media element if Cast is actively streaming
+  // 2. Self-heal stalled/errored/stale-cached HTML5 audio streams on first Play click (no force-refresh needed)
+  function resolveR2FallbackUrl(rawSrc) {
+    if (!rawSrc || typeof rawSrc !== 'string') return '';
+    if (rawSrc.includes('stems.theshadyriverbard.com')) return rawSrc;
+    try {
+      const u = new URL(rawSrc, window.location.href);
+      if (u.origin === window.location.origin && /\/assets\/audio\/[^/?#]+\.mp3$/i.test(u.pathname)) {
+        const cleanPath = u.pathname.replace(/^\/+/, '');
+        return `https://stems.theshadyriverbard.com/portal-audio/${cleanPath}`;
+      }
+    } catch (e) {}
+    return '';
+  }
+
   if (typeof window !== 'undefined' && window.HTMLMediaElement && window.HTMLMediaElement.prototype) {
     const origMediaPlay = window.HTMLMediaElement.prototype.play;
     window.HTMLMediaElement.prototype.play = function (...args) {
@@ -361,8 +376,78 @@
         logDebug('Silenced local audio/video play() attempt while Cast is actively streaming');
         return Promise.resolve();
       }
-      return origMediaPlay.apply(this, args);
+
+      const mediaEl = this;
+      const curSrc = mediaEl.currentSrc || mediaEl.src || '';
+
+      // If a stale cached album-data.js handed us a deleted same-origin assets/audio/*.mp3 URL,
+      // transparently upgrade it to the Cloudflare R2 CDN URL before playing.
+      const r2Upgrade = resolveR2FallbackUrl(curSrc);
+      if (r2Upgrade && r2Upgrade !== curSrc) {
+        logDebug('Upgrading stale local audio URL to R2 CDN: ' + r2Upgrade);
+        mediaEl.src = r2Upgrade;
+        mediaEl.load();
+      } else if (curSrc && (mediaEl.error || mediaEl.networkState === 3)) {
+        // Recover cleanly from prior metadata load error / NETWORK_NO_SOURCE / bfcache drop
+        logDebug('Recovering errored/unloaded media element before play(): ' + curSrc);
+        try {
+          mediaEl.src = curSrc;
+          mediaEl.load();
+        } catch (e) {}
+      }
+
+      let playPromise;
+      try {
+        playPromise = origMediaPlay.apply(mediaEl, args);
+      } catch (syncErr) {
+        return Promise.reject(syncErr);
+      }
+
+      if (playPromise && typeof playPromise.catch === 'function') {
+        return playPromise.then((res) => {
+          mediaEl._srbRetriedSrc = null;
+          return res;
+        }).catch((err) => {
+          // Never interfere with user-gesture autoplay rejections or rapid track-switch AbortError
+          if (!err || err.name === 'NotAllowedError' || err.name === 'AbortError') {
+            throw err;
+          }
+          const activeSrc = mediaEl.currentSrc || mediaEl.src || '';
+          if (!activeSrc || mediaEl._srbRetriedSrc === activeSrc) {
+            throw err;
+          }
+          mediaEl._srbRetriedSrc = activeSrc;
+          const retryUrl = resolveR2FallbackUrl(activeSrc) || activeSrc;
+          logDebug(`Retrying media playback after ${err.name || 'error'}: ${retryUrl}`);
+          try {
+            mediaEl.src = retryUrl;
+            mediaEl.load();
+          } catch (e) {}
+          return origMediaPlay.apply(mediaEl, args);
+        });
+      }
+
+      return playPromise;
     };
+
+    // Recover paused audio elements if the page is restored from browser Back/Forward Cache (bfcache)
+    window.addEventListener('pageshow', (event) => {
+      if (!event.persisted) return;
+      const allAudio = new Set([...activeAudioInstances, ...document.querySelectorAll('audio')]);
+      if (window.audio) allAudio.add(window.audio);
+      if (window._appAudio) allAudio.add(window._appAudio);
+      allAudio.forEach((a) => {
+        if (!a || !a.paused) return;
+        const s = a.currentSrc || a.src || '';
+        if (!s) return;
+        const upgraded = resolveR2FallbackUrl(s) || s;
+        if (a.error || a.readyState === 0 || a.networkState === 3 || upgraded !== s) {
+          a._srbRetriedSrc = null;
+          a.src = upgraded;
+          try { a.load(); } catch (e) {}
+        }
+      });
+    });
   }
 
   /**

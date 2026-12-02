@@ -140,6 +140,13 @@
   }
 
   function play() {
+    if (audio.error || audio.networkState === 3) {
+      const curSrc = audio.src || (playlist[currentTrackIdx] && playlist[currentTrackIdx].src);
+      if (curSrc) {
+        audio.src = curSrc;
+        audio.load();
+      }
+    }
     audio.play().then(() => {
       isPlaying = true;
       updateUI();
@@ -276,5 +283,9 @@
     getCurrentIndex: function() { return currentTrackIdx; }
   };
 
-  document.addEventListener('DOMContentLoaded', initPlayer);
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', initPlayer);
+  } else {
+    initPlayer();
+  }
 })();

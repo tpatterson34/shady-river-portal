@@ -561,6 +561,10 @@
     if (status) status.innerText = isUnderlined ? 'On' : 'Off';
   };
 
-  // Run on load
-  document.addEventListener('DOMContentLoaded', init);
+  // Run on load (safe even if DOMContentLoaded already fired)
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', init);
+  } else {
+    init();
+  }
 })();

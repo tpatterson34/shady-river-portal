@@ -194,12 +194,17 @@
     if (isPlaying) {
       audio.pause();
       isPlaying = false;
+      updatePlayIcons();
     } else {
       audio.play().then(() => {
         isPlaying = true;
-      }).catch(err => console.error('Audio playback error:', err));
+        updatePlayIcons();
+      }).catch(err => {
+        console.error('Audio playback error:', err);
+        isPlaying = false;
+        updatePlayIcons();
+      });
     }
-    updatePlayIcons();
   }
 
   function updatePlayIcons() {

@@ -3,7 +3,7 @@
    Reactive Jukebox, Lyrics Studio, Native Audio Engine & Google Cast Controller
    ========================================================================== */
 
-document.addEventListener('DOMContentLoaded', () => {
+const bootAlbumApp = () => {
   const album = window.FORGOTTEN_CROWN_DATA || window.ALBUM_DATA;
   if (!album) {
     console.error('[The Forgotten Crown] Album data is missing!');
@@ -886,4 +886,9 @@ document.addEventListener('DOMContentLoaded', () => {
   initRoadmap();
   renderMatrix();
   loadTrack(0, false);
-});
+};
+if (document.readyState === 'loading') {
+  document.addEventListener('DOMContentLoaded', bootAlbumApp);
+} else {
+  bootAlbumApp();
+}

@@ -1,5 +1,5 @@
 /* The Outer Citadel (A Citizen's Songbook) - Application Engine */
-document.addEventListener('DOMContentLoaded', () => {
+const bootAlbumApp = () => {
   const album = window.ALBUM_DATA;
   if (!album) {
     console.error("ALBUM_DATA is missing!");
@@ -542,4 +542,9 @@ document.addEventListener('DOMContentLoaded', () => {
   renderMatrix();
   renderExhibits();
   loadTrack(0, false);
-});
+};
+if (document.readyState === 'loading') {
+  document.addEventListener('DOMContentLoaded', bootAlbumApp);
+} else {
+  bootAlbumApp();
+}
