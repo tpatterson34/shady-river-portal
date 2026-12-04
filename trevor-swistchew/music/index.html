@@ -350,8 +350,26 @@
               </div>
             </div>
 
-            <!-- Timeline Scrubber & Duration -->
-            <div class="space-y-1.5 pt-1 w-full max-w-full min-w-0">
+            <!-- Official Suno Interactive Player (Primary player for Suno-hosted tracks) -->
+            <div id="deck-embed-container" class="hidden pt-1 w-full max-w-full min-w-0">
+              <p id="embed-player-header" class="text-[11px] font-mono text-stone-400 pb-2 flex items-center justify-between gap-2">
+                <span id="embed-player-status" class="text-amber-400 font-semibold">Official Suno Player</span>
+                <span id="embed-player-subtitle" class="text-stone-500">Interactive Stream</span>
+              </p>
+              <div class="rounded-xl overflow-hidden border border-stone-800 bg-black w-full max-w-full shadow-lg">
+                <iframe 
+                  id="suno-embed-iframe" 
+                  src="about:blank"
+                  title="Suno Interactive Player" 
+                  class="w-full h-40 border-0"
+                  allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+                  loading="lazy"
+                ></iframe>
+              </div>
+            </div>
+
+            <!-- Timeline Scrubber & Duration (Native MP3 tracks only) -->
+            <div id="deck-scrubber-row" class="space-y-1.5 pt-1 w-full max-w-full min-w-0">
               <div class="relative flex items-center w-full max-w-full">
                 <input 
                   type="range" 
@@ -370,22 +388,22 @@
               </div>
             </div>
 
-            <!-- Transport Control Bar: Prev, Play/Pause, Next -->
+            <!-- Transport Control Bar: Prev, (Optional Native Play/Pause), Next -->
             <div class="flex items-center justify-between gap-2 sm:gap-3 pt-1 w-full max-w-full min-w-0">
               
               <!-- Previous Track -->
               <button 
                 type="button" 
                 onclick="prevTrack()"
-                class="flex-1 min-h-[44px] px-2 sm:px-3 py-2.5 rounded-xl bg-stone-900 hover:bg-stone-800 active:scale-95 border border-stone-800 text-stone-300 hover:text-white flex items-center justify-center gap-1.5 sm:gap-2 font-mono text-xs transition-all select-none touch-manipulation cursor-pointer shadow-sm"
+                class="flex-1 min-h-[44px] px-3 py-2.5 rounded-xl bg-stone-900 hover:bg-stone-800 active:scale-95 border border-stone-800 text-stone-300 hover:text-white flex items-center justify-center gap-2 font-mono text-xs transition-all select-none touch-manipulation cursor-pointer shadow-sm"
                 style="touch-action: manipulation;"
                 title="Previous song (Track -1)"
               >
                 <i class="fa-solid fa-backward-step"></i>
-                <span class="hidden sm:inline">Prev</span>
+                <span>Prev Track</span>
               </button>
 
-              <!-- Central Big Play/Pause Button -->
+              <!-- Central Big Play/Pause Button (Shown only for native direct-MP3 tracks) -->
               <button 
                 type="button" 
                 id="deck-play-pause-btn" 
@@ -402,18 +420,18 @@
               <button 
                 type="button" 
                 onclick="nextTrack()"
-                class="flex-1 min-h-[44px] px-2 sm:px-3 py-2.5 rounded-xl bg-stone-900 hover:bg-stone-800 active:scale-95 border border-stone-800 text-stone-300 hover:text-white flex items-center justify-center gap-1.5 sm:gap-2 font-mono text-xs transition-all select-none touch-manipulation cursor-pointer shadow-sm"
+                class="flex-1 min-h-[44px] px-3 py-2.5 rounded-xl bg-stone-900 hover:bg-stone-800 active:scale-95 border border-stone-800 text-stone-300 hover:text-white flex items-center justify-center gap-2 font-mono text-xs transition-all select-none touch-manipulation cursor-pointer shadow-sm"
                 style="touch-action: manipulation;"
                 title="Next song (Track +1)"
               >
-                <span class="hidden sm:inline">Next</span>
+                <span>Next Track</span>
                 <i class="fa-solid fa-forward-step"></i>
               </button>
 
             </div>
 
-            <!-- Volume & Option Bar -->
-            <div class="flex flex-wrap items-center justify-between gap-3 pt-2 border-t border-stone-900 text-xs font-mono text-stone-400 w-full max-w-full min-w-0">
+            <!-- Volume & Option Bar (Native MP3 tracks only) -->
+            <div id="deck-options-row" class="flex flex-wrap items-center justify-between gap-3 pt-2 border-t border-stone-900 text-xs font-mono text-stone-400 w-full max-w-full min-w-0">
               
               <!-- Volume slider -->
               <div class="flex items-center gap-2">
@@ -449,31 +467,13 @@
 
             </div>
 
-            <!-- Optional Collapsible Suno Waveform Embed (Auto-opens for Suno v6 encrypted tracks) -->
-            <div id="deck-embed-container" class="hidden pt-3 border-t border-stone-800/80 w-full max-w-full min-w-0">
-              <p class="text-[11px] font-mono text-stone-400 pb-2 flex items-center justify-between gap-2">
-                <span id="embed-player-status" class="text-amber-400 font-semibold">Official Suno Waveform Player</span>
-                <span id="embed-player-subtitle" class="text-stone-500">Interactive Suno Player</span>
-              </p>
-              <div class="rounded-xl overflow-hidden border border-stone-800 bg-black w-full max-w-full">
-                <iframe 
-                  id="suno-embed-iframe" 
-                  src="about:blank"
-                  title="Suno Waveform Player" 
-                  class="w-full h-40 border-0"
-                  allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
-                  loading="lazy"
-                ></iframe>
-              </div>
-            </div>
-
           </div>
 
           <!-- Bottom Mobile/Desktop Helper Callout -->
           <div class="p-3 rounded-xl bg-stone-950/60 border border-stone-800/80 text-[11px] font-mono text-stone-400 flex items-center justify-between leading-relaxed w-full max-w-full min-w-0">
             <div class="flex items-center gap-2 min-w-0">
               <i class="fa-solid fa-mobile-screen-button text-amber-500 shrink-0"></i>
-              <span class="truncate">Supports background playback on mobile lock screens.</span>
+              <span id="deck-helper-note" class="truncate">Click Play in the Suno player above &bull; Use Prev / Next to browse all 83 tracks.</span>
             </div>
             <a id="direct-suno-aux" href="https://suno.com/song/df2cc4af-b5d8-4004-ab44-ebfba7199d48" target="_blank" rel="noopener noreferrer" class="text-amber-400 hover:underline font-semibold shrink-0 ml-2">
               Suno Page ↗
@@ -17788,7 +17788,8 @@ With confidence and determination.
         dismissAutoplayPrompt();
         openOfficialSunoPlayer(track, 'Official Suno Player — Press Play inside the widget below');
       } else {
-        // Restore normal label when switching back to a native-stream track
+        // Restore full native deck controls when switching to a direct-MP3 track
+        setDeckEmbedMode(false);
         const embedStatus = document.getElementById('embed-player-status');
         const embedSubtitle = document.getElementById('embed-player-subtitle');
         if (embedStatus) embedStatus.textContent = 'Official Suno Waveform Player';
@@ -17849,9 +17850,30 @@ With confidence and determination.
       return Boolean(track.use_suno_embed) || url.includes('cloudfront.net') || url.includes('cdn1.suno.ai');
     }
 
+    function setDeckEmbedMode(embedOnly) {
+      const scrubberRow = document.getElementById('deck-scrubber-row');
+      const playBtn = document.getElementById('deck-play-pause-btn');
+      const optionsRow = document.getElementById('deck-options-row');
+      const streamBadge = document.getElementById('deck-stream-badge');
+      const helperNote = document.getElementById('deck-helper-note');
+      if (scrubberRow) scrubberRow.classList.toggle('hidden', embedOnly);
+      if (playBtn) playBtn.classList.toggle('hidden', embedOnly);
+      if (optionsRow) optionsRow.classList.toggle('hidden', embedOnly);
+      if (bottomPlayer) bottomPlayer.classList.toggle('hidden', embedOnly);
+      if (streamBadge) {
+        streamBadge.textContent = embedOnly ? 'Official Suno Player' : 'In-Page Stream';
+      }
+      if (helperNote) {
+        helperNote.textContent = embedOnly
+          ? 'Click Play in the Suno player above • Use Prev / Next to browse all 83 tracks.'
+          : 'Supports background playback on mobile lock screens.';
+      }
+    }
+
     function openOfficialSunoPlayer(track, statusMsg) {
       if (!track) return;
       isEmbedOpen = true;
+      setDeckEmbedMode(true);
       const container = document.getElementById('deck-embed-container');
       const toggleText = document.getElementById('embed-toggle-text');
       const iframe = document.getElementById('suno-embed-iframe');
@@ -17859,8 +17881,8 @@ With confidence and determination.
       const embedSubtitle = document.getElementById('embed-player-subtitle');
       if (container) container.classList.remove('hidden');
       if (toggleText) toggleText.textContent = 'Hide Waveform';
-      if (embedStatus && statusMsg) embedStatus.textContent = statusMsg;
-      if (embedSubtitle) embedSubtitle.textContent = 'Suno Official Embed';
+      if (embedStatus) embedStatus.textContent = statusMsg || 'Official Suno Player';
+      if (embedSubtitle) embedSubtitle.textContent = 'Press Play below';
       const targetSrc = `https://suno.com/embed/${track.id}`;
       if (iframe && iframe.src !== targetSrc) {
         iframe.src = targetSrc;
@@ -18108,21 +18130,23 @@ With confidence and determination.
       const req = getRequestedTrack();
       if (req) {
         loadTrack(req.track.id, false, req.autoPlay);
+        const params = new URLSearchParams(window.location.search);
+        const hasPlayQuery = Boolean(params.get('play') || params.get('track'));
         const hash = window.location.hash;
-        if (hash === '#chamber-player-stage' || !hash || !hash.match(/track/i)) {
+        if (hasPlayQuery || hash === '#chamber-player-stage' || !hash || !hash.match(/track/i)) {
           setTimeout(() => {
             const stage = document.getElementById('chamber-player-stage');
             if (stage) {
               stage.scrollIntoView({ behavior: 'smooth', block: 'start' });
             }
-          }, 300);
+          }, 250);
         } else {
           setTimeout(() => {
             const card = document.querySelector(`article[data-id="${req.track.id}"]`);
             if (card) {
               card.scrollIntoView({ behavior: 'smooth', block: 'center' });
             }
-          }, 300);
+          }, 250);
         }
       } else if (TRACKS_DATA.length > 0) {
         loadTrack(TRACKS_DATA[0].id, false, false);
