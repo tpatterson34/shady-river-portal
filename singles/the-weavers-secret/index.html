@@ -1067,7 +1067,7 @@
 
         return `
           <!-- LEFT PAGE (VERSO — PAGE ${oddPadded}) -->
-          <div class="lg:col-span-6 codex-page-verso p-6 sm:p-8 lg:p-10 flex flex-col justify-between gap-6 relative">
+          <div onclick="handleCodexPageClick(event, -1)" title="Click left page to turn back" class="lg:col-span-6 codex-page-verso p-6 sm:p-8 lg:p-10 flex flex-col justify-between gap-6 relative cursor-pointer hover:bg-amber-500/[0.03] transition-colors">
             <div class="space-y-5">
               <!-- Folio Header -->
               <div class="flex flex-wrap items-center justify-between gap-2 border-b border-retinal-400/25 pb-3 font-mono text-[11px]">
@@ -1123,7 +1123,7 @@
           </div>
 
           <!-- RIGHT PAGE (RECTO — PAGE ${evenPadded}) -->
-          <div class="lg:col-span-6 codex-page-recto p-6 sm:p-8 lg:p-10 flex flex-col justify-between gap-6 relative">
+          <div onclick="handleCodexPageClick(event, 1)" title="Click right page to turn forward" class="lg:col-span-6 codex-page-recto p-6 sm:p-8 lg:p-10 flex flex-col justify-between gap-6 relative cursor-pointer hover:bg-amber-500/[0.03] transition-colors">
             <div class="space-y-5">
               <!-- Folio Header -->
               <div class="flex flex-wrap items-center justify-between gap-2 border-b border-retinal-400/25 pb-3 font-mono text-[11px]">
@@ -1248,6 +1248,12 @@
 
         renderBookTabsAndDots();
       }
+
+      window.handleCodexPageClick = function(event, delta) {
+        if (window.getSelection && window.getSelection().toString().trim().length > 0) return;
+        if (event.target && event.target.closest('a, button, img, [onclick*="openPlateLightbox"]')) return;
+        turnBookSpread(delta);
+      };
 
       window.turnBookSpread = function(delta) {
         const nextIdx = currentSpreadIndex + delta;

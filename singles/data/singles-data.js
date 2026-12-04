@@ -2177,6 +2177,157 @@
       ],
       "copyright_notice": "© 2026 The Shady River Bard / Shady River Homestead LLC. All rights reserved."
 }
+,
+
+    // =========================================================================
+    // SINGLE 09: THE LINTEL OF FEARN ABBEY
+    // Permalink: https://theshadyriverbard.com/singles/the-lintel-of-fearn-abbey/
+    // =========================================================================
+    {
+      "id": "the-lintel-of-fearn-abbey",
+      "slug": "the-lintel-of-fearn-abbey",
+      "permalink": "https://theshadyriverbard.com/singles/the-lintel-of-fearn-abbey/",
+      "relative_url": "the-lintel-of-fearn-abbey/",
+      "number": 9,
+      "number_padded": "09",
+      "badge": "STANDALONE SINGLE 09 // OCT 10, 1742 FEARN ABBEY & AM MINISTEAR LÀIDIR",
+      "card_badge": "Single #09 • Premiering Soon",
+      "key_tempo_badge": "Key of G Major // 72 BPM Scottish Folk-Rock Duet",
+      "key": "G Major",
+      "bpm": 72,
+      "duration": "05:54",
+      "release_year": 2026,
+      "release_date_display": "Premiering Soon",
+      "release_status": "Music Video Premiering Soon",
+      "hasHistoryBook": true,
+      "historyBookTitle": "The Fearn Abbey & Lochbroom Interactive Historical Chronicle (1238–1772)",
+      "title": "The Lintel of Fearn Abbey",
+      "title_accent_split": [
+            "The Lintel of",
+            "Fearn Abbey"
+      ],
+      "subtitle": "October 10, 1742 (Fearn Abbey, Easter Ross) to Autumn 1746 (Lochbroom & Tilbury, London): Lightning Through Five Centuries of Stone, Oak Pew Canopies, Rev. James Robertson ('Am Ministear Làidir'), and Five Hundred Miles to Save His Flock",
+      "location": "Fearn Abbey (Easter Ross) • Clachan Lochbroom (Wester Ross) • Culloden Moor • Tilbury Prison Hulks & London",
+      "genre": "Cinematic Scottish Celtic Folk-Rock Duet (Highland Smallpipes, Low D Whistle, Highland Fiddle, Bodhrán, Bowed Cello & Acoustic/Electric Guitar)",
+      "thesis": "On Sunday, October 10, 1742, lightning split the five-hundred-year-old stone-flagged roof of Fearn Abbey ('The Lamp of the North') in Easter Ross mid-sermon, killing between 36 and 50 parishioners while sparing the Gaelic-speaking folk waiting outdoors in the kirkyard. Visiting his former mentor Rev. Donald Ross that day, broad-shouldered Highland preacher James Robertson—remembered across Ross-shire as Am Ministear Làidir ('The Strong Minister')—stepped beneath the collapsing eastern doorway lintel to hold the stone open until the living escaped. Four years later, after Culloden left defiant young Lochbroom rebels who had marched against his own warning rotting in chains aboard the Thames prison hulks at Tilbury, that staunch Hanoverian minister walked five hundred miles south to London to confront the Duke of Cumberland face-to-face—proving that any man can preach when the rafters hold, while a true shepherd holds the doorway when the sky comes down.",
+      "thesis_attribution": "— Historical & Moral Thesis • Sparked on the Porch by Subscriber @sarakdemir7987 • Easter Ross & Lochbroom, 1742–1772",
+      "dedication": "Inspired by subscriber @sarakdemir7987 and dedicated to the enduring memory of Rev. James Robertson (Am Ministear Làidir, c. 1701–1776), Rev. Donald Ross, and the parishes of Fearn Abbey in Easter Ross and Clachan Lochbroom.",
+      "telemetry": [
+            {
+                  "label": "Black Sunday",
+                  "value": "Oct 10, 1742",
+                  "color_cls": "text-rose-400"
+            },
+            {
+                  "label": "Lives Lost",
+                  "value": "36–50 Parishioners",
+                  "color_cls": "text-amber-400"
+            },
+            {
+                  "label": "Mercy March",
+                  "value": "500+ Mi to London",
+                  "color_cls": "text-retinal-400"
+            },
+            {
+                  "label": "Kirk Rebuilt",
+                  "value": "30 Winters (1772)",
+                  "color_cls": "text-emerald-400"
+            }
+      ],
+      "hero_art_caption_label": "Fearn Abbey (Manachainn Fheàrna) • Easter Ross, October 10, 1742",
+      "hero_art_caption_title": "Rev. James Robertson ('Am Ministear Làidir') Bracing the Cracked Lintel & Silent Witness Bran",
+      "media": {
+            "youtubeVideoUrl": "",
+            "comingSoonBadge": "Video Premiering Soon",
+            "comingSoonLabel": "Official 35mm Cinema Music Video Premiering Soon",
+            "spotifyUrl": "[INSERT_SPOTIFY_URL_OR_LEAVE_PENDING]",
+            "appleMusicUrl": "[INSERT_APPLE_MUSIC_URL_OR_LEAVE_PENDING]",
+            "amazonMusicUrl": "[INSERT_AMAZON_MUSIC_URL_OR_LEAVE_PENDING]"
+      },
+      "art_banner": "assets/art/the-lintel-of-fearn-abbey-banner.webp",
+      "art_square": "assets/art/the-lintel-of-fearn-abbey-cover.webp",
+      "art_alt": "In pouring October Highland rain at medieval Fearn Abbey in Easter Ross, broad-shouldered 41-year-old Scottish parish minister Rev. James Robertson—dusted in chalk-white lime mortar over his black wool clerical coat and white linen preaching bands—braces his muscular shoulder upward beneath a massive cracked red-and-grey sandstone doorway lintel lit from behind by warm 2400K amber lantern glow, while stationary Scottish Border Collie Bran watches steadily from wet mossy stone beside a brass storm lantern.",
+      "pillar_badges": [
+            "Oct 10, 1742 Fearn Abbey",
+            "Am Ministear Làidir",
+            "500 Miles to London (1746)",
+            "Sparked by @sarakdemir7987",
+            "Interactive Archival Chronicle"
+      ],
+      "tags": [
+            "FearnAbbey",
+            "EasterRoss",
+            "AmMinistearLaidir",
+            "JamesRobertson",
+            "Lochbroom",
+            "ScottishHistory",
+            "TilburyHulks",
+            "HighlandSmallpipes"
+      ],
+      "quote": "Put your shoulder to the lintel when the ancient rafters give!\nHold the doorway in the rubble so the helpless ones may live!\nNot for silver on a cushion or a title carved in brass\nJust a shepherd in the falling dust until the last ones pass!\nFrom the shattered walls of Fearn unto the dark Thames prison tide\nA man is measured by the weight he carries for his side!",
+      "bards_story": [
+            "This ballad began right on the porch. Channel regular and subscriber @sarakdemir7987 left a note under 'The Weaver's Secret (Dyed in the Hodden Grey)' wondering if Fearn (Fern) Abbey in Easter Ross—deriving from the Scottish Gaelic Feàrna ('Alder tree,' pronounced locally like 'Fern')—might hold the spark for a song. Digging beneath the stones of that medieval Premonstratensian abbey known as 'The Lamp of the North' led straight to October 10, 1742 and one of the most unforgettable portraits of physical grit and moral grace in Scottish Highland history: Rev. James Robertson (c. 1701–1776), remembered across Ross-shire as Am Ministear Làidir—'The Strong Minister.'",
+            "On Sunday, October 10, 1742, a ferocious autumn thunderstorm swept off the Moray and Dornoch Firths while parishioners gathered inside Fearn Abbey's 500-year-old stone-flagged nave. Contemporary Edinburgh letters printed in The Ipswich Journal recorded that lightning split the northern sandstone wall nearly five feet deep and dropped the entire stone roof straight inward without warning—killing between 36 and 50 people. Two stark ironies marked that day: local gentry survived by dropping beneath the stout oak canopies and tables of their private enclosed pews while poorer crofters in the open aisle bore the full weight; and dozens of native Gaelic-speaking Highlanders were spared by mere yards because they stood waiting outdoors on the wet kirkyard grass during the English-language sermon.",
+            "Pinned and badly injured near the shattered pulpit lay Fearn's newly transferred minister, Rev. Donald Ross. Visiting from Lochbroom to hear his former mentor preach was James Robertson, renowned for extraordinary physical strength. As Easter Ross tradition still tells, when the cracked sandstone lintel of the eastern doorway began shifting downward to seal the only exit, Robertson stepped beneath the collapsing arch, braced his broad shoulder against the falling stone until surviving neighbors cleared the threshold into the rain, and then returned into the choking lime dust to dig Donald Ross out alive.",
+            "Yet physical strength alone is not why Highland memory still speaks his name. Ordained as minister of Clachan Lochbroom in 1745 just as Bonnie Prince Charlie raised the standard at Glenfinnan, Robertson was a staunch Hanoverian who pleaded from his pulpit with his young parish boys NOT to march. Many defied his counsel and joined Cromartie's regiment anyway. When Culloden left those same boys rotting in irons aboard the Thames prison hulks at Tilbury facing hanging or plantation exile, Robertson owed their rebellion nothing—yet refused to abandon his flock. Walking over 500 miles south to London to confront the Duke of Cumberland face-to-face, Highland lore remembers the hand that braced the Fearn kirk arch closing around the Duke's wrist until sweat broke on his brow and pardons were signed to bring the Lochbroom lads home. Fearn Abbey lay roofless for thirty winters until rebuilt in 1771–1772, but the measure of a shepherd still stands."
+      ],
+      "musical_direction": {
+            "summary": "Cinematic Scottish Celtic Folk-Rock Duet in G Major at 72 BPM (05:54).",
+            "details": "Honoring @sarakdemir7987's love of authentic traditional Scottish instrumentation, the track opens over sparse bowed cello, fiddle, and breathy low D whistle before warm Highland smallpipes, acoustic guitar, bodhrán pulse, and soaring folk-rock electric guitar lift a weathered Scottish male baritone (Rev. James Robertson) and an emotive Scottish female mezzo-soprano (Mairead Ross) from the rain-lashed kirkyard of Easter Ross all the way to London and back to Lochbroom."
+      },
+      "pillars_section": {
+            "badge": "Interactive Framework I // 3-Pillar Historical Matrix",
+            "title": "Black Sunday (1742), Am Ministear Làidir & The 500-Mile Mercy March (1746)",
+            "intro": "Every verse of 'The Lintel of Fearn Abbey' cleanly distinguishes contemporary 1742 newspaper and parish records from cherished Ross-shire oral tradition—celebrating moral courage that rises above class and political faction."
+      },
+      "pillars": [
+            {
+                  "number": "I",
+                  "code": "PILLAR I // BLACK SUNDAY AT FEARN (OCT 10, 1742)",
+                  "title": "Lightning, Oak Pew Canopies & The Gaelic Grace Note",
+                  "stat_highlight": "36–50 Killed",
+                  "stat_sub": "500-yr flagstone roof collapsed • Gentry sheltered under oak canopies • Gaels spared outdoors",
+                  "icon": "fa-solid fa-bolt",
+                  "summary": "During Sunday worship on October 10, 1742, lightning split the north wall of medieval Fearn Abbey ('The Lamp of the North') nearly five feet deep and brought the heavy stone-flagged roof crashing inward onto the nave.",
+                  "analysis": "Contemporary Edinburgh dispatches in The Ipswich Journal recorded two searing ironies: wealthy gentry survived by ducking under heavy oak tables inside their enclosed pews while barefoot crofters in the open center aisle bore the full weight, and dozens of Gaelic speakers escaped because they were waiting outside in the rain during the English sermon.",
+                  "lyric_echo": "Inside the gentry took their seats beneath oak canopies / While barefoot crofters knelt below upon their calloused knees"
+            },
+            {
+                  "number": "II",
+                  "code": "PILLAR II // AM MINISTEAR LÀIDIR (1742 TRADITION)",
+                  "title": "The Broad Shoulder Beneath the Falling Sandstone Lintel",
+                  "stat_highlight": "Bone & Iron Will",
+                  "stat_sub": "Visiting Lochbroom catechist James Robertson • Rescued mentor Rev. Donald Ross from pulpit",
+                  "icon": "fa-solid fa-landmark",
+                  "summary": "Visiting Easter Ross to hear his former mentor Rev. Donald Ross preach, James Robertson raced to the cracking eastern doorway where panicked families scrambled through chalk-white lime dust.",
+                  "analysis": "As enduring Easter Ross oral tradition recalls, Robertson planted his broad shoulder squarely beneath the shifting sandstone lintel to hold the exit open until the living escaped into the rain—before going back into the rubble to lift the splintered oak pulpit off injured Donald Ross.",
+                  "lyric_echo": "He set his broad back to the jamb, his shoulder to the sill / And held that broken lintel up by bone and iron will!"
+            },
+            {
+                  "number": "III",
+                  "code": "PILLAR III // SHEPHERD OVER FACTION (1745–1746)",
+                  "title": "Five Hundred Miles to London for Rebels Who Defied Him",
+                  "stat_highlight": "500+ Miles South",
+                  "stat_sub": "Hanoverian minister of Lochbroom • Interceded for Tilbury prisoners • The Cumberland grip lore",
+                  "icon": "fa-solid fa-handshake",
+                  "summary": "Ordained minister of Clachan Lochbroom in 1745, staunch Hanoverian James Robertson begged his parish boys not to join Bonnie Prince Charlie's Rising—yet walked over 500 miles to London after Culloden to save them from Tilbury's prison hulks.",
+                  "analysis": "Leveraging his unimpeachable government loyalty to win clemency for Lochbroom prisoners (including local smith Alexander Gower), Ross-shire folklore remembers Robertson gripping Duke Cumberland's dismissive hand until sweat broke on the general's brow and pardons were sealed.",
+                  "lyric_echo": "I stood against their war, my Lord, I never wore their plaid / Yet I'll not leave this London room without each Lochbroom lad!"
+            }
+      ],
+      "clean_lyrics_stanzas": [
+            "[Spoken Intro]\nSunday, October tenth, seventeen forty-two, at Fearn Abbey in Easter Ross.\nWhile Gaelic folk waited on the wet grass outside, lightning split that five hundred year sandstone roof in two.",
+            "[Verse 1]\nOut in the kirkyard stood the Gaels beneath October rain\nWaiting their turn to hear the Word across the Ross-shire plain\nInside the gentry took their seats beneath oak canopies\nWhile barefoot crofters knelt below upon their calloused knees\nThen thunder tore the northern wall five feet from eave to floor\nNo cry was heard before the sky came crashing through the door\nGrey flagstones fell like winter hail across the crowded aisle\nAnd turned five hundred years of prayer into a burial pile",
+            "[Verse 2]\nOld Donald Ross lay pinned beneath the pulpit's splintered oak\nWhile forty neighbors breathed no more inside the mortar smoke\nYoung James had walked from Lochbroom's shore to hear his mentor preach\nAnd saw the eastern doorway arch begin to crack and breach\nAnd down in Easter Ross today the parish elders tell\nHow James stepped underneath the beam before the archway fell\nHe set his broad back to the jamb, his shoulder to the sill\nAnd held that broken lintel up by bone and iron will!",
+            "[Chorus]\nPut your shoulder to the lintel when the ancient rafters give!\nHold the doorway in the rubble so the helpless ones may live!\nHold the doorway open wide\nNot for silver on a cushion or a title carved in brass\nJust a shepherd in the falling dust until the last ones pass!\nFrom the shattered walls of Fearn unto the dark Thames prison tide\nA man is measured by the weight he carries for his side!",
+            "[Verse 3]\nThree winters turned in Lochbroom's glen when Charlie raised his blade\nJames stood behind his pulpit rail against the white cockade\nI begged those boys to keep their plows and spare their mothers' tears\nThey marched against my word at dawn and met the redcoat spears\nWhen dark Culloden broke their ranks and locked them down below\nAboard the rotting Tilbury hulks where Thames's dead waters flow\nI hated every foolish drum that led my lads astray\nYet no true shepherd leaves his sheep to hang on judgement day!",
+            "[Bridge]\nFive hundred miles through mire and frost he walked to London town\nAnd stood before Duke Cumberland beneath a royal frown\nThe Butcher waved a soft white hand to bid the preacher go\nAnd Highland memory still recalls the grip that answered no!\nThe hand that braced the Fearn kirk arch closed round that royal bone\nTill sweat broke on the general's brow like water wrung from stone!\nI stood against their war, my Lord, I never wore their plaid\nYet I'll not leave this London room without each Lochbroom lad!",
+            "[Chorus]\nPut your shoulder to the lintel when the ancient rafters give!\nHold the doorway in the rubble so the helpless ones may live!\nHold the doorway open wide\nNot for silver on a cushion or a title carved in brass\nJust a shepherd in the falling dust until the last ones pass!\nFrom the shattered walls of Fearn unto the dark Thames prison tide\nA man is measured by the weight he carries for his side!",
+            "[Outro]\nThirty winters lay the roofless walls beneath the northern rain\nBefore they raised the Lamp of Ross above the fields again",
+            "[Spoken Outro]\nIn Easter Ross and Lochbroom, they still call James Robertson the Strong Minister.\nAny man can preach when the rafters hold.\nA shepherd holds the doorway when the sky comes down."
+      ],
+      "copyright_notice": "© 2026 The Shady River Bard / Shady River Homestead LLC. All rights reserved."
+}
   ];
 
   const bySlug = {};

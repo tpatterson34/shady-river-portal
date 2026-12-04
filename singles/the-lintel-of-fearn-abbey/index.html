@@ -1,0 +1,1295 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Lintel of Fearn Abbey &mdash; Interactive Historical Chronicle | The Shady River Bard</title>
+  <meta name="description" content="Explore the October 10, 1742 Fearn Abbey roof collapse in Easter Ross and the true story &amp; Highland legend of Rev. James Robertson (Am Ministear Làidir), who held the falling lintel and walked 500 miles to London to save his Lochbroom flock.">
+  <meta name="author" content="The Shady River Bard">
+  <link rel="canonical" href="https://theshadyriverbard.com/singles/the-lintel-of-fearn-abbey/">
+  <link rel="icon" type="image/x-icon" href="../../favicon.ico">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="music.song">
+  <meta property="og:title" content="The Lintel of Fearn Abbey — Interactive Historical Chronicle | The Shady River Bard">
+  <meta property="og:description" content="October 10, 1742 at Fearn Abbey &amp; 1746 on the Road to London: The interactive PC-first historical dossier of Rev. James Robertson (Am Ministear Làidir).">
+  <meta property="og:image" content="https://theshadyriverbard.com/singles/assets/art/the-lintel-of-fearn-abbey-banner.webp">
+  <meta property="og:url" content="https://theshadyriverbard.com/singles/the-lintel-of-fearn-abbey/">
+  <meta property="og:site_name" content="The Shady River Bard">
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="The Lintel of Fearn Abbey — Historical Chronicle | The Shady River Bard">
+  <meta name="twitter:description" content="Oct 10, 1742 at Fearn Abbey &amp; 500 miles to London in 1746: Explore the full historical chronicle, 35mm cinema gallery, and verified lyrics.">
+  <meta name="twitter:image" content="https://theshadyriverbard.com/singles/assets/art/the-lintel-of-fearn-abbey-banner.webp">
+
+  <link rel="preload" as="image" href="assets/art/the-lintel-of-fearn-abbey-cover.webp" type="image/webp" fetchpriority="high">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Lora:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome & Global A11y / Bard Notes -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="../../assets/css/a11y.css">
+  <link rel="stylesheet" href="../../assets/css/bard-notes.css?v=20260920b">
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            display: ['Cinzel', 'Georgia', 'serif'],
+            serif: ['Lora', 'Georgia', 'serif'],
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+            mono: ['JetBrains Mono', 'monospace'],
+          },
+          colors: {
+            clydeslate: {
+              950: '#06090e',
+              900: '#0b1017',
+              850: '#101722',
+              800: '#16202e',
+              700: '#213044',
+            },
+            retinal: {
+              950: '#1c1204',
+              900: '#332006',
+              600: '#b47408',
+              500: '#d99316',
+              400: '#f5b335',
+              300: '#fbd06d',
+              200: '#fde6a8',
+            },
+            peat: {
+              600: '#6b4226',
+              500: '#8a5836',
+              400: '#a8704a',
+            },
+            clydemist: {
+              400: '#8c9fb3',
+              300: '#b2c2d1',
+              200: '#d4dfe8',
+            }
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    body {
+      background-color: #06090e;
+      color: #e2e8f0;
+      font-family: 'Inter', system-ui, sans-serif;
+    }
+    .glass-slate {
+      background: rgba(11, 16, 23, 0.88);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+    }
+    .retinal-border {
+      border-color: rgba(245, 179, 53, 0.35);
+    }
+    .retinal-glow {
+      box-shadow: 0 0 42px rgba(245, 179, 53, 0.14);
+    }
+    .chronicle-dropcap::first-letter {
+      font-family: 'Cinzel', Georgia, serif;
+      float: left;
+      font-size: 3.1rem;
+      line-height: 0.86;
+      padding-right: 0.6rem;
+      padding-top: 0.25rem;
+      color: #f5b335;
+      font-weight: 800;
+    }
+    /* Left Sticky Rail Active State */
+    .rail-item.active {
+      background: rgba(245, 179, 53, 0.16);
+      border-color: rgba(245, 179, 53, 0.7);
+      color: #fde6a8;
+    }
+    /* Click-a-Page Spread Mode */
+    .spread-shell {
+      background: radial-gradient(circle at top, rgba(245, 179, 53, 0.10), rgba(6, 9, 14, 0.98) 65%);
+      border: 1px solid rgba(245, 179, 53, 0.32);
+    }
+    .spread-book {
+      background: linear-gradient(90deg, #101722 0%, #151e2c 47%, #070b11 50%, #151e2c 53%, #101722 100%);
+      border: 2px solid rgba(245, 179, 53, 0.42);
+      position: relative;
+      box-shadow: 0 24px 60px rgba(0,0,0,0.75);
+    }
+    .spread-page {
+      transition: background-color 0.2s ease;
+    }
+    .spread-page-clickable {
+      cursor: pointer;
+    }
+    .spread-page-clickable:hover {
+      background-color: rgba(245, 179, 53, 0.045);
+    }
+    .spread-page-clickable .turn-hint {
+      opacity: 0.65;
+      transition: opacity 0.2s ease, transform 0.2s ease;
+    }
+    .spread-page-clickable:hover .turn-hint {
+      opacity: 1;
+      color: #fbd06d;
+    }
+    @keyframes spreadReveal {
+      0% { opacity: 0.25; transform: translateY(6px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+    .spread-animate {
+      animation: spreadReveal 0.28s ease-out;
+    }
+    .sr-only-focusable:not(:focus):not(:focus-within) {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border-width: 0;
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col antialiased selection:bg-retinal-500 selection:text-clydeslate-950">
+
+  <a href="#main-content" class="sr-only-focusable focus:fixed focus:top-4 focus:left-4 focus:z-50 focus:px-4 focus:py-2 focus:bg-retinal-400 focus:text-clydeslate-950 focus:font-bold focus:rounded-lg">
+    Skip to Main Content
+  </a>
+
+  <!-- TOP PORTAL UTILITY BAR -->
+  <aside class="bg-clydeslate-950 border-b border-white/10 text-xs font-mono text-clydemist-300" aria-label="Portal Navigation">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2 flex flex-wrap items-center justify-between gap-2">
+      <div class="flex items-center gap-3">
+        <a href="../../" class="hover:text-retinal-400 transition-colors flex items-center gap-1.5">
+          <i class="fa-solid fa-house text-[10px]" aria-hidden="true"></i>
+          <span>The Shady River</span>
+        </a>
+        <span class="text-white/20">/</span>
+        <a href="../" class="text-retinal-400 hover:text-retinal-300 font-semibold flex items-center gap-1.5">
+          <i class="fa-solid fa-record-vinyl text-[10px]" aria-hidden="true"></i>
+          <span>All Singles (9)</span>
+        </a>
+        <span class="text-white/20">/</span>
+        <span class="text-white font-semibold truncate max-w-[240px] sm:max-w-none">The Lintel of Fearn Abbey</span>
+      </div>
+      <div class="flex items-center gap-3">
+        <button type="button" onclick="window.openA11yModal && window.openA11yModal()" class="flex items-center gap-1.5 px-2.5 py-1 rounded bg-clydeslate-850 hover:bg-clydeslate-800 border border-white/10 text-clydemist-200 hover:text-white transition-colors">
+          <i class="fa-solid fa-universal-access text-retinal-400" aria-hidden="true"></i>
+          <span>WCAG Display</span>
+        </button>
+      </div>
+    </div>
+  </aside>
+
+  <!-- PREMIERE / ARCHIVAL RIBBON -->
+  <div class="bg-gradient-to-r from-amber-950/95 via-clydeslate-900 to-amber-950/95 border-b border-amber-400/45 px-4 py-2.5 text-center">
+    <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-center gap-2 sm:gap-4 font-mono text-xs">
+      <span class="px-2.5 py-0.5 rounded-full bg-amber-400 text-clydeslate-950 font-extrabold uppercase tracking-wider shadow">
+        <i class="fa-solid fa-film mr-1" aria-hidden="true"></i>Video Premiering Soon
+      </span>
+      <span class="text-amber-100 font-semibold">
+        Sparked on the Porch by <strong class="text-white">@sarakdemir7987</strong> &bull; Explore the Interactive Fearn Abbey Historical Chronicle &amp; 35mm Cinema Preview Below
+      </span>
+      <a href="#historical-chronicle" class="px-3 py-1 rounded-lg bg-clydeslate-950/90 hover:bg-clydeslate-900 text-amber-300 border border-amber-400/50 font-bold transition-colors">
+        Read Chronicle &darr;
+      </a>
+    </div>
+  </div>
+
+  <!-- STICKY HEADER -->
+  <header class="sticky top-0 z-40 glass-slate border-b border-white/10" role="banner">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
+      <a href="../" class="flex items-center gap-3 group focus:outline-none focus-visible:ring-2 focus-visible:ring-retinal-400 rounded-xl p-1">
+        <div class="w-10 h-10 rounded-xl bg-clydeslate-900 border border-retinal-400/50 flex items-center justify-center p-1 shadow-md group-hover:scale-105 transition-all shrink-0">
+          <img src="../../assets/images/logo-mark.webp" alt="The Shady River Bard" class="w-full h-full object-contain rounded-lg">
+        </div>
+        <div class="flex flex-col">
+          <span class="font-display text-xs tracking-widest text-retinal-400 font-bold uppercase">The Shady River Bard &bull; Singles Vault</span>
+          <span class="text-sm font-semibold text-white tracking-tight truncate max-w-[200px] sm:max-w-none">The Lintel of Fearn Abbey</span>
+        </div>
+      </a>
+
+      <nav class="hidden lg:flex items-center gap-4 text-xs font-mono" aria-label="Single Sections">
+        <a href="#hero-overview" class="text-clydemist-300 hover:text-retinal-400 transition-colors">I. Overview</a>
+        <a href="#historical-chronicle" class="px-3 py-1.5 rounded-lg bg-amber-500/20 border border-amber-400/50 text-amber-300 hover:bg-amber-500/30 font-bold transition-colors inline-flex items-center gap-1.5">
+          <i class="fa-solid fa-landmark text-[11px]" aria-hidden="true"></i>
+          <span>II. Historical Chronicle (6 Chapters)</span>
+        </a>
+        <a href="#fact-ledger" class="text-clydemist-300 hover:text-retinal-400 transition-colors">III. Fact vs. Lore</a>
+        <a href="#ledger-matrix" class="text-clydemist-300 hover:text-retinal-400 transition-colors">IV. 3-Pillar Matrix</a>
+        <a href="#chronicle-arc" class="text-clydemist-300 hover:text-retinal-400 transition-colors">V. 10 Story Chapters</a>
+        <a href="#complete-lyrics" class="px-3 py-1.5 rounded-lg bg-retinal-500/15 border border-retinal-400/40 text-retinal-300 hover:bg-retinal-500/25 font-bold transition-colors">
+          VI. Complete Lyrics
+        </a>
+      </nav>
+
+      <div class="flex items-center gap-2">
+        <button
+          type="button"
+          onclick="window.openBardNoteModal && window.openBardNoteModal(this.dataset.song, 'Singles Vault', 9)"
+          data-song="The Lintel of Fearn Abbey"
+          class="hidden sm:inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-amber-500/15 hover:bg-amber-500 text-amber-300 hover:text-clydeslate-950 border border-amber-400/50 font-mono text-xs font-bold transition-all shadow-md"
+        >
+          <i class="fa-regular fa-envelope text-xs" aria-hidden="true"></i>
+          <span>Message the Bard</span>
+        </button>
+        <a href="#historical-chronicle" class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-lg bg-amber-500 hover:bg-amber-400 text-clydeslate-950 font-mono text-xs font-extrabold transition-all shadow-md">
+          <i class="fa-solid fa-scroll text-xs" aria-hidden="true"></i>
+          <span>Read Dossier</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" tabindex="-1" class="flex-grow focus:outline-none">
+
+    <!-- =================================================================== -->
+    <!-- 1. HERO SECTION                                                     -->
+    <!-- =================================================================== -->
+    <section id="hero-overview" class="relative py-12 sm:py-18 lg:py-20 overflow-hidden border-b border-white/10">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 space-y-10">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+
+          <!-- Left Column (7 cols) -->
+          <div class="lg:col-span-7 space-y-6">
+            <div class="flex flex-wrap items-center gap-2">
+              <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-retinal-950/90 border border-retinal-400/50 text-retinal-300 font-mono text-[11px] font-bold uppercase tracking-widest shadow-sm">
+                <i class="fa-solid fa-scroll text-peat-500" aria-hidden="true"></i>
+                <span>STANDALONE SINGLE 09 // OCT 10, 1742 FEARN ABBEY &amp; AM MINISTEAR LÀIDIR</span>
+              </span>
+              <span class="px-3 py-1 rounded-full bg-amber-500 text-clydeslate-950 font-mono text-[11px] font-extrabold uppercase shadow">
+                <i class="fa-solid fa-film mr-1" aria-hidden="true"></i>Video Premiering Soon
+              </span>
+              <span class="px-2.5 py-1 rounded-full bg-clydeslate-850 border border-white/10 text-clydemist-300 font-mono text-[11px]">
+                G Major &bull; 72 BPM &bull; 05:54
+              </span>
+            </div>
+
+            <div class="space-y-3">
+              <h1 class="font-display text-3xl sm:text-5xl lg:text-6xl font-extrabold text-white tracking-tight leading-[1.1]">
+                The Lintel of <span class="text-retinal-400">Fearn Abbey</span>
+              </h1>
+              <p class="font-serif text-base sm:text-xl text-clydemist-200 italic leading-relaxed">
+                October 10, 1742 (Fearn Abbey, Easter Ross) to Autumn 1746 (Lochbroom &amp; Tilbury, London): Lightning Through Five Centuries of Stone, Oak Pew Canopies, Rev. James Robertson (&#x27;Am Ministear Làidir&#x27;), and Five Hundred Miles to Save His Flock
+              </p>
+            </div>
+
+            <!-- Thesis Blockquote -->
+            <blockquote class="p-5 sm:p-6 rounded-2xl bg-clydeslate-850/95 border-l-4 border-peat-500 border-t border-r border-b border-white/10 shadow-xl">
+              <p class="font-serif text-sm sm:text-base text-slate-100 italic leading-relaxed">
+                &ldquo;On Sunday, October 10, 1742, lightning split the five-hundred-year-old stone-flagged roof of Fearn Abbey (&#x27;The Lamp of the North&#x27;) in Easter Ross mid-sermon, killing between 36 and 50 parishioners while sparing the Gaelic-speaking folk waiting outdoors in the kirkyard. Visiting his former mentor Rev. Donald Ross that day, broad-shouldered Highland preacher James Robertson—remembered across Ross-shire as Am Ministear Làidir (&#x27;The Strong Minister&#x27;)—stepped beneath the collapsing eastern doorway lintel to hold the stone open until the living escaped. Four years later, after Culloden left defiant young Lochbroom rebels who had marched against his own warning rotting in chains aboard the Thames prison hulks at Tilbury, that staunch Hanoverian minister walked five hundred miles south to London to confront the Duke of Cumberland face-to-face—proving that any man can preach when the rafters hold, while a true shepherd holds the doorway when the sky comes down.&rdquo;
+              </p>
+              <footer class="mt-3 text-xs font-mono text-retinal-400">
+                — Historical &amp; Moral Thesis • Sparked on the Porch by Subscriber @sarakdemir7987 • Easter Ross &amp; Lochbroom, 1742–1772
+              </footer>
+            </blockquote>
+
+            <!-- Hero Action Bar -->
+            <div class="flex flex-wrap items-center gap-3 pt-1">
+              <a
+                href="#historical-chronicle"
+                class="px-5 py-2.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-clydeslate-950 font-mono text-xs font-extrabold inline-flex items-center gap-2 shadow-xl transition-all hover:scale-105"
+              >
+                <i class="fa-solid fa-landmark" aria-hidden="true"></i>
+                <span>Read the Historical Chronicle (6 Chapters)</span>
+              </a>
+
+              <a
+                href="#complete-lyrics"
+                class="px-4 py-2.5 rounded-xl bg-clydeslate-850 hover:bg-clydeslate-800 text-retinal-300 border border-retinal-400/40 font-mono text-xs font-bold inline-flex items-center gap-2 transition-colors"
+              >
+                <i class="fa-solid fa-align-left" aria-hidden="true"></i>
+                <span>Read Complete Lyrics</span>
+              </a>
+
+              <button
+                type="button"
+                onclick="window.openBardNoteModal && window.openBardNoteModal(this.dataset.song, 'Singles Vault', 9)"
+                data-song="The Lintel of Fearn Abbey"
+                class="px-4 py-2.5 rounded-xl bg-amber-500/15 hover:bg-amber-500 text-amber-300 hover:text-clydeslate-950 border border-amber-400/50 font-mono text-xs font-bold inline-flex items-center gap-2 transition-all shadow focus:outline-none focus:ring-2 focus:ring-amber-400"
+                aria-label="Message the Bard about The Lintel of Fearn Abbey"
+                title="Send an email note directly to the Bard about this song"
+              >
+                <i class="fa-regular fa-envelope" aria-hidden="true"></i>
+                <span>Message the Bard</span>
+              </button>
+            </div>
+
+            <!-- Telemetry Pills -->
+            <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 pt-4 border-t border-white/10 font-mono text-xs">
+              
+        <div class="p-3 rounded-xl bg-clydeslate-850/90 border border-white/10">
+          <span class="text-clydemist-400 block text-[10px] uppercase">Black Sunday</span>
+          <span class="text-base sm:text-lg font-bold text-rose-400">Oct 10, 1742</span>
+        </div>
+        <div class="p-3 rounded-xl bg-clydeslate-850/90 border border-white/10">
+          <span class="text-clydemist-400 block text-[10px] uppercase">Lives Lost</span>
+          <span class="text-base sm:text-lg font-bold text-amber-400">36–50 Parishioners</span>
+        </div>
+        <div class="p-3 rounded-xl bg-clydeslate-850/90 border border-white/10">
+          <span class="text-clydemist-400 block text-[10px] uppercase">Mercy March</span>
+          <span class="text-base sm:text-lg font-bold text-retinal-400">500+ Mi to London</span>
+        </div>
+        <div class="p-3 rounded-xl bg-clydeslate-850/90 border border-white/10">
+          <span class="text-clydemist-400 block text-[10px] uppercase">Kirk Rebuilt</span>
+          <span class="text-base sm:text-lg font-bold text-emerald-400">30 Winters (1772)</span>
+        </div>
+            </div>
+          </div>
+
+          <!-- Right Column: Multi-Still Interactive Showcase (5 cols) -->
+          <div class="lg:col-span-5 space-y-3">
+            <div class="relative rounded-2xl overflow-hidden bg-clydeslate-850 border-2 retinal-border retinal-glow shadow-2xl cursor-pointer group" onclick="openCurrentHeroLightbox()">
+              <div class="relative aspect-video sm:aspect-square overflow-hidden bg-black">
+                <img
+                  id="hero-showcase-img"
+                  src="assets/art/the-lintel-of-fearn-abbey-cover.webp"
+                  alt="In pouring October Highland rain at medieval Fearn Abbey in Easter Ross, broad-shouldered 41-year-old Scottish parish minister Rev. James Robertson—dusted in chalk-white lime mortar over his black wool clerical coat and white linen preaching bands—braces his muscular shoulder upward beneath a massive cracked red-and-grey sandstone doorway lintel lit from behind by warm 2400K amber lantern glow, while stationary Scottish Border Collie Bran watches steadily from wet mossy stone beside a brass storm lantern."
+                  class="w-full h-full object-cover transition-all duration-500 group-hover:scale-105"
+                  width="1000"
+                  height="1000"
+                  fetchpriority="high"
+                >
+                <div class="absolute inset-0 bg-gradient-to-t from-clydeslate-950 via-clydeslate-950/20 to-transparent"></div>
+                <div class="absolute top-3 left-3 flex items-center gap-2">
+                  <span class="px-3 py-1 rounded-lg bg-amber-500 text-clydeslate-950 font-mono text-[11px] font-extrabold uppercase shadow-lg">
+                    <i class="fa-solid fa-film mr-1" aria-hidden="true"></i>35mm Cinema Complete
+                  </span>
+                </div>
+                <div class="absolute top-3 right-3">
+                  <span class="px-2.5 py-1 rounded-lg bg-black/75 text-amber-300 font-mono text-[10px] font-bold">
+                    <i class="fa-solid fa-magnifying-glass-plus mr-1" aria-hidden="true"></i>Zoom
+                  </span>
+                </div>
+                <div class="absolute bottom-0 inset-x-0 p-5 flex items-end justify-between gap-4">
+                  <div>
+                    <span id="hero-showcase-label" class="text-[10px] font-mono uppercase tracking-widest text-retinal-400 font-bold block">Fearn Abbey (Manachainn Fheàrna) • Easter Ross, October 10, 1742</span>
+                    <p id="hero-showcase-caption" class="font-display text-sm sm:text-base font-bold text-white">Rev. James Robertson (&#x27;Am Ministear Làidir&#x27;) Bracing the Cracked Lintel &amp; Silent Witness Bran</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Thumbnail Switcher for Hero Stills -->
+            <div id="hero-stills-strip" class="grid grid-cols-5 gap-2">
+              <!-- Populated by JS -->
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Silent Witness & Relics Strip -->
+        <div class="p-4 sm:p-5 rounded-2xl bg-clydeslate-850/90 border border-white/10 flex flex-col lg:flex-row lg:items-center justify-between gap-4">
+          <div class="space-y-1">
+            <div class="flex items-center gap-2 font-mono text-[11px] uppercase tracking-wider text-retinal-400 font-bold">
+              <i class="fa-solid fa-paw text-peat-500" aria-hidden="true"></i>
+              <span>Visual Motif: Storm-Slate, Lime Dust &amp; Lantern Amber &bull; Silent Witness of Easter Ross</span>
+            </div>
+            <p class="font-serif text-xs sm:text-sm text-clydemist-300">
+              Outside the storm-lashed eastern archway of Fearn Abbey beside a glowing brass lantern sits <strong class="text-retinal-300">Bran</strong>, a stationary rough-coated Scottish Border Collie keeping watch across thirty winters from Easter Ross to Lochbroom.
+            </p>
+          </div>
+          <div class="flex flex-wrap items-center gap-2 font-mono text-[11px] shrink-0">
+            <span class="px-3 py-1 rounded-lg bg-clydeslate-950 border border-retinal-400/30 text-retinal-300">Cracked Sandstone Lintel</span><span class="px-3 py-1 rounded-lg bg-clydeslate-950 border border-retinal-400/30 text-retinal-300">1742 Ipswich Journal Dispatch</span><span class="px-3 py-1 rounded-lg bg-clydeslate-950 border border-retinal-400/30 text-retinal-300">Lochbroom Pulpit &amp; Boots</span><span class="px-3 py-1 rounded-lg bg-clydeslate-950 border border-retinal-400/30 text-retinal-300">Crimson Wax Pardons (1746)</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- 2. PC-FIRST INTERACTIVE ARCHIVAL CHRONICLE (DEFAULT: SCROLL RAIL)   -->
+    <!--    + OPTIONAL CLICK-A-PAGE SPREAD VIEW                              -->
+    <!-- =================================================================== -->
+    <div id="history-book" class="scroll-mt-16"></div>
+    <section id="historical-chronicle" class="py-16 sm:py-22 border-b border-white/10 bg-clydeslate-900/90 scroll-mt-16">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
+
+        <!-- Section Header & Reader Mode Switcher -->
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6">
+          <div class="space-y-3 max-w-3xl">
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-amber-500/20 border border-amber-400/50 text-amber-300 font-mono text-[11px] font-bold uppercase tracking-wider">
+              <i class="fa-solid fa-landmark text-amber-400" aria-hidden="true"></i>
+              <span>Interactive Historical Chronicle // 6 Illustrated Chapters (1238–1776)</span>
+            </div>
+            <h2 class="font-display text-2xl sm:text-4xl lg:text-5xl font-extrabold text-white tracking-tight">
+              The Fearn Abbey &amp; Lochbroom Interactive Historical Chronicle (1238–1772)
+            </h2>
+            <p class="font-serif text-sm sm:text-base text-clydemist-200 leading-relaxed">
+              Designed for effortless desktop reading: scroll naturally through all six chapters with the sticky chapter index on the left&mdash;or switch to <strong class="text-amber-300">Click-a-Page Spread View</strong> where clicking anywhere on the left or right page turns the spread.
+            </p>
+          </div>
+
+          <!-- Reading Mode Toggle -->
+          <div class="flex flex-wrap items-center gap-2 font-mono text-xs shrink-0">
+            <button
+              type="button"
+              id="btn-mode-chronicle"
+              onclick="setReaderMode('chronicle')"
+              class="px-4 py-2.5 rounded-xl bg-amber-500 text-clydeslate-950 font-extrabold inline-flex items-center gap-2 shadow transition-all"
+            >
+              <i class="fa-solid fa-scroll" aria-hidden="true"></i>
+              <span>Scrolling Exhibition (PC Default)</span>
+            </button>
+            <button
+              type="button"
+              id="btn-mode-spread"
+              onclick="setReaderMode('spread')"
+              class="px-4 py-2.5 rounded-xl bg-clydeslate-850 hover:bg-clydeslate-800 text-clydemist-200 border border-white/15 font-semibold inline-flex items-center gap-2 transition-all"
+            >
+              <i class="fa-solid fa-book-open" aria-hidden="true"></i>
+              <span>Click-a-Page Spread View</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- MODE A (DEFAULT): PC-FIRST SCROLLING EXHIBITION WITH STICKY CHAPTER RAIL -->
+        <div id="chronicle-scroll-mode" class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+
+          <!-- Sticky Left Chapter Index Rail -->
+          <aside class="lg:col-span-3 lg:sticky lg:top-24 space-y-4" aria-label="Chronicle Chapters">
+            <div class="p-4 rounded-2xl bg-clydeslate-950/90 border border-retinal-400/30 shadow-xl space-y-3">
+              <div class="flex items-center justify-between font-mono text-[10px] uppercase tracking-widest text-retinal-400 font-bold border-b border-white/10 pb-2">
+                <span>Chapter Index</span>
+                <span id="chronicle-progress-pct">1 / 6</span>
+              </div>
+              <div class="w-full h-1.5 rounded-full bg-clydeslate-800 overflow-hidden">
+                <div id="chronicle-progress-bar" class="h-full bg-amber-400 transition-all duration-300" style="width: 16.6%;"></div>
+              </div>
+              <nav id="chronicle-rail-nav" class="flex lg:flex-col gap-1.5 overflow-x-auto lg:overflow-x-visible pb-1 lg:pb-0 font-mono text-xs">
+                <!-- Populated by JS -->
+              </nav>
+            </div>
+
+            <!-- Pronunciation & Credit Quick Card -->
+            <div class="hidden lg:block p-4 rounded-2xl bg-clydeslate-850/90 border border-white/10 space-y-2.5 text-xs">
+              <div class="font-mono text-[10px] uppercase tracking-wider text-amber-400 font-bold">
+                <i class="fa-solid fa-volume-high mr-1" aria-hidden="true"></i>Gaelic Pronunciation
+              </div>
+              <p class="font-serif text-clydemist-200 leading-relaxed">
+                <strong class="text-white">Fearn</strong> (Gaelic <em>Feàrna</em>, &ldquo;Alder&rdquo;) is pronounced <strong class="text-amber-300">&ldquo;Fern&rdquo;</strong>.
+              </p>
+              <p class="font-serif text-clydemist-300 leading-relaxed">
+                <strong class="text-white">Am Ministear Làidir</strong> &mdash; &ldquo;The Strong Minister.&rdquo;
+              </p>
+              <div class="pt-2 border-t border-white/10 font-mono text-[10px] text-clydemist-400">
+                Porch Spark: <span class="text-retinal-300 font-bold">@sarakdemir7987</span>
+              </div>
+            </div>
+          </aside>
+
+          <!-- Main Scrolling Editorial Canvas -->
+          <div id="chronicle-chapters-stream" class="lg:col-span-9 space-y-10">
+            <!-- Populated by JS -->
+          </div>
+        </div>
+
+        <!-- MODE B (OPTIONAL): CLICK-A-PAGE SPREAD VIEW (NO TRIXY BUTTON HUNTING!) -->
+        <div id="chronicle-spread-mode" class="hidden spread-shell rounded-3xl p-4 sm:p-6 lg:p-8 space-y-5">
+          <!-- Chapter Tabs -->
+          <div id="spread-chapter-tabs" class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-1.5 font-mono text-[11px]">
+            <!-- Populated by JS -->
+          </div>
+
+          <!-- Helpful Hint Bar -->
+          <div class="flex flex-wrap items-center justify-between gap-3 px-4 py-2.5 rounded-xl bg-clydeslate-950/90 border border-white/10 font-mono text-xs">
+            <span class="text-clydemist-300">
+              <i class="fa-solid fa-computer-mouse text-amber-400 mr-1.5" aria-hidden="true"></i>
+              <strong class="text-white">Tip:</strong> Click anywhere on the <strong class="text-amber-300">Left Page</strong> to go back, or the <strong class="text-amber-300">Right Page</strong> to advance (or use <kbd class="px-1.5 py-0.5 rounded bg-clydeslate-800 border border-white/20">&larr;</kbd> <kbd class="px-1.5 py-0.5 rounded bg-clydeslate-800 border border-white/20">&rarr;</kbd>).
+            </span>
+            <span id="spread-counter-label" class="text-amber-300 font-bold shrink-0">Chapter 1 of 6</span>
+          </div>
+
+          <!-- Clickable 2-Page Spread -->
+          <div id="spread-book-frame" class="spread-book rounded-2xl overflow-hidden mx-auto max-w-6xl">
+            <div id="spread-content-grid" class="grid grid-cols-1 lg:grid-cols-12 min-h-[620px]">
+              <!-- Populated by JS -->
+            </div>
+          </div>
+
+          <!-- Minimal Dot Progress -->
+          <div class="flex items-center justify-center gap-3 pt-1">
+            <div id="spread-dots" class="flex items-center gap-2"></div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- 3. INTERACTIVE FACT VS. ORAL TRADITION VERIFICATION LEDGER          -->
+    <!-- =================================================================== -->
+    <section id="fact-ledger" class="py-16 sm:py-20 border-b border-white/10 bg-clydeslate-950 scroll-mt-16">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+          <div class="space-y-3 max-w-2xl">
+            <span class="px-3 py-1 rounded-full bg-emerald-950/90 border border-emerald-400/40 text-emerald-300 font-mono text-[11px] font-bold uppercase tracking-wider">
+              Historian&rsquo;s Transparency Ledger // Primary Fact vs. Oral Lore
+            </span>
+            <h2 class="font-display text-2xl sm:text-4xl font-bold text-white">
+              Separating 1742 Dispatches From Ross-shire Oral Tradition
+            </h2>
+            <p class="font-serif text-sm sm:text-base text-clydemist-200 leading-relaxed">
+              Great historical ballads respect the boundary between written archives and beloved Highland memory. Filter every claim in the song below.
+            </p>
+          </div>
+          <div class="flex flex-wrap items-center gap-2 font-mono text-xs shrink-0" role="group" aria-label="Filter historical ledger">
+            <button type="button" onclick="filterFactLedger('all')" id="ledger-filter-all" class="px-3.5 py-2 rounded-xl bg-amber-500 text-clydeslate-950 font-extrabold transition-all">All (7)</button>
+            <button type="button" onclick="filterFactLedger('fact')" id="ledger-filter-fact" class="px-3.5 py-2 rounded-xl bg-clydeslate-850 text-emerald-300 border border-emerald-500/35 hover:bg-clydeslate-800 font-bold transition-all">Documented Facts (5)</button>
+            <button type="button" onclick="filterFactLedger('tradition')" id="ledger-filter-tradition" class="px-3.5 py-2 rounded-xl bg-clydeslate-850 text-amber-300 border border-amber-500/35 hover:bg-clydeslate-800 font-bold transition-all">Oral Tradition (2)</button>
+          </div>
+        </div>
+
+        <div id="fact-ledger-grid" class="grid grid-cols-1 md:grid-cols-2 gap-4">
+          <!-- Populated by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- 4. 3-PILLAR HISTORICAL MATRIX                                       -->
+    <!-- =================================================================== -->
+    <section id="ledger-matrix" class="py-16 sm:py-20 border-b border-white/10 bg-clydeslate-900/60 scroll-mt-16">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
+        <div class="max-w-3xl space-y-3">
+          <span class="px-3 py-1 rounded-full bg-retinal-950 border border-retinal-400/40 text-retinal-300 font-mono text-[11px] font-bold uppercase tracking-wider">
+            Interactive Framework I // 3-Pillar Historical Matrix
+          </span>
+          <h2 class="font-display text-2xl sm:text-4xl font-bold text-white">
+            Black Sunday (1742), Am Ministear Làidir &amp; The 500-Mile Mercy March (1746)
+          </h2>
+          <p class="font-serif text-sm sm:text-base text-clydemist-200 leading-relaxed">
+            Every verse of &#x27;The Lintel of Fearn Abbey&#x27; cleanly distinguishes contemporary 1742 newspaper and parish records from cherished Ross-shire oral tradition—celebrating moral courage that rises above class and political faction.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+          
+        <article class="p-6 sm:p-7 rounded-2xl bg-clydeslate-850/95 border retinal-border flex flex-col justify-between gap-5 shadow-xl">
+          <div class="space-y-4">
+            <div class="flex items-center justify-between gap-2">
+              <span class="px-2.5 py-1 rounded bg-retinal-950 border border-retinal-400/40 text-retinal-300 font-mono text-[10px] font-bold uppercase tracking-wider">
+                PILLAR I // BLACK SUNDAY AT FEARN (OCT 10, 1742)
+              </span>
+              <i class="fa-solid fa-bolt text-retinal-400 text-lg" aria-hidden="true"></i>
+            </div>
+            <div>
+              <div class="text-2xl sm:text-3xl font-display font-extrabold text-retinal-400">36–50 Killed</div>
+              <div class="text-[11px] font-mono text-clydemist-400 mt-0.5">500-yr flagstone roof collapsed • Gentry sheltered under oak canopies • Gaels spared outdoors</div>
+            </div>
+            <h3 class="font-display text-lg sm:text-xl font-bold text-white leading-snug">Lightning, Oak Pew Canopies &amp; The Gaelic Grace Note</h3>
+            <p class="font-serif text-xs sm:text-sm text-slate-200 leading-relaxed">During Sunday worship on October 10, 1742, lightning split the north wall of medieval Fearn Abbey (&#x27;The Lamp of the North&#x27;) nearly five feet deep and brought the heavy stone-flagged roof crashing inward onto the nave.</p>
+            <p class="font-sans text-xs text-clydemist-300 leading-relaxed">Contemporary Edinburgh dispatches in The Ipswich Journal recorded two searing ironies: wealthy gentry survived by ducking under heavy oak tables inside their enclosed pews while barefoot crofters in the open center aisle bore the full weight, and dozens of Gaelic speakers escaped because they were waiting outside in the rain during the English sermon.</p>
+          </div>
+          <blockquote class="p-3.5 rounded-xl bg-clydeslate-950/90 border-l-2 border-retinal-400 font-serif text-xs italic text-retinal-200">
+            &ldquo;Inside the gentry took their seats beneath oak canopies / While barefoot crofters knelt below upon their calloused knees&rdquo;
+          </blockquote>
+        </article>
+        <article class="p-6 sm:p-7 rounded-2xl bg-clydeslate-850/95 border retinal-border flex flex-col justify-between gap-5 shadow-xl">
+          <div class="space-y-4">
+            <div class="flex items-center justify-between gap-2">
+              <span class="px-2.5 py-1 rounded bg-retinal-950 border border-retinal-400/40 text-retinal-300 font-mono text-[10px] font-bold uppercase tracking-wider">
+                PILLAR II // AM MINISTEAR LÀIDIR (1742 TRADITION)
+              </span>
+              <i class="fa-solid fa-landmark text-retinal-400 text-lg" aria-hidden="true"></i>
+            </div>
+            <div>
+              <div class="text-2xl sm:text-3xl font-display font-extrabold text-retinal-400">Bone &amp; Iron Will</div>
+              <div class="text-[11px] font-mono text-clydemist-400 mt-0.5">Visiting Lochbroom catechist James Robertson • Rescued mentor Rev. Donald Ross from pulpit</div>
+            </div>
+            <h3 class="font-display text-lg sm:text-xl font-bold text-white leading-snug">The Broad Shoulder Beneath the Falling Sandstone Lintel</h3>
+            <p class="font-serif text-xs sm:text-sm text-slate-200 leading-relaxed">Visiting Easter Ross to hear his former mentor Rev. Donald Ross preach, James Robertson raced to the cracking eastern doorway where panicked families scrambled through chalk-white lime dust.</p>
+            <p class="font-sans text-xs text-clydemist-300 leading-relaxed">As enduring Easter Ross oral tradition recalls, Robertson planted his broad shoulder squarely beneath the shifting sandstone lintel to hold the exit open until the living escaped into the rain—before going back into the rubble to lift the splintered oak pulpit off injured Donald Ross.</p>
+          </div>
+          <blockquote class="p-3.5 rounded-xl bg-clydeslate-950/90 border-l-2 border-retinal-400 font-serif text-xs italic text-retinal-200">
+            &ldquo;He set his broad back to the jamb, his shoulder to the sill / And held that broken lintel up by bone and iron will!&rdquo;
+          </blockquote>
+        </article>
+        <article class="p-6 sm:p-7 rounded-2xl bg-clydeslate-850/95 border retinal-border flex flex-col justify-between gap-5 shadow-xl">
+          <div class="space-y-4">
+            <div class="flex items-center justify-between gap-2">
+              <span class="px-2.5 py-1 rounded bg-retinal-950 border border-retinal-400/40 text-retinal-300 font-mono text-[10px] font-bold uppercase tracking-wider">
+                PILLAR III // SHEPHERD OVER FACTION (1745–1746)
+              </span>
+              <i class="fa-solid fa-handshake text-retinal-400 text-lg" aria-hidden="true"></i>
+            </div>
+            <div>
+              <div class="text-2xl sm:text-3xl font-display font-extrabold text-retinal-400">500+ Miles South</div>
+              <div class="text-[11px] font-mono text-clydemist-400 mt-0.5">Hanoverian minister of Lochbroom • Interceded for Tilbury prisoners • The Cumberland grip lore</div>
+            </div>
+            <h3 class="font-display text-lg sm:text-xl font-bold text-white leading-snug">Five Hundred Miles to London for Rebels Who Defied Him</h3>
+            <p class="font-serif text-xs sm:text-sm text-slate-200 leading-relaxed">Ordained minister of Clachan Lochbroom in 1745, staunch Hanoverian James Robertson begged his parish boys not to join Bonnie Prince Charlie&#x27;s Rising—yet walked over 500 miles to London after Culloden to save them from Tilbury&#x27;s prison hulks.</p>
+            <p class="font-sans text-xs text-clydemist-300 leading-relaxed">Leveraging his unimpeachable government loyalty to win clemency for Lochbroom prisoners (including local smith Alexander Gower), Ross-shire folklore remembers Robertson gripping Duke Cumberland&#x27;s dismissive hand until sweat broke on the general&#x27;s brow and pardons were sealed.</p>
+          </div>
+          <blockquote class="p-3.5 rounded-xl bg-clydeslate-950/90 border-l-2 border-retinal-400 font-serif text-xs italic text-retinal-200">
+            &ldquo;I stood against their war, my Lord, I never wore their plaid / Yet I&#x27;ll not leave this London room without each Lochbroom lad!&rdquo;
+          </blockquote>
+        </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- 5. 10 VISUAL STORY CHAPTERS & 35MM CINEMA GALLERY                   -->
+    <!-- =================================================================== -->
+    <section id="chronicle-arc" class="py-16 sm:py-20 border-b border-white/10 bg-clydeslate-950 scroll-mt-16">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+          <div class="space-y-3 max-w-3xl">
+            <span class="px-3 py-1 rounded-full bg-retinal-950 border border-retinal-400/40 text-retinal-300 font-mono text-[11px] font-bold uppercase tracking-wider">
+              Interactive Framework II // 10 Story Chapters &amp; 35mm Cinema Stills
+            </span>
+            <h2 class="font-display text-2xl sm:text-4xl font-bold text-white">
+              Scene-by-Scene Visual Architecture (05:54)
+            </h2>
+            <p class="font-serif text-sm sm:text-base text-clydemist-200 leading-relaxed">
+              Click any 35mm frame below to inspect the storm-slate and lantern-amber cinema still in high resolution.
+            </p>
+          </div>
+          <span class="px-3.5 py-2 rounded-xl bg-amber-500/15 border border-amber-400/40 text-amber-300 font-mono text-xs font-bold shrink-0">
+            <i class="fa-solid fa-film mr-1.5" aria-hidden="true"></i>70 Scenes &bull; 35mm Highland Chiaroscuro
+          </span>
+        </div>
+
+        <div id="story-chapters-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+          <!-- Populated by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- 6. VIDEO PREMIERE CARD, THE BARD'S STORY & COMPLETE LYRICS          -->
+    <!-- =================================================================== -->
+    <section id="single-vault-card" class="py-16 sm:py-20 bg-clydeslate-900/75 scroll-mt-16">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
+
+        <!-- Video Premiere Banner Card -->
+        <div class="rounded-3xl overflow-hidden bg-clydeslate-900 border-2 border-amber-400/50 shadow-2xl">
+          <div class="relative aspect-video w-full overflow-hidden bg-clydeslate-950">
+            <img
+              src="assets/art/the-lintel-of-fearn-abbey-banner.webp"
+              alt="In pouring October Highland rain at medieval Fearn Abbey in Easter Ross, broad-shouldered 41-year-old Scottish parish minister Rev. James Robertson—dusted in chalk-white lime mortar over his black wool clerical coat and white linen preaching bands—braces his muscular shoulder upward beneath a massive cracked red-and-grey sandstone doorway lintel lit from behind by warm 2400K amber lantern glow, while stationary Scottish Border Collie Bran watches steadily from wet mossy stone beside a brass storm lantern."
+              class="w-full h-full object-cover opacity-70"
+            >
+            <div class="absolute inset-0 bg-gradient-to-t from-clydeslate-950 via-clydeslate-950/60 to-black/45 flex flex-col items-center justify-center p-6 text-center space-y-4">
+              <span class="px-4 py-1.5 rounded-full bg-amber-400 text-clydeslate-950 font-mono text-xs sm:text-sm font-extrabold uppercase tracking-widest shadow-lg">
+                <i class="fa-solid fa-film mr-1.5" aria-hidden="true"></i>Official 35mm Cinema Music Video &bull; Premiering Soon
+              </span>
+              <h3 class="font-display text-2xl sm:text-4xl font-extrabold text-white max-w-2xl">
+                The Lintel of Fearn Abbey
+              </h3>
+              <p class="font-serif text-xs sm:text-base text-slate-200 max-w-xl">
+                Mastered in 24fps Storm-Slate &amp; Lantern-Amber Chiaroscuro (05:54) with Highland smallpipes, low D whistle, fiddle, cello, and bodhrán. Subscribe on YouTube or drop a note to the Bard to catch the premiere!
+              </p>
+              <div class="flex flex-wrap items-center justify-center gap-3 pt-2">
+                <a
+                  href="https://www.youtube.com/@TheShadyRiverBard"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="px-4 py-2.5 rounded-xl bg-red-600 hover:bg-red-500 text-white font-mono text-xs font-extrabold inline-flex items-center gap-2 shadow transition-colors"
+                >
+                  <i class="fa-brands fa-youtube text-sm" aria-hidden="true"></i>
+                  <span>Follow @TheShadyRiverBard &#8599;</span>
+                </a>
+                <button
+                  type="button"
+                  onclick="window.openBardNoteModal && window.openBardNoteModal(this.dataset.song, 'Singles Vault', 9)"
+                  data-song="The Lintel of Fearn Abbey"
+                  class="px-4 py-2.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-clydeslate-950 font-mono text-xs font-extrabold inline-flex items-center gap-2 shadow transition-colors"
+                >
+                  <i class="fa-regular fa-envelope" aria-hidden="true"></i>
+                  <span>Message the Bard</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- The Bard's Story Essay -->
+        <div class="p-6 sm:p-8 rounded-3xl bg-clydeslate-950 border retinal-border space-y-4 shadow-xl">
+          <div class="flex items-center gap-2 font-mono text-xs text-retinal-400 uppercase tracking-wider">
+            <i class="fa-solid fa-feather" aria-hidden="true"></i>
+            <span class="font-bold text-white">The Bard&rsquo;s Story &bull; Complete Narrative Essay</span>
+          </div>
+          <div class="space-y-4">
+            <p class="font-serif text-sm sm:text-base text-slate-200 leading-relaxed">This ballad began right on the porch. Channel regular and subscriber @sarakdemir7987 left a note under &#x27;The Weaver&#x27;s Secret (Dyed in the Hodden Grey)&#x27; wondering if Fearn (Fern) Abbey in Easter Ross—deriving from the Scottish Gaelic Feàrna (&#x27;Alder tree,&#x27; pronounced locally like &#x27;Fern&#x27;)—might hold the spark for a song. Digging beneath the stones of that medieval Premonstratensian abbey known as &#x27;The Lamp of the North&#x27; led straight to October 10, 1742 and one of the most unforgettable portraits of physical grit and moral grace in Scottish Highland history: Rev. James Robertson (c. 1701–1776), remembered across Ross-shire as Am Ministear Làidir—&#x27;The Strong Minister.&#x27;</p><p class="font-serif text-sm sm:text-base text-slate-200 leading-relaxed">On Sunday, October 10, 1742, a ferocious autumn thunderstorm swept off the Moray and Dornoch Firths while parishioners gathered inside Fearn Abbey&#x27;s 500-year-old stone-flagged nave. Contemporary Edinburgh letters printed in The Ipswich Journal recorded that lightning split the northern sandstone wall nearly five feet deep and dropped the entire stone roof straight inward without warning—killing between 36 and 50 people. Two stark ironies marked that day: local gentry survived by dropping beneath the stout oak canopies and tables of their private enclosed pews while poorer crofters in the open aisle bore the full weight; and dozens of native Gaelic-speaking Highlanders were spared by mere yards because they stood waiting outdoors on the wet kirkyard grass during the English-language sermon.</p><p class="font-serif text-sm sm:text-base text-slate-200 leading-relaxed">Pinned and badly injured near the shattered pulpit lay Fearn&#x27;s newly transferred minister, Rev. Donald Ross. Visiting from Lochbroom to hear his former mentor preach was James Robertson, renowned for extraordinary physical strength. As Easter Ross tradition still tells, when the cracked sandstone lintel of the eastern doorway began shifting downward to seal the only exit, Robertson stepped beneath the collapsing arch, braced his broad shoulder against the falling stone until surviving neighbors cleared the threshold into the rain, and then returned into the choking lime dust to dig Donald Ross out alive.</p><p class="font-serif text-sm sm:text-base text-slate-200 leading-relaxed">Yet physical strength alone is not why Highland memory still speaks his name. Ordained as minister of Clachan Lochbroom in 1745 just as Bonnie Prince Charlie raised the standard at Glenfinnan, Robertson was a staunch Hanoverian who pleaded from his pulpit with his young parish boys NOT to march. Many defied his counsel and joined Cromartie&#x27;s regiment anyway. When Culloden left those same boys rotting in irons aboard the Thames prison hulks at Tilbury facing hanging or plantation exile, Robertson owed their rebellion nothing—yet refused to abandon his flock. Walking over 500 miles south to London to confront the Duke of Cumberland face-to-face, Highland lore remembers the hand that braced the Fearn kirk arch closing around the Duke&#x27;s wrist until sweat broke on his brow and pardons were signed to bring the Lochbroom lads home. Fearn Abbey lay roofless for thirty winters until rebuilt in 1771–1772, but the measure of a shepherd still stands.</p>
+          </div>
+          <div class="pt-4 border-t border-white/10 font-serif text-xs sm:text-sm text-retinal-300 italic">
+            Inspired by subscriber @sarakdemir7987 and dedicated to the enduring memory of Rev. James Robertson (Am Ministear Làidir, c. 1701–1776), Rev. Donald Ross, and the parishes of Fearn Abbey in Easter Ross and Clachan Lochbroom.
+          </div>
+        </div>
+
+        <!-- Complete Verified Lyrics Vault -->
+        <div id="complete-lyrics" class="p-6 sm:p-8 lg:p-10 rounded-3xl bg-clydeslate-950 border-2 retinal-border space-y-6 shadow-2xl scroll-mt-24">
+          <div class="flex flex-wrap items-center justify-between gap-4 border-b border-white/10 pb-5">
+            <div>
+              <span class="font-mono text-[11px] uppercase tracking-wider text-retinal-400 font-bold block">Verified Publishing Text</span>
+              <h2 class="font-display text-2xl sm:text-3xl font-bold text-white">Complete Lyrics &mdash; The Lintel of Fearn Abbey</h2>
+            </div>
+            <div class="flex flex-wrap items-center gap-2">
+              <button
+                type="button"
+                onclick="copyDedicatedLyrics()"
+                id="btn-copy-dedicated-lyrics"
+                class="px-4 py-2 rounded-xl bg-retinal-500 hover:bg-retinal-400 text-clydeslate-950 font-mono text-xs font-bold inline-flex items-center gap-2 shadow transition-all"
+              >
+                <i class="fa-regular fa-copy" aria-hidden="true"></i>
+                <span id="label-copy-dedicated">Copy Complete Lyrics</span>
+              </button>
+              <button
+                type="button"
+                onclick="window.openBardNoteModal && window.openBardNoteModal(this.dataset.song, 'Singles Vault', 9)"
+                data-song="The Lintel of Fearn Abbey"
+                class="px-4 py-2 rounded-xl bg-amber-500/15 hover:bg-amber-500 text-amber-300 hover:text-clydeslate-950 border border-amber-400/50 font-mono text-xs font-bold inline-flex items-center gap-2 shadow transition-all focus:outline-none focus:ring-2 focus:ring-amber-400"
+                aria-label="Message the Bard about The Lintel of Fearn Abbey"
+                title="Send an email note directly to the Bard about this song"
+              >
+                <i class="fa-regular fa-envelope" aria-hidden="true"></i>
+                <span>Message the Bard</span>
+              </button>
+            </div>
+          </div>
+
+          <div id="lyrics-stanzas-grid" class="grid grid-cols-1 md:grid-cols-2 gap-4">
+            <div class="p-5 rounded-2xl bg-clydeslate-900/90 border border-white/10 space-y-1.5"><span class="text-retinal-400 font-mono text-xs font-bold uppercase tracking-wider block mb-2">[Spoken Intro]</span><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">Sunday, October tenth, seventeen forty-two, at Fearn Abbey in Easter Ross.</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">While Gaelic folk waited on the wet grass outside, lightning split that five hundred year sandstone roof in two.</div></div><div class="p-5 rounded-2xl bg-clydeslate-900/90 border border-white/10 space-y-1.5"><span class="text-retinal-400 font-mono text-xs font-bold uppercase tracking-wider block mb-2">[Verse 1]</span><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">Out in the kirkyard stood the Gaels beneath October rain</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">Waiting their turn to hear the Word across the Ross-shire plain</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">Inside the gentry took their seats beneath oak canopies</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">While barefoot crofters knelt below upon their calloused knees</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">Then thunder tore the northern wall five feet from eave to floor</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">No cry was heard before the sky came crashing through the door</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">Grey flagstones fell like winter hail across the crowded aisle</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">And turned five hundred years of prayer into a burial pile</div></div><div class="p-5 rounded-2xl bg-clydeslate-900/90 border border-white/10 space-y-1.5"><span class="text-retinal-400 font-mono text-xs font-bold uppercase tracking-wider block mb-2">[Verse 2]</span><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">Old Donald Ross lay pinned beneath the pulpit&#x27;s splintered oak</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">While forty neighbors breathed no more inside the mortar smoke</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">Young James had walked from Lochbroom&#x27;s shore to hear his mentor preach</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">And saw the eastern doorway arch begin to crack and breach</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">And down in Easter Ross today the parish elders tell</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">How James stepped underneath the beam before the archway fell</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">He set his broad back to the jamb, his shoulder to the sill</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">And held that broken lintel up by bone and iron will!</div></div><div class="p-5 rounded-2xl bg-clydeslate-900/90 border border-white/10 space-y-1.5"><span class="text-retinal-400 font-mono text-xs font-bold uppercase tracking-wider block mb-2">[Chorus]</span><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">Put your shoulder to the lintel when the ancient rafters give!</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">Hold the doorway in the rubble so the helpless ones may live!</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">Hold the doorway open wide</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">Not for silver on a cushion or a title carved in brass</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">Just a shepherd in the falling dust until the last ones pass!</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">From the shattered walls of Fearn unto the dark Thames prison tide</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">A man is measured by the weight he carries for his side!</div></div><div class="p-5 rounded-2xl bg-clydeslate-900/90 border border-white/10 space-y-1.5"><span class="text-retinal-400 font-mono text-xs font-bold uppercase tracking-wider block mb-2">[Verse 3]</span><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">Three winters turned in Lochbroom&#x27;s glen when Charlie raised his blade</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">James stood behind his pulpit rail against the white cockade</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">I begged those boys to keep their plows and spare their mothers&#x27; tears</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">They marched against my word at dawn and met the redcoat spears</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">When dark Culloden broke their ranks and locked them down below</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">Aboard the rotting Tilbury hulks where Thames&#x27;s dead waters flow</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">I hated every foolish drum that led my lads astray</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">Yet no true shepherd leaves his sheep to hang on judgement day!</div></div><div class="p-5 rounded-2xl bg-clydeslate-900/90 border border-white/10 space-y-1.5"><span class="text-retinal-400 font-mono text-xs font-bold uppercase tracking-wider block mb-2">[Bridge]</span><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">Five hundred miles through mire and frost he walked to London town</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">And stood before Duke Cumberland beneath a royal frown</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">The Butcher waved a soft white hand to bid the preacher go</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">And Highland memory still recalls the grip that answered no!</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">The hand that braced the Fearn kirk arch closed round that royal bone</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">Till sweat broke on the general&#x27;s brow like water wrung from stone!</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">I stood against their war, my Lord, I never wore their plaid</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">Yet I&#x27;ll not leave this London room without each Lochbroom lad!</div></div><div class="p-5 rounded-2xl bg-clydeslate-900/90 border border-white/10 space-y-1.5"><span class="text-retinal-400 font-mono text-xs font-bold uppercase tracking-wider block mb-2">[Chorus]</span><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">Put your shoulder to the lintel when the ancient rafters give!</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">Hold the doorway in the rubble so the helpless ones may live!</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">Hold the doorway open wide</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">Not for silver on a cushion or a title carved in brass</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">Just a shepherd in the falling dust until the last ones pass!</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">From the shattered walls of Fearn unto the dark Thames prison tide</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">A man is measured by the weight he carries for his side!</div></div><div class="p-5 rounded-2xl bg-clydeslate-900/90 border border-white/10 space-y-1.5"><span class="text-retinal-400 font-mono text-xs font-bold uppercase tracking-wider block mb-2">[Outro]</span><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">Thirty winters lay the roofless walls beneath the northern rain</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">Before they raised the Lamp of Ross above the fields again</div></div><div class="p-5 rounded-2xl bg-clydeslate-900/90 border border-white/10 space-y-1.5"><span class="text-retinal-400 font-mono text-xs font-bold uppercase tracking-wider block mb-2">[Spoken Outro]</span><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">In Easter Ross and Lochbroom, they still call James Robertson the Strong Minister.</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">Any man can preach when the rafters hold.</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">A shepherd holds the doorway when the sky comes down.</div></div>
+          </div>
+
+          <div class="pt-4 border-t border-white/10 flex flex-wrap items-center justify-between gap-3 font-mono text-xs text-clydemist-400">
+            <span>© 2026 The Shady River Bard / Shady River Homestead LLC. All rights reserved.</span>
+            <a href="../" class="text-retinal-400 hover:underline">&larr; Return to The Singles Vault (All 9 Singles)</a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- LIGHTBOX MODAL FOR BOOK PLATES & CINEMA STILLS -->
+  <div
+    id="plate-lightbox"
+    onclick="if(event.target === this) closePlateLightbox()"
+    class="fixed inset-0 z-50 hidden bg-black/90 backdrop-blur-md flex items-center justify-center p-4"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="lightbox-caption"
+  >
+    <div class="relative max-w-5xl w-full rounded-2xl overflow-hidden bg-clydeslate-950 border-2 retinal-border shadow-2xl">
+      <div class="p-3.5 border-b border-white/10 flex items-center justify-between gap-4">
+        <p id="lightbox-caption" class="font-mono text-xs sm:text-sm text-retinal-300 font-bold truncate"></p>
+        <button
+          type="button"
+          onclick="closePlateLightbox()"
+          class="px-3 py-1 rounded-lg bg-clydeslate-850 hover:bg-clydeslate-800 text-white font-mono text-xs font-bold"
+        >
+          Close [Esc]
+        </button>
+      </div>
+      <div class="bg-black flex items-center justify-center">
+        <img id="lightbox-img" src="" alt="" class="max-h-[80vh] w-auto object-contain">
+      </div>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="border-t border-white/10 bg-clydeslate-950 py-12 px-4 sm:px-6 lg:px-8 text-xs font-mono text-clydemist-400" role="contentinfo">
+    <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-6 text-center md:text-left">
+      <div class="flex items-center gap-3">
+        <img src="../../assets/images/logo-mark.webp" alt="The Shady River Bard" class="w-8 h-8 rounded-lg border border-retinal-400/40 object-contain">
+        <div class="space-y-1 text-left">
+          <p class="text-white font-semibold">&copy; 2026 The Shady River Bard &bull; The Shady River Homestead, LLC. All rights reserved.</p>
+          <p class="text-[11px] text-clydemist-400">
+            The Lintel of Fearn Abbey &bull; Interactive Historical Chronicle &amp; Singles Vault &bull; WCAG 2.1 AA Compliant
+          </p>
+        </div>
+      </div>
+      <div class="flex flex-wrap items-center justify-center gap-5">
+        <a href="../../" class="hover:text-retinal-400 transition-colors">&larr; The Shady River</a>
+        <a href="../" class="hover:text-retinal-400 transition-colors">Singles Vault (9)</a>
+        <a href="../../vault/" class="hover:text-retinal-400 transition-colors">28-Album Vault</a>
+        <a href="#hero-overview" class="hover:text-retinal-400 transition-colors">Back to Top &uarr;</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../../assets/js/a11y.js"></script>
+  <script src="../data/singles-data.js?v=20261204_09"></script>
+  <script>
+    (function() {
+      const CHAPTERS = [{"num": "01", "id": "chapter-01", "nav_label": "01. Porch Spark & Etymology", "folio_header": "CHAPTER I // COMMUNITY CO-CREATION & GAELIC ROOTS", "era_stamp": "Easter Ross & The Porch • Feàrna ('Alder Tree' / Pronounced 'Fern')", "classification": "DOCUMENTED PROVENANCE", "classification_tone": "emerald", "title": "Sparked on the Porch: From 'Feàrna' (The Alders) to 'The Lamp of the North'", "drop_lead": "This ballad began with a single listener comment on the porch. Channel regular @sarakdemir7987 left a note under 'The Weaver's Secret (Dyed in the Hodden Grey)' wondering if Fearn (Fern) Abbey in Easter Ross, Scotland might hold the spark for a song.", "body_paragraphs": ["As @sarakdemir7987 thoughtfully pointed out with 'Fearn (Fern)', the name derives from the Scottish Gaelic Feàrna—meaning 'Alder tree' (Manachainn Fheàrna, the Abbey of the Alders)—and is pronounced locally across Easter Ross just like 'Fern.'", "Honoring @sarakdemir7987's appreciation for authentic traditional Scottish acoustic roots, the musical arrangement weaves warm Highland smallpipes, low D tin whistle, weeping Highland fiddle, bodhrán, bowed cello, and fingerpicked acoustic guitar directly into the marrow of the song.", "Digging beneath those Easter Ross stones uncovered not a divisive Reformation feud, but a story of physical grit and moral grace that transcends every political and sectarian boundary: the life of Rev. James Robertson (c. 1701–1776), remembered in Gaelic as Am Ministear Làidir—'The Strong Minister.'"], "primary_source_box": {"badge": "THE PORCH EXCHANGE // SUBSCRIBER CO-CREATION CREDIT", "quote": "@sarakdemir7987: \"I wonder if Fearn (Fern) Abbey in Easter Ross, Scotland with its suitable period history might spark another song?\"\n\nThe Bard's Reply: \"Fearn Abbey—the 'Lamp of the North'—carries a heavy weight of history, from its monastic roots to that tragic Sunday in the 1700s when the stones came down. There's a particular kind of silence in those Easter Ross ruins that feels like it has a song waiting to be unearthed.\"", "citation": "— Community Exchange Under 'The Weaver's Secret (Dyed in the Hodden Grey)' (@TheShadyRiverBard)"}, "lyric_echo": "Sunday, October tenth, seventeen forty-two, at Fearn Abbey in Easter Ross. While Gaelic folk waited on the wet grass outside, lightning split that five hundred year sandstone roof in two.", "plate_primary": "assets/stills/00-fearn-lintel-tableau.webp", "plate_primary_caption": "Plate I: October 10, 1742 — Rev. James Robertson Bracing the Cracked Sandstone Lintel of Fearn Abbey While Silent Witness Bran Watches Beside the Lantern", "plate_secondary": "assets/stills/02-highland-oil-canvas.webp", "plate_secondary_caption": "Archival Study: Highland Oil-Canvas Interpretation of Fearn Abbey's Eastern Archway & Gaelic Witnesses in the Storm", "notes_title": "Dramatis Personae & Silent Witness of the 1742–1746 Chronicle", "notes": [{"tag": "MALE BARITONE LEAD // AM MINISTEAR LÀIDIR", "heading": "Rev. James Robertson (c. 1701–1776, Strong Minister of Lochbroom)", "text": "A plain-spoken, broad-shouldered Highlander from Atholl who served under Rev. Donald Ross before becoming minister of Clachan Lochbroom—legendary for both physical strength and fearless pastoral mercy."}, {"tag": "FEMALE MEZZO-SOPRANO // VOICE OF THE PARISH", "heading": "Mairead Ross (38yo Easter Ross & Lochbroom Parishioner)", "text": "Carrying the memory of both Easter Ross kirkyards and Wester Ross mothers waiting for sons chained on the Thames, Mairead anchors the song's Gaelic sorrow and steadfast endurance."}, {"tag": "THE MENTOR & SILENT WITNESS", "heading": "Rev. Donald Ross (Minister of Fearn) & Bran (Border Collie)", "text": "Donald Ross survived pinned beneath Fearn's shattered oak pulpit in 1742; outside on wet mossy sandstone beside a glowing 2400K brass lantern sits Bran, our stationary Scottish Border Collie witness."}]}, {"num": "02", "id": "chapter-02", "nav_label": "02. Lamp of the North (1238)", "folio_header": "CHAPTER II // FIVE HUNDRED YEARS OF STONE IN EASTER ROSS", "era_stamp": "c. 1220s – 1742 • Tarbat Peninsula, Easter Ross (Manachainn Rois)", "classification": "DOCUMENTED FACT", "classification_tone": "emerald", "title": "From White-Robed Canons to the Parish Kirk of Easter Ross", "drop_lead": "Founded originally near Edderton in the 1220s by Fearchar (Ferquhard), 1st Earl of Ross, and relocated around 1238 to fertile farmland on the Tarbat peninsula, Fearn Abbey was a Premonstratensian monastery revered across the Highlands as 'The Lamp of the North.'", "body_paragraphs": ["Unlike many southern Scottish abbeys dismantled into quarry stone after the 1560 Reformation, Fearn Abbey's lofty medieval sandstone nave remained standing and continued serving directly as the parish kirk of Fearn.", "Its eastern aisle housed the burial vault of the Chiefs of Clan Ross of Balnagown, while for two more centuries generations of Easter Ross ploughmen, fisherfolk, and barefoot crofters gathered every Sabbath beneath its steep, immensely heavy medieval roof of dressed grey flagstones.", "Five hundred years of North Sea gales and salt rain slowly strained the lime mortar binding those towering walls—setting the stage for an October afternoon when sky and stone collided."], "primary_source_box": {"badge": "ARCHITECTURAL RECORD // WHY WE FOCUSED ON 1742 INSTEAD OF 1528", "quote": "While boy-abbot Patrick Hamilton held Fearn's titular revenues at age 13 before his 1528 martyrdom far away in St Andrews (Fife), his story divides listeners along Reformation fault lines. What happened beneath Fearn's own roof in October 1742—and on the road to London in 1746—unites every listener around pure human courage.", "citation": "— Easter Ross Ecclesiastical Architecture & Parish Record (c. 1238–1742)"}, "lyric_echo": "And turned five hundred years of prayer into a burial pile ... Thirty winters lay the roofless walls beneath the northern rain / Before they raised the Lamp of Ross above the fields again", "plate_primary": "assets/stills/film-s09-lamp-of-the-north.webp", "plate_primary_caption": "Plate II: Fearn Abbey ('The Lamp of the North') Standing Beneath Gathering October Storm Clouds Over Easter Ross", "plate_secondary": "assets/stills/film-s05-highland-smallpipes.webp", "plate_secondary_caption": "35mm Cinema Frame: Warm Highland Smallpipes, Bellows & Chanter Honoring Traditional Scottish Instrumentation", "notes_title": "Three Architectural Pillars of Medieval Fearn Abbey", "notes": [{"tag": "FOUNDED c. 1220s – 1238 // EARL OF ROSS", "heading": "House of the White Premonstratensian Canons", "text": "Known as Manachainn Fheàrna ('Abbey of the Alders') and Manachainn Rois, Fearn stood as the spiritual and scholarly beacon of the northern shires."}, {"tag": "CLAN ROSS OF BALNAGOWN // BURIAL AISLE", "heading": "Where Chiefs and Barefoot Crofters Shared One Nave", "text": "Even after 1560, the abbey remained the living heart of the Easter Ross community—its vaulted stone choir and steep flagstone roof towering over the coastal plain."}, {"tag": "1742 TRANSFER // LOCHBROOM TO FEARN", "heading": "Rev. Donald Ross Arrives From Wester Ross", "text": "After eleven years serving remote Lochbroom, Rev. Donald Ross transferred east to Fearn in 1742—inviting his gifted former assistant James Robertson to visit."}]}, {"num": "03", "id": "chapter-03", "nav_label": "03. Black Sunday (Oct 10, 1742)", "folio_header": "CHAPTER III // LIGHTNING, OAK CANOPIES & THE GAELIC GRACE NOTE", "era_stamp": "Sunday, October 10, 1742 • Fearn Abbey Nave & Kirkyard, Easter Ross", "classification": "DOCUMENTED FACT", "classification_tone": "emerald", "title": "Black Sunday: When Five Hundred Years of Flagstone Fell Without a Cry", "drop_lead": "On Sunday, October 10, 1742, a violent autumn thunderstorm rolled inland off the Moray and Dornoch Firths while the parish filled Fearn Abbey's medieval nave.", "body_paragraphs": ["Contemporary letters dispatched from Edinburgh and printed in The Ipswich Journal recorded the disaster with chilling precision: lightning struck the ancient flagstone roof, tearing the northern sandstone wall nearly five feet deep along almost its entire length before dropping tons of masonry straight inward onto the congregation.", "The collapse happened so instantaneously that one eyewitness wrote 'no cry was heard till the noise of the fall was over,' followed by agonizing cries from beneath shattered grey flagstones and blinding clouds of lime dust. Between 36 and 50 parishioners were killed outright or died of their injuries.", "Two stark social ironies were explicitly preserved in the 1742 dispatches: inside the nave, local gentry (including the Laird of Auchinloch) survived by dropping beneath the heavy oak canopies and wooden tables of their private enclosed pews, while poorer crofters kneeling in the open center aisle bore the crushing weight. Outside on the wet kirkyard grass, dozens of native Gaelic-speaking Highlanders were spared by mere yards—waiting their turn outdoors while the English-language sermon took place inside."], "primary_source_box": {"badge": "CONTEMPORARY 1742 PRESS DISPATCH // THE IPSWICH JOURNAL (OCT 1742)", "quote": "Contemporary Edinburgh correspondence reported that lightning split the north wall nearly five feet deep and dropped the stone-flagged roof instantaneously—so fast that \"no cry was heard till the noise of the fall was over\"—killing between 36 and 50 worshippers, while the gentry ducked beneath heavy oak pew canopies and the Gaelic-speaking congregation stood safely outside in the rain.", "citation": "— Contemporary October 1742 Edinburgh Dispatches Printed in The Ipswich Journal & Presbytery Records"}, "lyric_echo": "Out in the kirkyard stood the Gaels beneath October rain ... Inside the gentry took their seats beneath oak canopies / While barefoot crofters knelt below upon their calloused knees / Then thunder tore the northern wall five feet from eave to floor", "plate_primary": "assets/stills/film-s04-lightning-splits-roof.webp", "plate_primary_caption": "Plate III: October 10, 1742 — Lightning Strikes Fearn Abbey's 500-Year-Old Sandstone Flagstone Roof", "plate_secondary": "assets/stills/film-s12-gentry-oak-canopies.webp", "plate_secondary_caption": "35mm Cinema Frame: Gentry Beneath Stout Oak Pew Canopies Moments Before the North Wall Split", "notes_title": "Two Documented Ironies of October 10, 1742", "notes": [{"tag": "CLASS SURVIVAL CONTRAST // OAK CANOPIES VS. OPEN AISLE", "heading": "Why Private Gentry Pews Deflected the Falling Stone", "text": "The Laird of Auchinloch and local gentry ducked beneath the heavy oak tables and canopies of enclosed pews until dug out alive, whereas barefoot crofters in the open aisle had zero shelter."}, {"tag": "THE GAELIC GRACE NOTE // BILINGUAL SABBATH CUSTOM", "heading": "Spared by Mere Yards on the Wet Kirkyard Grass", "text": "Because 18th-century Highland parishes held sequential English and Gaelic services, dozens of native Gaelic families were standing outdoors waiting their turn when the roof came down."}, {"tag": "THE PULPIT WRECKAGE // REV. DONALD ROSS", "heading": "The New Minister Pinned Alive Beneath Splintered Oak", "text": "Badly bruised and trapped near the shattered pulpit inside the choking lime dust lay Rev. Donald Ross—calling out from the rubble as rescuers scrambled."}]}, {"num": "04", "id": "chapter-04", "nav_label": "04. Am Ministear Làidir", "folio_header": "CHAPTER IV // THE SHOULDER BENEATH THE COLLAPSING STONE LINTEL", "era_stamp": "October 10, 1742 • Eastern Doorway of Fearn Abbey, Easter Ross", "classification": "CHERISHED HIGHLAND TRADITION", "classification_tone": "amber", "title": "Am Ministear Làidir: Holding the Doorway Open by Bone and Iron Will", "drop_lead": "Visiting Fearn Abbey that Sunday to hear his former Lochbroom mentor Rev. Donald Ross preach was James Robertson—a broad-shouldered Highland schoolmaster and catechist celebrated across Ross-shire for extraordinary physical power.", "body_paragraphs": ["Escaping the initial roof fall through blinding chalk-white lime mortar dust, Robertson rushed toward the principal eastern doorway where terrified women, elders, and survivors were scrambling over jagged flagstones toward the kirkyard rain.", "As enduring 19th-century Easter Ross and Ross-shire ecclesiastical histories tell it, Robertson saw the massive cracked sandstone doorway lintel tilting downward on its stone jamb—about to crash shut and seal everyone still trapped inside the ruined nave.", "Stepping squarely into the collapsing threshold, Robertson braced his broad back against the jamb, planted his muscular shoulder beneath the falling end of the stone lintel, and held that deadweight by bone and iron will until the surviving parishioners cleared the arch—before turning straight back into the ruin to heave the splintered oak pulpit off injured Donald Ross. From that afternoon onward, Gaelic speakers across Ross-shire called him Am Ministear Làidir—'The Strong Minister.'"], "primary_source_box": {"badge": "HISTORIAN TRANSPARENCY // HOW OUR LYRICS HONOR ORAL TRADITION", "quote": "\"And down in Easter Ross today the parish elders tell / How James stepped underneath the beam before the archway fell / He set his broad back to the jamb, his shoulder to the sill / And held that broken lintel up by bone and iron will!\"", "citation": "— Verse 2 (Explicitly Framing Ross-shire Oral Lore Alongside 1742 Parish Fact)"}, "lyric_echo": "Put your shoulder to the lintel when the ancient rafters give! / Hold the doorway in the rubble so the helpless ones may live! / Just a shepherd in the falling dust until the last ones pass!", "plate_primary": "assets/stills/film-s25-shoulder-braced-stone.webp", "plate_primary_caption": "Plate IV: Broad Shoulder & Forearm Braced Against the Shifting Red-and-Grey Sandstone Lintel of Fearn Abbey", "plate_secondary": "assets/stills/film-s30-lifts-pulpit-off-mentor.webp", "plate_secondary_caption": "35mm Cinema Frame: Returning Into the Mortar Smoke to Lift Splintered Oak Off Injured Mentor Rev. Donald Ross", "notes_title": "Why 'The Strong Minister' Endures in Gaelic Memory", "notes": [{"tag": "ZERO SELF-PROMOTION // SHEPHERD'S INSTINCT", "heading": "Stepping Inward While Everyone Else Ran Outward", "text": "Robertson held no noble title, silver cushion, or brass plaque—only mud-caked boots, mortar-streaked wool, and an unshakeable refusal to leave his neighbors behind."}, {"tag": "LOYALTY TO HIS MENTOR // REV. DONALD ROSS", "heading": "Going Back Inside Once the Threshold Cleared", "text": "After holding the exit for fleeing families, Robertson returned into the unstable ruin to pull his badly injured friend and predecessor Rev. Donald Ross alive from the pulpit debris."}, {"tag": "COPPERPLATE & OIL TRADITION // VISUAL RELIC", "heading": "The Cracked Sandstone Archway as Moral Metaphor", "text": "Across Highland memory, holding the lintel at Fearn became the physical emblem of a lifetime spent bearing the weight of his parish."}]}, {"num": "05", "id": "chapter-05", "nav_label": "05. 500 Miles to London (1746)", "folio_header": "CHAPTER V // THE HANOVERIAN MINISTER WHO SAVED HIS JACOBITE FLOCK", "era_stamp": "Summer 1745 – Autumn 1746 • Clachan Lochbroom, Culloden, Tilbury Hulks & London", "classification": "FACT + FOLKLORE TRADITION", "classification_tone": "retinal", "title": "They Marched Against His Warning—He Walked 500 Miles to Save Them Anyway", "drop_lead": "Three winters after Fearn Abbey fell, in 1745, James Robertson was ordained parish minister of Clachan Lochbroom (near Ullapool in Wester Ross)—just as Bonnie Prince Charlie raised the Jacobite standard at Glenfinnan.", "body_paragraphs": ["Here is where physical strength becomes timeless moral greatness. Politically and theologically, Rev. James Robertson was a staunch Presbyterian Whig and Hanoverian. When the Earl of Cromartie rallied Ross-shire men for Prince Charles, Robertson stood behind his Lochbroom pulpit and pleaded with his young parish boys NOT to march, warning them plainly that the rebellion would bring ruin on their glens. Many hot-blooded young lads ignored his warning and marched anyway.", "After Culloden (April 1746) and the capture of Cromartie's regiment in Sutherland, scores of those defiant Lochbroom husbands and sons were clapped in irons, shipped south to the Thames, and packed into rotting prison hulks at Tilbury Fort and Southwark jails awaiting hanging or plantation exile under Prince William Augustus, Duke of Cumberland.", "Nobody in London could fault James Robertson—he had opposed the Rising and risked his own safety carrying government dispatches. He owed their rebellion nothing. Yet those freezing men were his parish. Traveling over 500 miles south to London, Robertson used his unimpeachable loyalty to win clemency for Lochbroom prisoners (including local smith Alexander Gower / Gobha). In cherished Highland folklore, when Cumberland curtly refused mercy and offered a dismissive hand, the iron grip that had braced Fearn's lintel closed around the Duke's knuckles until sweat beaded on his brow—refusing to let go until pardons were signed to bring his Lochbroom lads home."], "primary_source_box": {"badge": "THE MORAL CRUX // SHEPHERD ABOVE POLITICAL FACTION (1746)", "quote": "\"I stood against their war, my Lord, I never wore their plaid / Yet I'll not leave this London room without each Lochbroom lad!\"", "citation": "— Bridge of 'The Lintel of Fearn Abbey' (Historical 1746 Intercession & Ross-shire Handshake Lore)"}, "lyric_echo": "I begged those boys to keep their plows and spare their mothers' tears / They marched against my word at dawn ... Five hundred miles through mire and frost he walked to London town", "plate_primary": "assets/stills/film-s46-iron-highland-grip.webp", "plate_primary_caption": "Plate V: London, 1746 — The Mud-Stained Highland Grip That Answered 'No' Until Pardons Were Signed for Lochbroom", "plate_secondary": "assets/stills/film-s40-tilbury-hulk-chains.webp", "plate_secondary_caption": "35mm Cinema Frame: Captured Lochbroom Lads Locked Below Deck Aboard the Rotting Thames Prison Hulks at Tilbury", "notes_title": "Three Stages of the 1745–1746 Redemption Arc", "notes": [{"tag": "AUTUMN 1745 // CLACHAN LOCHBROOM PULPIT", "heading": "Speaking Hard Truth Before the Drumbeat", "text": "Robertson never flattered his congregation into doom: he stood firmly against the white cockade and begged mothers' sons to stay by their plows."}, {"tag": "SUMMER 1746 // 500+ MILES TO LONDON (DOCUMENTED FACT)", "heading": "Spending His Own Political Credit for Boys Who Defied Him", "text": "Because Robertson had actively supported the Crown, London officials had to hear him—and he spent every ounce of that standing to free captured Jacobite parishioners."}, {"tag": "HIGHLAND FOLKLORE // THE 'WHALEBONE' HANDSHAKE", "heading": "The Grip That Cracked Royal Indifference", "text": "Remembered across Lochbroom and Ross-shire as the ultimate showdown between an empire's arrogance and a shepherd's iron resolve—ending with crimson wax pressed onto release warrants."}]}, {"num": "06", "id": "chapter-06", "nav_label": "06. Fact vs. Lore & 1772 Rebuild", "folio_header": "CHAPTER VI // THIRTY WINTERS ROOFLESS & HISTORIAN'S LEDGER", "era_stamp": "1742 – 1772 – 1776 – Present • Restored Fearn Abbey & Lochbroom", "classification": "VERIFIED ARCHIVE", "classification_tone": "emerald", "title": "Thirty Winters Beneath the Rain—And The Lamp Raised Again (1772)", "drop_lead": "After October 10, 1742, Fearn Abbey's shattered walls stood open and roofless to thirty Highland winters while the parish worshipped outdoors or in temporary shelters—until the church was finally rebuilt and re-roofed in 1771–1772.", "body_paragraphs": ["Rev. Donald Ross survived his 1742 pulpit injuries and served his parish until his death in 1775. Over in Wester Ross, Rev. James Robertson—Am Ministear Làidir—shepherded Clachan Lochbroom for thirty-one years until his death in 1776, remembered equally for his fierce learning, his thunderous Gaelic preaching, his legendary strength, and the compassion that brought his parish boys back from the Thames.", "Today, Fearn Abbey still stands in peaceful golden stone among the fields of Easter Ross—its mended walls and ancient Clan Ross aisle quietly reminding every traveler that any man can preach when the rafters hold, while a true shepherd holds the doorway when the sky comes down."], "primary_source_box": {"badge": "EPILOGUE // THE MEASURE OF A SHEPHERD (1742–1776)", "quote": "\"In Easter Ross and Lochbroom, they still call James Robertson the Strong Minister.\nAny man can preach when the rafters hold.\nA shepherd holds the doorway when the sky comes down.\"", "citation": "— Spoken Epilogue of 'The Lintel of Fearn Abbey' • Dedicated to @sarakdemir7987 & Easter Ross"}, "lyric_echo": "Thirty winters lay the roofless walls beneath the northern rain / Before they raised the Lamp of Ross above the fields again", "plate_primary": "assets/stills/film-s61-restored-lamp-of-ross.webp", "plate_primary_caption": "Plate VI: 1771–1772 — Restored Fearn Abbey ('The Lamp of the North') Rising Above the Fields of Easter Ross Again", "plate_secondary": "assets/stills/03-copperplate-etching.webp", "plate_secondary_caption": "Archival Copperplate Study: Broadsheet Etching of 'Am Ministear Làidir' Holding the Cracked Archway in October Rain", "notes_title": "Three Takeaways for Visitors & Family Historians", "notes": [{"tag": "EASTER ROSS & WESTER ROSS ROOTS", "heading": "Clan Ross, Clan Robertson (Donnachaidh) & Clan Munro", "text": "The story links both coasts of Ross-shire: Fearn Abbey near Tain & Balnagown on the eastern Tarbat peninsula, and Clachan Lochbroom near Ullapool on the western firth."}, {"tag": "PRONUNCIATION GUIDE // FEÀRNA = 'FERN'", "heading": "Why Locals Say 'Fern' Abbey", "text": "Rooted in Gaelic Feàrna (alder tree), Fearn is pronounced just like 'Fern'—honored phonetically in both our vocals and our historical notes."}, {"tag": "HISTORIAN HONESTY // ZERO CONFUSION", "heading": "Documented 1742 Dispatches + Honored Oral Tradition", "text": "Explore the interactive Fact vs. Oral Tradition Verification Ledger directly below to see exactly how every event in the ballad is classified."}]}];
+      const STORY_CHAPTERS = [{"time": "0:00", "scenes": "Chapter I", "title": "October 10, 1742 — Lightning Over 'The Lamp of the North'", "still": "assets/stills/film-s04-lightning-splits-roof.webp", "note": "Spoken cold open over bowed cello and low D whistle as lightning splits five hundred years of Easter Ross sandstone."}, {"time": "0:21", "scenes": "Chapter II", "title": "Highland Smallpipes, Fiddle & Low Whistle Over Easter Ross", "still": "assets/stills/film-s05-highland-smallpipes.webp", "note": "Traditional Highland smallpipes, acoustic guitar, bodhrán, and fiddle honor @sarakdemir7987's acoustic roots across wet Ross-shire turf."}, {"time": "0:51", "scenes": "Chapter III", "title": "Gaelic Folk in the Rain, Oak Canopies & Falling Stone", "still": "assets/stills/film-s03-gaelic-flock-rain.webp", "note": "Mairead's haunting Scottish mezzo-soprano contrasts Gaelic families waiting outdoors against gentry canopies and barefoot crofters inside."}, {"time": "1:33", "scenes": "Chapter IV", "title": "Donald Ross at the Pulpit & The Shoulder Beneath the Lintel", "still": "assets/stills/film-s25-shoulder-braced-stone.webp", "note": "Visiting from Lochbroom, James Robertson steps under the cracking eastern arch and holds the stone up by bone and iron will."}, {"time": "2:11", "scenes": "Chapter V", "title": "Put Your Shoulder to the Lintel When the Rafters Give", "still": "assets/stills/film-s27-heroic-lintel-storm.webp", "note": "Soaring duet Chorus erupts across the storm-lit threshold before James turns back into the dust to lift splintered oak off Donald Ross."}, {"time": "2:50", "scenes": "Chapter VI", "title": "Lochbroom 1745 & Chains Aboard the Tilbury Prison Hulks", "still": "assets/stills/film-s40-tilbury-hulk-chains.webp", "note": "Ordained in Lochbroom, Robertson begs his boys not to wear the white cockade—then grieves when Culloden locks them in Tilbury holds."}, {"time": "3:26", "scenes": "Chapter VII", "title": "Five Hundred Miles to London & The Grip That Answered No", "still": "assets/stills/film-s46-iron-highland-grip.webp", "note": "Walking through mire and frost to confront Duke Cumberland, the hand that braced Fearn's arch closes round royal bone until pardons are sealed."}, {"time": "4:04", "scenes": "Chapter VIII", "title": "From the Shattered Walls of Fearn to the Dark Thames Tide", "still": "assets/stills/film-s53-tilbury-fetters-unlocked.webp", "note": "Iron fetters unlock on the Thames pier and the Strong Minister leads his freed Lochbroom lads north to tearful shore embraces."}, {"time": "4:48", "scenes": "Chapter IX", "title": "Thirty Winters Roofless & The Measure of a Shepherd", "still": "assets/stills/film-s61-restored-lamp-of-ross.webp", "note": "After thirty winters beneath northern rain, the Lamp of Ross rises again above Easter Ross fields in quiet golden sunbreak."}, {"time": "5:17", "scenes": "Chapter X", "title": "Highland Smallpipes & Guitar Finale Over Restored Fearn", "still": "assets/stills/film-s68-fearn-golden-beacon.webp", "note": "Triumphant 29-second smallpipes and folk-rock guitar coda over restored Fearn Abbey: 'A shepherd holds the doorway when the sky comes down.'"}];
+      const HERO_STILLS = [{"src": "assets/art/the-lintel-of-fearn-abbey-cover.webp", "label": "October 10, 1742 • Fearn Abbey, Easter Ross", "caption": "Rev. James Robertson ('Am Ministear Làidir') Holding the Cracked Sandstone Lintel"}, {"src": "assets/stills/00-fearn-lintel-tableau.webp", "label": "Widescreen 35mm Cinema Frame • Storm-Slate & Lantern Amber", "caption": "The Collapsing Eastern Archway & Silent Witness Bran Keeping Vigil in the Rain"}, {"src": "assets/stills/film-s46-iron-highland-grip.webp", "label": "London, Autumn 1746 • 500 Miles From Lochbroom", "caption": "'The Hand That Braced the Fearn Kirk Arch Closed Round That Royal Bone'"}, {"src": "assets/stills/02-highland-oil-canvas.webp", "label": "Archival Highland Oil Study • Easter Ross", "caption": "Gaelic Witnesses Outside the Kirkyard & The Strong Minister at the Threshold"}, {"src": "assets/stills/film-s61-restored-lamp-of-ross.webp", "label": "1771–1772 Restoration • Easter Ross", "caption": "'Before They Raised the Lamp of Ross Above the Fields Again'"}];
+      const FACT_LEDGER = [{"element": "Fearn Abbey founded c. 1238 ('The Lamp of the North')", "category": "fact", "badge": "Documented Fact", "notes": "Premonstratensian abbey founded by Fearchar, 1st Earl of Ross; continued post-1560 as Fearn parish kirk."}, {"element": "Roof collapse on Sunday, Oct 10, 1742 (36–50 killed)", "category": "fact", "badge": "Documented Fact", "notes": "Recorded in contemporary 1742 Edinburgh letters printed in The Ipswich Journal and presbytery records; kirk lay roofless until 1771–1772."}, {"element": "Gentry survived under oak pew canopies; Gaelic speakers spared outside", "category": "fact", "badge": "Documented Fact", "notes": "Explicitly documented in October 1742 Edinburgh correspondence (Laird of Auchinloch & bilingual Sabbath custom)."}, {"element": "Rev. Donald Ross injured at pulpit; James Robertson visiting", "category": "fact", "badge": "Documented Fact", "notes": "Donald Ross transferred from Lochbroom to Fearn in 1742; Robertson succeeded him at Lochbroom (1745–1776)."}, {"element": "James Robertson bracing the falling sandstone lintel on his shoulder", "category": "tradition", "badge": "Cherished Ross-shire Tradition", "notes": "Preserved across 19th-century Ross-shire ecclesiastical histories explaining his Gaelic title Am Ministear Làidir; framed honestly in Verse 2 ('And down in Easter Ross today the parish elders tell...')."}, {"element": "Hanoverian minister traveling 500+ miles to London in 1746 to free Lochbroom Jacobites", "category": "fact", "badge": "Documented Fact", "notes": "Robertson opposed the 1745 Rising yet used his unimpeachable government loyalty in London to secure clemency for captured Lochbroom parishioners held at Tilbury/Southwark."}, {"element": "Crushing the Duke of Cumberland's hand until pardons were signed", "category": "tradition", "badge": "Highland Folklore Tradition", "notes": "Beloved Lochbroom & Ross-shire oral lore celebrating Robertson's fearless advocacy; framed explicitly in the Bridge ('And Highland memory still recalls...')."}];
+
+      let currentHeroIdx = 0;
+      let currentSpreadIdx = 0;
+      let currentReaderMode = 'chronicle';
+
+      function escapeHtml(str) {
+        if (!str) return '';
+        return String(str)
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;')
+          .replace(/'/g, '&#039;');
+      }
+
+      function tonePillClass(tone) {
+        if (tone === 'emerald') return 'bg-emerald-950/90 border-emerald-400/50 text-emerald-300';
+        if (tone === 'amber') return 'bg-amber-950/90 border-amber-400/50 text-amber-300';
+        return 'bg-retinal-950/90 border-retinal-400/50 text-retinal-300';
+      }
+
+      // 1. Hero Stills
+      function renderHeroStills() {
+        const strip = document.getElementById('hero-stills-strip');
+        if (!strip) return;
+        strip.innerHTML = HERO_STILLS.map((st, idx) => `
+          <button
+            type="button"
+            onclick="selectHeroStill(${idx})"
+            class="rounded-xl overflow-hidden border-2 ${idx === 0 ? 'border-amber-400' : 'border-white/15 hover:border-retinal-400'} aspect-video bg-black transition-all focus:outline-none focus:ring-2 focus:ring-amber-400"
+            title="${escapeHtml(st.caption)}"
+          >
+            <img src="${escapeHtml(st.src)}" alt="${escapeHtml(st.caption)}" class="w-full h-full object-cover">
+          </button>
+        `).join('');
+      }
+
+      window.selectHeroStill = function(idx) {
+        const st = HERO_STILLS[idx];
+        if (!st) return;
+        currentHeroIdx = idx;
+        const img = document.getElementById('hero-showcase-img');
+        const cap = document.getElementById('hero-showcase-caption');
+        const lbl = document.getElementById('hero-showcase-label');
+        if (img) img.src = st.src;
+        if (cap) cap.textContent = st.caption;
+        if (lbl) lbl.textContent = st.label;
+        const strip = document.getElementById('hero-stills-strip');
+        if (strip) {
+          Array.from(strip.children).forEach((btn, i) => {
+            btn.className = `rounded-xl overflow-hidden border-2 ${i === idx ? 'border-amber-400 scale-105' : 'border-white/15 hover:border-retinal-400'} aspect-video bg-black transition-all`;
+          });
+        }
+      };
+
+      window.openCurrentHeroLightbox = function() {
+        const st = HERO_STILLS[currentHeroIdx] || HERO_STILLS[0];
+        if (st) openPlateLightbox(st.src, `${st.label} — ${st.caption}`);
+      };
+
+      // 2. Render PC-First Scrolling Exhibition Chronicle
+      function renderScrollingChronicle() {
+        const rail = document.getElementById('chronicle-rail-nav');
+        const stream = document.getElementById('chronicle-chapters-stream');
+        if (!rail || !stream) return;
+
+        rail.innerHTML = CHAPTERS.map((ch, idx) => `
+          <a
+            href="#${ch.id}"
+            data-rail-idx="${idx}"
+            class="rail-item ${idx === 0 ? 'active' : ''} shrink-0 lg:shrink px-3 py-2 rounded-xl border border-white/10 hover:border-retinal-400/50 text-clydemist-300 hover:text-white transition-all flex items-center justify-between gap-2"
+          >
+            <span class="truncate">${escapeHtml(ch.nav_label)}</span>
+            <i class="fa-solid fa-chevron-right text-[9px] opacity-60 hidden lg:inline" aria-hidden="true"></i>
+          </a>
+        `).join('');
+
+        stream.innerHTML = CHAPTERS.map((ch, idx) => `
+          <article id="${ch.id}" data-chapter-idx="${idx}" class="scroll-mt-24 rounded-3xl bg-clydeslate-950/95 border border-retinal-400/30 shadow-2xl overflow-hidden">
+            <!-- Chapter Top Banner -->
+            <div class="p-6 sm:p-8 lg:p-10 space-y-6">
+              <div class="flex flex-wrap items-center justify-between gap-2 border-b border-white/10 pb-4 font-mono text-[11px]">
+                <span class="text-amber-400 font-bold uppercase tracking-wider">${escapeHtml(ch.folio_header)}</span>
+                <span class="px-2.5 py-0.5 rounded-full border ${tonePillClass(ch.classification_tone)} font-bold uppercase tracking-wider text-[10px]">
+                  ${escapeHtml(ch.classification)}
+                </span>
+              </div>
+
+              <div class="space-y-2.5">
+                <span class="inline-block px-2.5 py-0.5 rounded bg-retinal-950 border border-retinal-400/40 text-retinal-300 font-mono text-[10px] font-semibold">
+                  ${escapeHtml(ch.era_stamp)}
+                </span>
+                <h3 class="font-display text-2xl sm:text-3xl lg:text-4xl font-extrabold text-white leading-tight">
+                  ${escapeHtml(ch.title)}
+                </h3>
+              </div>
+
+              <!-- Dual High-Res Cinema Plates -->
+              <div class="grid grid-cols-1 md:grid-cols-12 gap-4">
+                <div class="md:col-span-7 rounded-2xl overflow-hidden bg-black border-2 border-retinal-400/45 shadow-lg group cursor-pointer" onclick="openPlateLightbox('${escapeHtml(ch.plate_primary)}', '${escapeHtml(ch.plate_primary_caption)}')">
+                  <div class="relative aspect-video overflow-hidden">
+                    <img src="${escapeHtml(ch.plate_primary)}" alt="${escapeHtml(ch.plate_primary_caption)}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy">
+                    <span class="absolute top-2.5 right-2.5 px-2.5 py-1 rounded-lg bg-black/80 text-amber-300 font-mono text-[10px] font-bold">
+                      <i class="fa-solid fa-magnifying-glass-plus mr-1"></i>Enlarge Plate
+                    </span>
+                  </div>
+                  <div class="p-3 bg-clydeslate-900 font-mono text-[11px] text-amber-200 leading-snug border-t border-white/10">
+                    ${escapeHtml(ch.plate_primary_caption)}
+                  </div>
+                </div>
+                <div class="md:col-span-5 rounded-2xl overflow-hidden bg-black border border-white/15 shadow-lg group cursor-pointer flex flex-col justify-between" onclick="openPlateLightbox('${escapeHtml(ch.plate_secondary)}', '${escapeHtml(ch.plate_secondary_caption)}')">
+                  <div class="relative aspect-video overflow-hidden">
+                    <img src="${escapeHtml(ch.plate_secondary)}" alt="${escapeHtml(ch.plate_secondary_caption)}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy">
+                    <span class="absolute top-2.5 right-2.5 px-2 py-0.5 rounded bg-black/80 text-slate-200 font-mono text-[10px]">
+                      <i class="fa-solid fa-expand"></i>
+                    </span>
+                  </div>
+                  <div class="p-3 bg-clydeslate-900 font-mono text-[11px] text-clydemist-300 leading-snug border-t border-white/10 flex-grow">
+                    ${escapeHtml(ch.plate_secondary_caption)}
+                  </div>
+                </div>
+              </div>
+
+              <!-- Narrative Body -->
+              <div class="space-y-4">
+                <p class="chronicle-dropcap font-serif text-base sm:text-lg text-amber-100 leading-relaxed">
+                  ${escapeHtml(ch.drop_lead)}
+                </p>
+                ${(ch.body_paragraphs || []).map(p => `<p class="font-serif text-sm sm:text-base text-slate-200 leading-relaxed">${escapeHtml(p)}</p>`).join('')}
+              </div>
+
+              <!-- Primary Source Archival Box -->
+              <div class="p-5 rounded-2xl bg-amber-950/30 border-l-4 border-amber-400 border border-amber-400/35 space-y-2 shadow-inner">
+                <div class="flex items-center gap-1.5 font-mono text-[10px] text-amber-300 font-bold uppercase tracking-wider">
+                  <i class="fa-solid fa-scroll text-amber-400" aria-hidden="true"></i>
+                  <span>${escapeHtml(ch.primary_source_box.badge)}</span>
+                </div>
+                <p class="font-serif text-xs sm:text-sm text-slate-100 italic leading-relaxed whitespace-pre-line">${escapeHtml(ch.primary_source_box.quote)}</p>
+                <div class="font-mono text-[10px] text-retinal-400">${escapeHtml(ch.primary_source_box.citation)}</div>
+              </div>
+
+              <!-- Three Contextual Field Notes -->
+              <div class="space-y-3 pt-2">
+                <div class="font-mono text-xs text-retinal-400 font-bold uppercase tracking-wider flex items-center gap-2">
+                  <i class="fa-solid fa-compass-drafting text-amber-400" aria-hidden="true"></i>
+                  <span>${escapeHtml(ch.notes_title)}</span>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-3.5">
+                  ${(ch.notes || []).map(n => `
+                    <div class="p-4 rounded-xl bg-clydeslate-900/90 border border-retinal-400/25 space-y-1.5">
+                      <span class="font-mono text-[10px] text-amber-400 font-bold uppercase tracking-wider block">${escapeHtml(n.tag)}</span>
+                      <h4 class="font-display text-sm font-bold text-white leading-snug">${escapeHtml(n.heading)}</h4>
+                      <p class="font-sans text-xs text-clydemist-200 leading-relaxed">${escapeHtml(n.text)}</p>
+                    </div>
+                  `).join('')}
+                </div>
+              </div>
+
+              <!-- Lyric Echo Footer -->
+              <div class="p-4 rounded-xl bg-clydeslate-900/80 border border-white/10 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                <div>
+                  <span class="font-mono text-[9px] uppercase tracking-widest text-retinal-400 block mb-0.5">Verbatim Song Lyric Echo</span>
+                  <p class="font-serif text-xs sm:text-sm italic text-slate-200">&ldquo;${escapeHtml(ch.lyric_echo)}&rdquo;</p>
+                </div>
+                ${idx < CHAPTERS.length - 1 ? `
+                  <a href="#${CHAPTERS[idx + 1].id}" class="shrink-0 px-3.5 py-2 rounded-lg bg-amber-500/15 hover:bg-amber-500 text-amber-300 hover:text-clydeslate-950 border border-amber-400/40 font-mono text-[11px] font-bold transition-all">
+                    Next: Ch. ${CHAPTERS[idx + 1].num} &darr;
+                  </a>
+                ` : `
+                  <a href="#fact-ledger" class="shrink-0 px-3.5 py-2 rounded-lg bg-emerald-500/15 hover:bg-emerald-500 text-emerald-300 hover:text-clydeslate-950 border border-emerald-400/40 font-mono text-[11px] font-bold transition-all">
+                    Fact vs. Lore Ledger &darr;
+                  </a>
+                `}
+              </div>
+            </div>
+          </article>
+        `).join('');
+
+        // Scroll-Spy for Sticky Left Rail
+        const articles = stream.querySelectorAll('article[data-chapter-idx]');
+        if ('IntersectionObserver' in window && articles.length) {
+          const obs = new IntersectionObserver((entries) => {
+            entries.forEach((entry) => {
+              if (entry.isIntersecting) {
+                const activeIdx = parseInt(entry.target.dataset.chapterIdx, 10);
+                rail.querySelectorAll('a[data-rail-idx]').forEach((a) => {
+                  const i = parseInt(a.dataset.railIdx, 10);
+                  a.classList.toggle('active', i === activeIdx);
+                });
+                const pctEl = document.getElementById('chronicle-progress-pct');
+                const barEl = document.getElementById('chronicle-progress-bar');
+                if (pctEl) pctEl.textContent = `${activeIdx + 1} / ${CHAPTERS.length}`;
+                if (barEl) barEl.style.width = `${((activeIdx + 1) / CHAPTERS.length) * 100}%`;
+              }
+            });
+          }, { rootMargin: '-25% 0px -55% 0px', threshold: 0.05 });
+          articles.forEach(a => obs.observe(a));
+        }
+      }
+
+      // 3. Optional Click-a-Page Spread Mode (Click Left Page = Prev, Click Right Page = Next)
+      function renderSpreadMode() {
+        const tabs = document.getElementById('spread-chapter-tabs');
+        const grid = document.getElementById('spread-content-grid');
+        const counter = document.getElementById('spread-counter-label');
+        const dots = document.getElementById('spread-dots');
+        const frame = document.getElementById('spread-book-frame');
+        const ch = CHAPTERS[currentSpreadIdx];
+        if (!ch || !grid) return;
+
+        if (counter) counter.textContent = `Chapter ${currentSpreadIdx + 1} of ${CHAPTERS.length} • ${ch.nav_label}`;
+
+        if (tabs) {
+          tabs.innerHTML = CHAPTERS.map((c, i) => `
+            <button
+              type="button"
+              onclick="goToSpread(${i})"
+              class="px-2.5 py-2 rounded-t-xl border font-bold truncate text-left transition-all ${i === currentSpreadIdx ? 'bg-amber-500/20 border-amber-400 text-amber-200' : 'bg-clydeslate-900 hover:bg-clydeslate-800 border-white/15 text-clydemist-300'}"
+            >
+              <span class="block text-[9px] text-amber-400">Chapter ${c.num}</span>
+              <span class="truncate block">${escapeHtml(c.nav_label.replace(/^\d+\.\s*/, ''))}</span>
+            </button>
+          `).join('');
+        }
+
+        if (dots) {
+          dots.innerHTML = CHAPTERS.map((c, i) => `
+            <button
+              type="button"
+              onclick="goToSpread(${i})"
+              aria-label="Go to Chapter ${i + 1}"
+              class="w-3 h-3 rounded-full transition-all ${i === currentSpreadIdx ? 'bg-amber-400 scale-125' : 'bg-clydeslate-700 hover:bg-retinal-400'}"
+            ></button>
+          `).join('');
+        }
+
+        const canPrev = currentSpreadIdx > 0;
+        const canNext = currentSpreadIdx < CHAPTERS.length - 1;
+
+        grid.innerHTML = `
+          <!-- LEFT PAGE (CLICK ANYWHERE TO GO BACK) -->
+          <div
+            onclick="handlePageSurfaceClick(event, -1)"
+            class="lg:col-span-6 spread-page ${canPrev ? 'spread-page-clickable' : ''} p-6 sm:p-8 lg:p-10 flex flex-col justify-between gap-6 border-b lg:border-b-0 lg:border-r border-white/10"
+            title="${canPrev ? 'Click left page for previous chapter' : 'Opening chapter'}"
+          >
+            <div class="space-y-4">
+              <div class="flex items-center justify-between font-mono text-[11px] border-b border-retinal-400/25 pb-2.5">
+                <span class="text-amber-400 font-bold uppercase">${escapeHtml(ch.folio_header)}</span>
+                <span class="text-clydemist-400">Ch. ${ch.num}</span>
+              </div>
+              <h3 class="font-display text-xl sm:text-3xl font-extrabold text-white leading-tight">${escapeHtml(ch.title)}</h3>
+              <p class="chronicle-dropcap font-serif text-sm sm:text-base text-amber-100 leading-relaxed">${escapeHtml(ch.drop_lead)}</p>
+              ${(ch.body_paragraphs || []).map(p => `<p class="font-serif text-sm text-slate-200 leading-relaxed">${escapeHtml(p)}</p>`).join('')}
+              <div class="p-4 rounded-xl bg-amber-950/30 border-l-4 border-amber-400 border border-amber-400/30 space-y-1.5">
+                <span class="font-mono text-[10px] text-amber-300 font-bold uppercase block">${escapeHtml(ch.primary_source_box.badge)}</span>
+                <p class="font-serif text-xs text-slate-100 italic whitespace-pre-line">${escapeHtml(ch.primary_source_box.quote)}</p>
+              </div>
+            </div>
+            <div class="pt-3 border-t border-white/10 flex items-center justify-between font-mono text-[11px] text-clydemist-400">
+              <span class="turn-hint">${canPrev ? '&larr; Click Left Page for Previous Chapter' : 'Opening Chapter'}</span>
+              <span>Left Folio</span>
+            </div>
+          </div>
+
+          <!-- RIGHT PAGE (CLICK ANYWHERE TO TURN FORWARD) -->
+          <div
+            onclick="handlePageSurfaceClick(event, 1)"
+            class="lg:col-span-6 spread-page ${canNext ? 'spread-page-clickable' : ''} p-6 sm:p-8 lg:p-10 flex flex-col justify-between gap-6"
+            title="${canNext ? 'Click right page for next chapter' : 'Final chapter (click to return to Ch. 1)'}"
+          >
+            <div class="space-y-5">
+              <div class="flex items-center justify-between font-mono text-[11px] border-b border-retinal-400/25 pb-2.5">
+                <span class="text-clydemist-300 uppercase">Archival Plates &amp; Field Notes</span>
+                <span class="px-2 py-0.5 rounded-full border ${tonePillClass(ch.classification_tone)} text-[10px] font-bold">${escapeHtml(ch.classification)}</span>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-12 gap-3">
+                <div class="sm:col-span-7 rounded-xl overflow-hidden bg-black border-2 border-retinal-400/45 cursor-pointer group" onclick="event.stopPropagation(); openPlateLightbox('${escapeHtml(ch.plate_primary)}', '${escapeHtml(ch.plate_primary_caption)}')">
+                  <div class="relative aspect-video overflow-hidden">
+                    <img src="${escapeHtml(ch.plate_primary)}" alt="${escapeHtml(ch.plate_primary_caption)}" class="w-full h-full object-cover group-hover:scale-105 transition-transform">
+                    <span class="absolute top-2 right-2 px-2 py-0.5 rounded bg-black/80 text-amber-300 font-mono text-[9px] font-bold">Enlarge</span>
+                  </div>
+                  <div class="p-2 bg-clydeslate-950 font-mono text-[10px] text-amber-200">${escapeHtml(ch.plate_primary_caption)}</div>
+                </div>
+                <div class="sm:col-span-5 rounded-xl overflow-hidden bg-black border border-white/20 cursor-pointer group flex flex-col justify-between" onclick="event.stopPropagation(); openPlateLightbox('${escapeHtml(ch.plate_secondary)}', '${escapeHtml(ch.plate_secondary_caption)}')">
+                  <div class="relative aspect-video overflow-hidden">
+                    <img src="${escapeHtml(ch.plate_secondary)}" alt="${escapeHtml(ch.plate_secondary_caption)}" class="w-full h-full object-cover group-hover:scale-105 transition-transform">
+                  </div>
+                  <div class="p-2 bg-clydeslate-950 font-mono text-[10px] text-clydemist-300 flex-grow">${escapeHtml(ch.plate_secondary_caption)}</div>
+                </div>
+              </div>
+
+              <div class="space-y-2.5">
+                <div class="font-mono text-xs text-retinal-400 font-bold uppercase">${escapeHtml(ch.notes_title)}</div>
+                ${(ch.notes || []).map(n => `
+                  <div class="p-3.5 rounded-xl bg-clydeslate-950/90 border border-retinal-400/25 space-y-1">
+                    <span class="font-mono text-[10px] text-amber-400 font-bold uppercase block">${escapeHtml(n.tag)}</span>
+                    <h4 class="font-display text-sm font-bold text-white">${escapeHtml(n.heading)}</h4>
+                    <p class="font-sans text-xs text-clydemist-200 leading-relaxed">${escapeHtml(n.text)}</p>
+                  </div>
+                `).join('')}
+              </div>
+            </div>
+            <div class="pt-3 border-t border-white/10 flex items-center justify-between font-mono text-[11px] text-clydemist-400">
+              <span>Right Folio</span>
+              <span class="turn-hint font-bold text-amber-300">${canNext ? 'Click Right Page for Next Chapter &rarr;' : 'Click Right Page to Return to Ch. 1 &circlearrowleft;'}</span>
+            </div>
+          </div>
+        `;
+
+        if (frame) {
+          frame.classList.remove('spread-animate');
+          void frame.offsetWidth;
+          frame.classList.add('spread-animate');
+        }
+      }
+
+      window.handlePageSurfaceClick = function(event, delta) {
+        // Never hijack text selection or clicks on buttons/links/images
+        if (window.getSelection && window.getSelection().toString().trim().length > 0) return;
+        if (event.target.closest('a, button, img')) return;
+        if (delta > 0) {
+          currentSpreadIdx = (currentSpreadIdx + 1) % CHAPTERS.length;
+          renderSpreadMode();
+        } else if (delta < 0 && currentSpreadIdx > 0) {
+          currentSpreadIdx -= 1;
+          renderSpreadMode();
+        }
+      };
+
+      window.goToSpread = function(idx) {
+        if (idx < 0 || idx >= CHAPTERS.length) return;
+        currentSpreadIdx = idx;
+        renderSpreadMode();
+      };
+
+      window.setReaderMode = function(mode) {
+        currentReaderMode = mode;
+        const scrollEl = document.getElementById('chronicle-scroll-mode');
+        const spreadEl = document.getElementById('chronicle-spread-mode');
+        const btnChron = document.getElementById('btn-mode-chronicle');
+        const btnSpread = document.getElementById('btn-mode-spread');
+        if (!scrollEl || !spreadEl) return;
+
+        if (mode === 'spread') {
+          scrollEl.classList.add('hidden');
+          spreadEl.classList.remove('hidden');
+          renderSpreadMode();
+          if (btnSpread) btnSpread.className = 'px-4 py-2.5 rounded-xl bg-amber-500 text-clydeslate-950 font-extrabold inline-flex items-center gap-2 shadow transition-all';
+          if (btnChron) btnChron.className = 'px-4 py-2.5 rounded-xl bg-clydeslate-850 hover:bg-clydeslate-800 text-clydemist-200 border border-white/15 font-semibold inline-flex items-center gap-2 transition-all';
+        } else {
+          spreadEl.classList.add('hidden');
+          scrollEl.classList.remove('hidden');
+          if (btnChron) btnChron.className = 'px-4 py-2.5 rounded-xl bg-amber-500 text-clydeslate-950 font-extrabold inline-flex items-center gap-2 shadow transition-all';
+          if (btnSpread) btnSpread.className = 'px-4 py-2.5 rounded-xl bg-clydeslate-850 hover:bg-clydeslate-800 text-clydemist-200 border border-white/15 font-semibold inline-flex items-center gap-2 transition-all';
+        }
+      };
+
+      // 4. Fact vs. Tradition Filterable Ledger
+      window.filterFactLedger = function(cat) {
+        const grid = document.getElementById('fact-ledger-grid');
+        if (!grid) return;
+        const rows = cat === 'all' ? FACT_LEDGER : FACT_LEDGER.filter(r => r.category === cat);
+        grid.innerHTML = rows.map(r => `
+          <div class="p-5 rounded-2xl bg-clydeslate-900/95 border ${r.category === 'fact' ? 'border-emerald-500/35' : 'border-amber-400/40'} space-y-2 shadow-lg">
+            <div class="flex items-center justify-between gap-2">
+              <span class="px-2.5 py-0.5 rounded-full font-mono text-[10px] font-bold uppercase tracking-wider ${r.category === 'fact' ? 'bg-emerald-950 text-emerald-300 border border-emerald-500/40' : 'bg-amber-950 text-amber-300 border border-amber-500/40'}">
+                <i class="fa-solid ${r.category === 'fact' ? 'fa-circle-check' : 'fa-feather-pointed'} mr-1"></i>${escapeHtml(r.badge)}
+              </span>
+            </div>
+            <h3 class="font-display text-base sm:text-lg font-bold text-white leading-snug">${escapeHtml(r.element)}</h3>
+            <p class="font-serif text-xs sm:text-sm text-clydemist-200 leading-relaxed">${escapeHtml(r.notes)}</p>
+          </div>
+        `).join('');
+
+        ['all', 'fact', 'tradition'].forEach(k => {
+          const btn = document.getElementById('ledger-filter-' + k);
+          if (!btn) return;
+          if (k === cat) {
+            btn.className = 'px-3.5 py-2 rounded-xl bg-amber-500 text-clydeslate-950 font-extrabold transition-all shadow';
+          } else {
+            btn.className = 'px-3.5 py-2 rounded-xl bg-clydeslate-850 text-clydemist-200 border border-white/15 hover:bg-clydeslate-800 font-bold transition-all';
+          }
+        });
+      };
+
+      // 5. Render 10 Story Chapters
+      function renderStoryChapters() {
+        const grid = document.getElementById('story-chapters-grid');
+        if (!grid) return;
+        grid.innerHTML = STORY_CHAPTERS.map(ch => `
+          <article class="rounded-2xl overflow-hidden bg-clydeslate-900 border retinal-border flex flex-col justify-between shadow-xl group">
+            <div class="relative aspect-video bg-black overflow-hidden cursor-pointer" onclick="openPlateLightbox('${escapeHtml(ch.still)}', '${escapeHtml(ch.time)} — ${escapeHtml(ch.title)}')">
+              <img src="${escapeHtml(ch.still)}" alt="${escapeHtml(ch.title)}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy">
+              <div class="absolute top-2.5 left-2.5 flex items-center gap-1.5">
+                <span class="px-2.5 py-0.5 rounded bg-clydeslate-950/90 border border-amber-400/50 text-amber-300 font-mono text-[11px] font-bold">
+                  ${escapeHtml(ch.time)}
+                </span>
+                <span class="px-2 py-0.5 rounded bg-black/80 text-clydemist-300 font-mono text-[10px]">
+                  ${escapeHtml(ch.scenes)}
+                </span>
+              </div>
+            </div>
+            <div class="p-5 space-y-2 flex-grow">
+              <h3 class="font-display text-base sm:text-lg font-bold text-white">${escapeHtml(ch.title)}</h3>
+              <p class="font-serif text-xs sm:text-sm text-clydemist-200 leading-relaxed">${escapeHtml(ch.note)}</p>
+            </div>
+          </article>
+        `).join('');
+      }
+
+      // Keyboard Support (Esc for lightbox, Arrows in Spread mode)
+      document.addEventListener('keydown', function(e) {
+        const lightbox = document.getElementById('plate-lightbox');
+        if (lightbox && !lightbox.classList.contains('hidden')) {
+          if (e.key === 'Escape') closePlateLightbox();
+          return;
+        }
+        if (currentReaderMode === 'spread' && !['INPUT', 'TEXTAREA'].includes((e.target && e.target.tagName) || '')) {
+          if (e.key === 'ArrowRight') { currentSpreadIdx = Math.min(CHAPTERS.length - 1, currentSpreadIdx + 1); renderSpreadMode(); }
+          else if (e.key === 'ArrowLeft') { currentSpreadIdx = Math.max(0, currentSpreadIdx - 1); renderSpreadMode(); }
+        }
+      });
+
+      window.openPlateLightbox = function(src, caption) {
+        const modal = document.getElementById('plate-lightbox');
+        const img = document.getElementById('lightbox-img');
+        const cap = document.getElementById('lightbox-caption');
+        if (!modal || !img) return;
+        img.src = src;
+        img.alt = caption || '';
+        if (cap) cap.textContent = caption || '';
+        modal.classList.remove('hidden');
+      };
+
+      window.closePlateLightbox = function() {
+        const modal = document.getElementById('plate-lightbox');
+        if (modal) modal.classList.add('hidden');
+      };
+
+      window.copyDedicatedLyrics = function() {
+        const s = window.SINGLES_DATA && window.SINGLES_DATA.bySlug && window.SINGLES_DATA.bySlug['the-lintel-of-fearn-abbey'];
+        if (!s) return;
+        const text = (s.clean_lyrics_stanzas || []).join('\n\n') + '\n\n' + s.copyright_notice;
+        navigator.clipboard.writeText(text).then(() => {
+          const lbl = document.getElementById('label-copy-dedicated');
+          if (lbl) {
+            lbl.textContent = 'Copied to Clipboard!';
+            setTimeout(() => { lbl.textContent = 'Copy Complete Lyrics'; }, 2200);
+          }
+        });
+      };
+
+      renderHeroStills();
+      renderScrollingChronicle();
+      filterFactLedger('all');
+      renderStoryChapters();
+    })();
+  </script>
+  <script src="../../assets/js/bard-notes.js?v=20260920b"></script>
+</body>
+</html>
