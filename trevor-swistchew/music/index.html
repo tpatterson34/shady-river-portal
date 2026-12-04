@@ -449,11 +449,11 @@
 
             </div>
 
-            <!-- Optional Collapsible Suno Waveform Embed -->
+            <!-- Optional Collapsible Suno Waveform Embed (Auto-opens for Suno v6 encrypted tracks) -->
             <div id="deck-embed-container" class="hidden pt-3 border-t border-stone-800/80 w-full max-w-full min-w-0">
-              <p class="text-[11px] font-mono text-stone-400 pb-2 flex items-center justify-between">
-                <span>Official Suno Waveform Player</span>
-                <span class="text-stone-500">Desktop Interactive Widget</span>
+              <p class="text-[11px] font-mono text-stone-400 pb-2 flex items-center justify-between gap-2">
+                <span id="embed-player-status" class="text-amber-400 font-semibold">Official Suno Waveform Player</span>
+                <span id="embed-player-subtitle" class="text-stone-500">Interactive Suno Player</span>
               </p>
               <div class="rounded-xl overflow-hidden border border-stone-800 bg-black w-full max-w-full">
                 <iframe 
@@ -17768,12 +17768,8 @@ With confidence and determination.
         }
       });
 
-      // 5. Update Audio Source
-      const streamUrl = track.stream_url;
-      if (audio.src !== streamUrl) {
-        audio.src = streamUrl;
-        audio.load();
-      }
+      // Helper: Suno v6 CloudFront streams are DRM-encrypted for native <audio>; use Official Suno Embed Player
+      const useEmbedPlayer = isSunoEncryptedTrack(track);
 
       // Reset timers
       seekSlider.value = 0;
@@ -17783,29 +17779,56 @@ With confidence and determination.
       // Update MediaSession
       updateMediaSession(track);
 
-      // If embed iframe is open, update its src
-      if (isEmbedOpen) {
-        const iframe = document.getElementById('suno-embed-iframe');
-        if (iframe) {
-          iframe.src = `https://suno.com/embed/${track.id}`;
-        }
-      }
-
-      // 6. Autoplay if requested
-      if (autoplay) {
-        const playPromise = audio.play();
-        if (playPromise !== undefined) {
-          playPromise.then(() => {
-            updatePlayPauseUI(true);
-            dismissAutoplayPrompt();
-          }).catch(err => {
-            console.log('Autoplay waiting for user gesture:', err);
-            updatePlayPauseUI(false);
-            showAutoplayPrompt(track);
-          });
-        }
-      } else {
+      if (useEmbedPlayer) {
+        // Pause native audio and automatically launch the Official Suno Embed Player
+        audio.pause();
+        audio.removeAttribute('src');
+        audio.load();
         updatePlayPauseUI(false);
+        dismissAutoplayPrompt();
+        openOfficialSunoPlayer(track, 'Suno v6 Stream — Press Play in the Official Suno Player below');
+      } else {
+        // Restore normal label when switching back to a native-stream track
+        const embedStatus = document.getElementById('embed-player-status');
+        const embedSubtitle = document.getElementById('embed-player-subtitle');
+        if (embedStatus) embedStatus.textContent = 'Official Suno Waveform Player';
+        if (embedSubtitle) embedSubtitle.textContent = 'Interactive Suno Player';
+
+        // 5. Update Audio Source
+        const streamUrl = track.stream_url;
+        if (audio.src !== streamUrl) {
+          audio.src = streamUrl;
+          audio.load();
+        }
+
+        // If embed iframe is open, update its src
+        if (isEmbedOpen) {
+          const iframe = document.getElementById('suno-embed-iframe');
+          if (iframe) {
+            iframe.src = `https://suno.com/embed/${track.id}`;
+          }
+        }
+
+        // 6. Autoplay if requested
+        if (autoplay) {
+          const playPromise = audio.play();
+          if (playPromise !== undefined) {
+            playPromise.then(() => {
+              updatePlayPauseUI(true);
+              dismissAutoplayPrompt();
+            }).catch(err => {
+              console.log('Playback notice:', err);
+              updatePlayPauseUI(false);
+              if (err && (err.name === 'NotSupportedError' || err.name === 'AbortError')) {
+                openOfficialSunoPlayer(track, 'Press Play in the Official Suno Player below');
+              } else {
+                showAutoplayPrompt(track);
+              }
+            });
+          }
+        } else {
+          updatePlayPauseUI(false);
+        }
       }
 
       // 7. Smooth Scroll only when clicked from cards below
@@ -17820,12 +17843,44 @@ With confidence and determination.
       }
     }
 
+    function isSunoEncryptedTrack(track) {
+      if (!track) return false;
+      return Boolean(track.use_suno_embed) || (track.stream_url || '').includes('cloudfront.net');
+    }
+
+    function openOfficialSunoPlayer(track, statusMsg) {
+      if (!track) return;
+      isEmbedOpen = true;
+      const container = document.getElementById('deck-embed-container');
+      const toggleText = document.getElementById('embed-toggle-text');
+      const iframe = document.getElementById('suno-embed-iframe');
+      const embedStatus = document.getElementById('embed-player-status');
+      const embedSubtitle = document.getElementById('embed-player-subtitle');
+      if (container) container.classList.remove('hidden');
+      if (toggleText) toggleText.textContent = 'Hide Waveform';
+      if (embedStatus && statusMsg) embedStatus.textContent = statusMsg;
+      if (embedSubtitle) embedSubtitle.textContent = 'Suno Official Embed';
+      const targetSrc = `https://suno.com/embed/${track.id}`;
+      if (iframe && iframe.src !== targetSrc) {
+        iframe.src = targetSrc;
+      }
+    }
+
     function togglePlayPause() {
+      const currentTrack = TRACKS_DATA[currentTrackIndex];
+      if (isSunoEncryptedTrack(currentTrack)) {
+        openOfficialSunoPlayer(currentTrack, 'Suno v6 Stream — Press Play in the Official Suno Player below');
+        scrollToPlayerStage();
+        return;
+      }
       if (audio.paused) {
         audio.play().then(() => {
           updatePlayPauseUI(true);
         }).catch(err => {
           console.error('Audio play error:', err);
+          if (currentTrack) {
+            openOfficialSunoPlayer(currentTrack, 'Direct stream unavailable — Press Play in the Official Suno Player below');
+          }
         });
       } else {
         audio.pause();
@@ -17933,6 +17988,13 @@ With confidence and determination.
 
     audio.addEventListener('play', () => updatePlayPauseUI(true));
     audio.addEventListener('pause', () => updatePlayPauseUI(false));
+    audio.addEventListener('error', () => {
+      const currentTrack = TRACKS_DATA[currentTrackIndex];
+      if (currentTrack && audio.getAttribute('src')) {
+        updatePlayPauseUI(false);
+        openOfficialSunoPlayer(currentTrack, 'Direct stream unavailable — Press Play in the Official Suno Player below');
+      }
+    });
 
     // Seek Slider Listeners
     seekSlider.addEventListener('input', (e) => {
