@@ -17786,7 +17786,7 @@ With confidence and determination.
         audio.load();
         updatePlayPauseUI(false);
         dismissAutoplayPrompt();
-        openOfficialSunoPlayer(track, 'Suno v6 Stream — Press Play in the Official Suno Player below');
+        openOfficialSunoPlayer(track, 'Official Suno Player — Press Play inside the widget below');
       } else {
         // Restore normal label when switching back to a native-stream track
         const embedStatus = document.getElementById('embed-player-status');
@@ -17845,7 +17845,8 @@ With confidence and determination.
 
     function isSunoEncryptedTrack(track) {
       if (!track) return false;
-      return Boolean(track.use_suno_embed) || (track.stream_url || '').includes('cloudfront.net');
+      const url = track.stream_url || '';
+      return Boolean(track.use_suno_embed) || url.includes('cloudfront.net') || url.includes('cdn1.suno.ai');
     }
 
     function openOfficialSunoPlayer(track, statusMsg) {
@@ -17869,7 +17870,7 @@ With confidence and determination.
     function togglePlayPause() {
       const currentTrack = TRACKS_DATA[currentTrackIndex];
       if (isSunoEncryptedTrack(currentTrack)) {
-        openOfficialSunoPlayer(currentTrack, 'Suno v6 Stream — Press Play in the Official Suno Player below');
+        openOfficialSunoPlayer(currentTrack, 'Official Suno Player — Press Play inside the widget below');
         scrollToPlayerStage();
         return;
       }
