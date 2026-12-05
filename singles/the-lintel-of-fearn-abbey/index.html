@@ -192,15 +192,23 @@
     </div>
   </aside>
 
-  <!-- PREMIERE / ARCHIVAL RIBBON -->
-  <div class="bg-gradient-to-r from-amber-950/95 via-clydeslate-900 to-amber-950/95 border-b border-amber-400/45 px-4 py-2.5 text-center">
+  <!-- OFFICIAL RELEASE RIBBON -->
+  <div class="bg-gradient-to-r from-red-950/95 via-clydeslate-900 to-amber-950/95 border-b border-red-500/45 px-4 py-2.5 text-center">
     <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-center gap-2 sm:gap-4 font-mono text-xs">
-      <span class="px-2.5 py-0.5 rounded-full bg-amber-400 text-clydeslate-950 font-extrabold uppercase tracking-wider shadow">
-        <i class="fa-solid fa-film mr-1" aria-hidden="true"></i>Video Premiering Soon
+      <span class="px-2.5 py-0.5 rounded-full bg-red-600 text-white font-extrabold uppercase tracking-wider shadow">
+        <i class="fa-solid fa-circle-play mr-1" aria-hidden="true"></i>Official Video Out Now
       </span>
       <span class="text-amber-100 font-semibold">
-        Sparked on the Porch by <strong class="text-white">@sarakdemir7987</strong> &bull; Explore the Interactive Fearn Abbey Historical Chronicle &amp; 35mm Cinema Preview Below
+        Sparked on the Porch by <strong class="text-white">@sarakdemir7987</strong> &bull; Watch the Official 35mm Music Video &amp; Explore the Fearn Abbey Historical Chronicle
       </span>
+      <button
+        type="button"
+        onclick="openVideoModal('yJ9yozgvfL8', 'The Lintel of Fearn Abbey')"
+        class="px-3 py-1 rounded-lg bg-red-600 hover:bg-red-500 text-white font-bold transition-colors shadow inline-flex items-center gap-1.5"
+      >
+        <i class="fa-solid fa-play text-[10px]" aria-hidden="true"></i>
+        <span>Watch Video</span>
+      </button>
       <a href="#historical-chronicle" class="px-3 py-1 rounded-lg bg-clydeslate-950/90 hover:bg-clydeslate-900 text-amber-300 border border-amber-400/50 font-bold transition-colors">
         Read Chronicle &darr;
       </a>
@@ -237,6 +245,14 @@
       <div class="flex items-center gap-2">
         <button
           type="button"
+          onclick="openVideoModal('yJ9yozgvfL8', 'The Lintel of Fearn Abbey')"
+          class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-lg bg-red-600 hover:bg-red-500 text-white font-mono text-xs font-extrabold transition-all shadow-md"
+        >
+          <i class="fa-solid fa-play text-[10px]" aria-hidden="true"></i>
+          <span>Watch Video</span>
+        </button>
+        <button
+          type="button"
           onclick="window.openBardNoteModal && window.openBardNoteModal(this.dataset.song, 'Singles Vault', 9)"
           data-song="The Lintel of Fearn Abbey"
           class="hidden sm:inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-amber-500/15 hover:bg-amber-500 text-amber-300 hover:text-clydeslate-950 border border-amber-400/50 font-mono text-xs font-bold transition-all shadow-md"
@@ -244,7 +260,7 @@
           <i class="fa-regular fa-envelope text-xs" aria-hidden="true"></i>
           <span>Message the Bard</span>
         </button>
-        <a href="#historical-chronicle" class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-lg bg-amber-500 hover:bg-amber-400 text-clydeslate-950 font-mono text-xs font-extrabold transition-all shadow-md">
+        <a href="#historical-chronicle" class="hidden md:inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-lg bg-amber-500 hover:bg-amber-400 text-clydeslate-950 font-mono text-xs font-extrabold transition-all shadow-md">
           <i class="fa-solid fa-scroll text-xs" aria-hidden="true"></i>
           <span>Read Dossier</span>
         </a>
@@ -268,8 +284,8 @@
                 <i class="fa-solid fa-scroll text-peat-500" aria-hidden="true"></i>
                 <span>STANDALONE SINGLE 09 // OCT 10, 1742 FEARN ABBEY &amp; AM MINISTEAR LÀIDIR</span>
               </span>
-              <span class="px-3 py-1 rounded-full bg-amber-500 text-clydeslate-950 font-mono text-[11px] font-extrabold uppercase shadow">
-                <i class="fa-solid fa-film mr-1" aria-hidden="true"></i>Video Premiering Soon
+              <span class="px-3 py-1 rounded-full bg-red-600 text-white font-mono text-[11px] font-extrabold uppercase shadow">
+                <i class="fa-solid fa-circle-play mr-1" aria-hidden="true"></i>Official Video Out Now
               </span>
               <span class="px-2.5 py-1 rounded-full bg-clydeslate-850 border border-white/10 text-clydemist-300 font-mono text-[11px]">
                 G Major &bull; 72 BPM &bull; 05:54
@@ -297,6 +313,25 @@
 
             <!-- Hero Action Bar -->
             <div class="flex flex-wrap items-center gap-3 pt-1">
+              <button
+                type="button"
+                onclick="openVideoModal('yJ9yozgvfL8', 'The Lintel of Fearn Abbey')"
+                class="px-5 py-2.5 rounded-xl bg-red-600 hover:bg-red-500 text-white font-mono text-xs font-extrabold inline-flex items-center gap-2 shadow-xl transition-all hover:scale-105"
+              >
+                <i class="fa-solid fa-play" aria-hidden="true"></i>
+                <span>Watch Official Video</span>
+              </button>
+
+              <a
+                href="https://www.youtube.com/watch?v=yJ9yozgvfL8"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="px-4 py-2.5 rounded-xl bg-clydeslate-850 hover:bg-clydeslate-800 text-white border border-red-500/40 font-mono text-xs font-bold inline-flex items-center gap-2 transition-colors"
+              >
+                <i class="fa-brands fa-youtube text-red-500 text-sm" aria-hidden="true"></i>
+                <span>YouTube &#8599;</span>
+              </a>
+
               <a
                 href="#historical-chronicle"
                 class="px-5 py-2.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-clydeslate-950 font-mono text-xs font-extrabold inline-flex items-center gap-2 shadow-xl transition-all hover:scale-105"
@@ -363,9 +398,13 @@
                 >
                 <div class="absolute inset-0 bg-gradient-to-t from-clydeslate-950 via-clydeslate-950/20 to-transparent"></div>
                 <div class="absolute top-3 left-3 flex items-center gap-2">
-                  <span class="px-3 py-1 rounded-lg bg-amber-500 text-clydeslate-950 font-mono text-[11px] font-extrabold uppercase shadow-lg">
-                    <i class="fa-solid fa-film mr-1" aria-hidden="true"></i>35mm Cinema Complete
-                  </span>
+                  <button
+                    type="button"
+                    onclick="event.stopPropagation(); openVideoModal('yJ9yozgvfL8', 'The Lintel of Fearn Abbey')"
+                    class="px-3 py-1 rounded-lg bg-red-600 hover:bg-red-500 text-white font-mono text-[11px] font-extrabold uppercase shadow-lg transition-colors"
+                  >
+                    <i class="fa-solid fa-play mr-1" aria-hidden="true"></i>Watch Video
+                  </button>
                 </div>
                 <div class="absolute top-3 right-3">
                   <span class="px-2.5 py-1 rounded-lg bg-black/75 text-amber-300 font-mono text-[10px] font-bold">
@@ -653,12 +692,19 @@
               Scene-by-Scene Visual Architecture (05:54)
             </h2>
             <p class="font-serif text-sm sm:text-base text-clydemist-200 leading-relaxed">
-              Click any 35mm frame below to inspect the storm-slate and lantern-amber cinema still in high resolution.
+              Explore the ten narrative chapters from the official 24fps cinema music video (<strong class="text-amber-300">Out Now</strong>). Click any 35mm frame below to inspect the storm-slate and lantern-amber cinema still in high resolution.
             </p>
           </div>
-          <span class="px-3.5 py-2 rounded-xl bg-amber-500/15 border border-amber-400/40 text-amber-300 font-mono text-xs font-bold shrink-0">
-            <i class="fa-solid fa-film mr-1.5" aria-hidden="true"></i>70 Scenes &bull; 35mm Highland Chiaroscuro
-          </span>
+          <div class="flex flex-wrap items-center gap-2 shrink-0">
+            <button
+              type="button"
+              onclick="openVideoModal('yJ9yozgvfL8', 'The Lintel of Fearn Abbey')"
+              class="px-4 py-2 rounded-xl bg-red-600 hover:bg-red-500 text-white font-mono text-xs font-extrabold inline-flex items-center gap-2 shadow transition-colors"
+            >
+              <i class="fa-solid fa-play text-[10px]" aria-hidden="true"></i>
+              <span>Watch Official Video</span>
+            </button>
+          </div>
         </div>
 
         <div id="story-chapters-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
@@ -668,38 +714,46 @@
     </section>
 
     <!-- =================================================================== -->
-    <!-- 6. VIDEO PREMIERE CARD, THE BARD'S STORY & COMPLETE LYRICS          -->
+    <!-- 6. OFFICIAL CINEMA VIDEO, THE BARD'S STORY & COMPLETE LYRICS        -->
     <!-- =================================================================== -->
     <section id="single-vault-card" class="py-16 sm:py-20 bg-clydeslate-900/75 scroll-mt-16">
       <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
 
-        <!-- Video Premiere Banner Card -->
-        <div class="rounded-3xl overflow-hidden bg-clydeslate-900 border-2 border-amber-400/50 shadow-2xl">
-          <div class="relative aspect-video w-full overflow-hidden bg-clydeslate-950">
+        <!-- Official Cinema Music Video Card -->
+        <div class="rounded-3xl overflow-hidden bg-clydeslate-900 border-2 retinal-border retinal-glow shadow-2xl">
+          <div class="relative aspect-video w-full overflow-hidden bg-clydeslate-950 group cursor-pointer" onclick="openVideoModal('yJ9yozgvfL8', 'The Lintel of Fearn Abbey')">
             <img
               src="assets/art/the-lintel-of-fearn-abbey-banner.webp"
               alt="In pouring October Highland rain at medieval Fearn Abbey in Easter Ross, broad-shouldered 41-year-old Scottish parish minister Rev. James Robertson—dusted in chalk-white lime mortar over his black wool clerical coat and white linen preaching bands—braces his muscular shoulder upward beneath a massive cracked red-and-grey sandstone doorway lintel lit from behind by warm 2400K amber lantern glow, while stationary Scottish Border Collie Bran watches steadily from wet mossy stone beside a brass storm lantern."
-              class="w-full h-full object-cover opacity-70"
+              class="w-full h-full object-cover opacity-80 group-hover:scale-105 transition-transform duration-500"
             >
-            <div class="absolute inset-0 bg-gradient-to-t from-clydeslate-950 via-clydeslate-950/60 to-black/45 flex flex-col items-center justify-center p-6 text-center space-y-4">
-              <span class="px-4 py-1.5 rounded-full bg-amber-400 text-clydeslate-950 font-mono text-xs sm:text-sm font-extrabold uppercase tracking-widest shadow-lg">
-                <i class="fa-solid fa-film mr-1.5" aria-hidden="true"></i>Official 35mm Cinema Music Video &bull; Premiering Soon
+            <div class="absolute inset-0 bg-gradient-to-t from-clydeslate-950 via-clydeslate-950/50 to-black/40 flex flex-col items-center justify-center p-6 text-center space-y-4">
+              <span class="px-4 py-1.5 rounded-full bg-red-600 text-white font-mono text-xs sm:text-sm font-extrabold uppercase tracking-widest shadow-lg">
+                <i class="fa-solid fa-circle-play mr-1.5" aria-hidden="true"></i>Official 24fps Cinema Music Video &bull; Out Now
               </span>
               <h3 class="font-display text-2xl sm:text-4xl font-extrabold text-white max-w-2xl">
                 The Lintel of Fearn Abbey
               </h3>
               <p class="font-serif text-xs sm:text-base text-slate-200 max-w-xl">
-                Mastered in 24fps Storm-Slate &amp; Lantern-Amber Chiaroscuro (05:54) with Highland smallpipes, low D whistle, fiddle, cello, and bodhrán. Subscribe on YouTube or drop a note to the Bard to catch the premiere!
+                Mastered in 24fps Storm-Slate &amp; Lantern-Amber Chiaroscuro (05:54) with Highland smallpipes, low D whistle, fiddle, cello, and bodhrán. Click below to watch in the full-screen cinema modal player or open directly on YouTube.
               </p>
-              <div class="flex flex-wrap items-center justify-center gap-3 pt-2">
+              <div class="flex flex-wrap items-center justify-center gap-3 pt-2" onclick="event.stopPropagation()">
+                <button
+                  type="button"
+                  onclick="openVideoModal('yJ9yozgvfL8', 'The Lintel of Fearn Abbey')"
+                  class="px-5 py-2.5 rounded-xl bg-red-600 hover:bg-red-500 text-white font-mono text-xs font-extrabold inline-flex items-center gap-2 shadow-xl transition-all hover:scale-105"
+                >
+                  <i class="fa-solid fa-play" aria-hidden="true"></i>
+                  <span>Play Official Music Video</span>
+                </button>
                 <a
-                  href="https://www.youtube.com/@TheShadyRiverBard"
+                  href="https://www.youtube.com/watch?v=yJ9yozgvfL8"
                   target="_blank"
                   rel="noopener noreferrer"
-                  class="px-4 py-2.5 rounded-xl bg-red-600 hover:bg-red-500 text-white font-mono text-xs font-extrabold inline-flex items-center gap-2 shadow transition-colors"
+                  class="px-4 py-2.5 rounded-xl bg-clydeslate-950/90 hover:bg-clydeslate-900 text-white border border-white/25 font-mono text-xs font-bold inline-flex items-center gap-2 shadow transition-colors"
                 >
-                  <i class="fa-brands fa-youtube text-sm" aria-hidden="true"></i>
-                  <span>Follow @TheShadyRiverBard &#8599;</span>
+                  <i class="fa-brands fa-youtube text-red-500 text-sm" aria-hidden="true"></i>
+                  <span>Watch on YouTube &#8599;</span>
                 </a>
                 <button
                   type="button"
@@ -775,6 +829,58 @@
 
   </main>
 
+  <!-- ACCESSIBLE IN-PAGE VIDEO PLAYER MODAL -->
+  <div
+    id="video-modal"
+    onclick="if(event.target === this) closeVideoModal()"
+    class="fixed inset-0 z-50 hidden bg-black/85 backdrop-blur-sm flex items-center justify-center p-4"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modal-video-title"
+  >
+    <div class="relative w-full max-w-4xl rounded-2xl overflow-hidden bg-clydeslate-950 border-2 retinal-border shadow-2xl">
+      <div class="p-4 border-b border-white/10 flex items-center justify-between gap-4">
+        <h3 id="modal-video-title" class="font-display text-sm sm:text-base font-bold text-white truncate">
+          The Lintel of Fearn Abbey
+        </h3>
+        <div class="flex items-center gap-2">
+          <a
+            id="modal-youtube-link"
+            href="https://www.youtube.com/watch?v=yJ9yozgvfL8"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="px-3.5 py-1.5 rounded-lg bg-red-600 hover:bg-red-500 text-white flex items-center gap-2 font-mono text-xs font-bold transition-all shadow-md"
+            title="Watch on YouTube (Cast to TV, Like, and Comment)"
+            aria-label="Watch on YouTube"
+          >
+            <i class="fa-brands fa-youtube text-white text-sm" aria-hidden="true"></i>
+            <span>Watch on YouTube</span>
+            <i class="fa-solid fa-arrow-up-right-from-square text-[10px] opacity-80" aria-hidden="true"></i>
+          </a>
+          <button
+            type="button"
+            onclick="closeVideoModal()"
+            class="px-3 py-1.5 rounded-lg bg-clydeslate-850 hover:bg-clydeslate-800 text-white font-mono text-xs font-bold"
+            aria-label="Close video player"
+          >
+            Close [Esc]
+          </button>
+        </div>
+      </div>
+      <div class="relative aspect-video w-full bg-black">
+        <iframe
+          id="modal-video-iframe"
+          class="w-full h-full"
+          src=""
+          title="The Lintel of Fearn Abbey Official Music Video Player"
+          frameborder="0"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          allowfullscreen
+        ></iframe>
+      </div>
+    </div>
+  </div>
+
   <!-- LIGHTBOX MODAL FOR BOOK PLATES & CINEMA STILLS -->
   <div
     id="plate-lightbox"
@@ -823,7 +929,7 @@
   </footer>
 
   <script src="../../assets/js/a11y.js"></script>
-  <script src="../data/singles-data.js?v=20261204_09"></script>
+  <script src="../data/singles-data.js?v=20261205_09"></script>
   <script>
     (function() {
       const CHAPTERS = [{"num": "01", "id": "chapter-01", "nav_label": "01. Porch Spark & Etymology", "folio_header": "CHAPTER I // COMMUNITY CO-CREATION & GAELIC ROOTS", "era_stamp": "Easter Ross & The Porch • Feàrna ('Alder Tree' / Pronounced 'Fern')", "classification": "DOCUMENTED PROVENANCE", "classification_tone": "emerald", "title": "Sparked on the Porch: From 'Feàrna' (The Alders) to 'The Lamp of the North'", "drop_lead": "This ballad began with a single listener comment on the porch. Channel regular @sarakdemir7987 left a note under 'The Weaver's Secret (Dyed in the Hodden Grey)' wondering if Fearn (Fern) Abbey in Easter Ross, Scotland might hold the spark for a song.", "body_paragraphs": ["As @sarakdemir7987 thoughtfully pointed out with 'Fearn (Fern)', the name derives from the Scottish Gaelic Feàrna—meaning 'Alder tree' (Manachainn Fheàrna, the Abbey of the Alders)—and is pronounced locally across Easter Ross just like 'Fern.'", "Honoring @sarakdemir7987's appreciation for authentic traditional Scottish acoustic roots, the musical arrangement weaves warm Highland smallpipes, low D tin whistle, weeping Highland fiddle, bodhrán, bowed cello, and fingerpicked acoustic guitar directly into the marrow of the song.", "Digging beneath those Easter Ross stones uncovered not a divisive Reformation feud, but a story of physical grit and moral grace that transcends every political and sectarian boundary: the life of Rev. James Robertson (c. 1701–1776), remembered in Gaelic as Am Ministear Làidir—'The Strong Minister.'"], "primary_source_box": {"badge": "THE PORCH EXCHANGE // SUBSCRIBER CO-CREATION CREDIT", "quote": "@sarakdemir7987: \"I wonder if Fearn (Fern) Abbey in Easter Ross, Scotland with its suitable period history might spark another song?\"\n\nThe Bard's Reply: \"Fearn Abbey—the 'Lamp of the North'—carries a heavy weight of history, from its monastic roots to that tragic Sunday in the 1700s when the stones came down. There's a particular kind of silence in those Easter Ross ruins that feels like it has a song waiting to be unearthed.\"", "citation": "— Community Exchange Under 'The Weaver's Secret (Dyed in the Hodden Grey)' (@TheShadyRiverBard)"}, "lyric_echo": "Sunday, October tenth, seventeen forty-two, at Fearn Abbey in Easter Ross. While Gaelic folk waited on the wet grass outside, lightning split that five hundred year sandstone roof in two.", "plate_primary": "assets/stills/00-fearn-lintel-tableau.webp", "plate_primary_caption": "Plate I: October 10, 1742 — Rev. James Robertson Bracing the Cracked Sandstone Lintel of Fearn Abbey While Silent Witness Bran Watches Beside the Lantern", "plate_secondary": "assets/stills/02-highland-oil-canvas.webp", "plate_secondary_caption": "Archival Study: Highland Oil-Canvas Interpretation of Fearn Abbey's Eastern Archway & Gaelic Witnesses in the Storm", "notes_title": "Dramatis Personae & Silent Witness of the 1742–1746 Chronicle", "notes": [{"tag": "MALE BARITONE LEAD // AM MINISTEAR LÀIDIR", "heading": "Rev. James Robertson (c. 1701–1776, Strong Minister of Lochbroom)", "text": "A plain-spoken, broad-shouldered Highlander from Atholl who served under Rev. Donald Ross before becoming minister of Clachan Lochbroom—legendary for both physical strength and fearless pastoral mercy."}, {"tag": "FEMALE MEZZO-SOPRANO // VOICE OF THE PARISH", "heading": "Mairead Ross (38yo Easter Ross & Lochbroom Parishioner)", "text": "Carrying the memory of both Easter Ross kirkyards and Wester Ross mothers waiting for sons chained on the Thames, Mairead anchors the song's Gaelic sorrow and steadfast endurance."}, {"tag": "THE MENTOR & SILENT WITNESS", "heading": "Rev. Donald Ross (Minister of Fearn) & Bran (Border Collie)", "text": "Donald Ross survived pinned beneath Fearn's shattered oak pulpit in 1742; outside on wet mossy sandstone beside a glowing 2400K brass lantern sits Bran, our stationary Scottish Border Collie witness."}]}, {"num": "02", "id": "chapter-02", "nav_label": "02. Lamp of the North (1238)", "folio_header": "CHAPTER II // FIVE HUNDRED YEARS OF STONE IN EASTER ROSS", "era_stamp": "c. 1220s – 1742 • Tarbat Peninsula, Easter Ross (Manachainn Rois)", "classification": "DOCUMENTED FACT", "classification_tone": "emerald", "title": "From White-Robed Canons to the Parish Kirk of Easter Ross", "drop_lead": "Founded originally near Edderton in the 1220s by Fearchar (Ferquhard), 1st Earl of Ross, and relocated around 1238 to fertile farmland on the Tarbat peninsula, Fearn Abbey was a Premonstratensian monastery revered across the Highlands as 'The Lamp of the North.'", "body_paragraphs": ["Unlike many southern Scottish abbeys dismantled into quarry stone after the 1560 Reformation, Fearn Abbey's lofty medieval sandstone nave remained standing and continued serving directly as the parish kirk of Fearn.", "Its eastern aisle housed the burial vault of the Chiefs of Clan Ross of Balnagown, while for two more centuries generations of Easter Ross ploughmen, fisherfolk, and barefoot crofters gathered every Sabbath beneath its steep, immensely heavy medieval roof of dressed grey flagstones.", "Five hundred years of North Sea gales and salt rain slowly strained the lime mortar binding those towering walls—setting the stage for an October afternoon when sky and stone collided."], "primary_source_box": {"badge": "ARCHITECTURAL RECORD // WHY WE FOCUSED ON 1742 INSTEAD OF 1528", "quote": "While boy-abbot Patrick Hamilton held Fearn's titular revenues at age 13 before his 1528 martyrdom far away in St Andrews (Fife), his story divides listeners along Reformation fault lines. What happened beneath Fearn's own roof in October 1742—and on the road to London in 1746—unites every listener around pure human courage.", "citation": "— Easter Ross Ecclesiastical Architecture & Parish Record (c. 1238–1742)"}, "lyric_echo": "And turned five hundred years of prayer into a burial pile ... Thirty winters lay the roofless walls beneath the northern rain / Before they raised the Lamp of Ross above the fields again", "plate_primary": "assets/stills/film-s09-lamp-of-the-north.webp", "plate_primary_caption": "Plate II: Fearn Abbey ('The Lamp of the North') Standing Beneath Gathering October Storm Clouds Over Easter Ross", "plate_secondary": "assets/stills/film-s05-highland-smallpipes.webp", "plate_secondary_caption": "35mm Cinema Frame: Warm Highland Smallpipes, Bellows & Chanter Honoring Traditional Scottish Instrumentation", "notes_title": "Three Architectural Pillars of Medieval Fearn Abbey", "notes": [{"tag": "FOUNDED c. 1220s – 1238 // EARL OF ROSS", "heading": "House of the White Premonstratensian Canons", "text": "Known as Manachainn Fheàrna ('Abbey of the Alders') and Manachainn Rois, Fearn stood as the spiritual and scholarly beacon of the northern shires."}, {"tag": "CLAN ROSS OF BALNAGOWN // BURIAL AISLE", "heading": "Where Chiefs and Barefoot Crofters Shared One Nave", "text": "Even after 1560, the abbey remained the living heart of the Easter Ross community—its vaulted stone choir and steep flagstone roof towering over the coastal plain."}, {"tag": "1742 TRANSFER // LOCHBROOM TO FEARN", "heading": "Rev. Donald Ross Arrives From Wester Ross", "text": "After eleven years serving remote Lochbroom, Rev. Donald Ross transferred east to Fearn in 1742—inviting his gifted former assistant James Robertson to visit."}]}, {"num": "03", "id": "chapter-03", "nav_label": "03. Black Sunday (Oct 10, 1742)", "folio_header": "CHAPTER III // LIGHTNING, OAK CANOPIES & THE GAELIC GRACE NOTE", "era_stamp": "Sunday, October 10, 1742 • Fearn Abbey Nave & Kirkyard, Easter Ross", "classification": "DOCUMENTED FACT", "classification_tone": "emerald", "title": "Black Sunday: When Five Hundred Years of Flagstone Fell Without a Cry", "drop_lead": "On Sunday, October 10, 1742, a violent autumn thunderstorm rolled inland off the Moray and Dornoch Firths while the parish filled Fearn Abbey's medieval nave.", "body_paragraphs": ["Contemporary letters dispatched from Edinburgh and printed in The Ipswich Journal recorded the disaster with chilling precision: lightning struck the ancient flagstone roof, tearing the northern sandstone wall nearly five feet deep along almost its entire length before dropping tons of masonry straight inward onto the congregation.", "The collapse happened so instantaneously that one eyewitness wrote 'no cry was heard till the noise of the fall was over,' followed by agonizing cries from beneath shattered grey flagstones and blinding clouds of lime dust. Between 36 and 50 parishioners were killed outright or died of their injuries.", "Two stark social ironies were explicitly preserved in the 1742 dispatches: inside the nave, local gentry (including the Laird of Auchinloch) survived by dropping beneath the heavy oak canopies and wooden tables of their private enclosed pews, while poorer crofters kneeling in the open center aisle bore the crushing weight. Outside on the wet kirkyard grass, dozens of native Gaelic-speaking Highlanders were spared by mere yards—waiting their turn outdoors while the English-language sermon took place inside."], "primary_source_box": {"badge": "CONTEMPORARY 1742 PRESS DISPATCH // THE IPSWICH JOURNAL (OCT 1742)", "quote": "Contemporary Edinburgh correspondence reported that lightning split the north wall nearly five feet deep and dropped the stone-flagged roof instantaneously—so fast that \"no cry was heard till the noise of the fall was over\"—killing between 36 and 50 worshippers, while the gentry ducked beneath heavy oak pew canopies and the Gaelic-speaking congregation stood safely outside in the rain.", "citation": "— Contemporary October 1742 Edinburgh Dispatches Printed in The Ipswich Journal & Presbytery Records"}, "lyric_echo": "Out in the kirkyard stood the Gaels beneath October rain ... Inside the gentry took their seats beneath oak canopies / While barefoot crofters knelt below upon their calloused knees / Then thunder tore the northern wall five feet from eave to floor", "plate_primary": "assets/stills/film-s04-lightning-splits-roof.webp", "plate_primary_caption": "Plate III: October 10, 1742 — Lightning Strikes Fearn Abbey's 500-Year-Old Sandstone Flagstone Roof", "plate_secondary": "assets/stills/film-s12-gentry-oak-canopies.webp", "plate_secondary_caption": "35mm Cinema Frame: Gentry Beneath Stout Oak Pew Canopies Moments Before the North Wall Split", "notes_title": "Two Documented Ironies of October 10, 1742", "notes": [{"tag": "CLASS SURVIVAL CONTRAST // OAK CANOPIES VS. OPEN AISLE", "heading": "Why Private Gentry Pews Deflected the Falling Stone", "text": "The Laird of Auchinloch and local gentry ducked beneath the heavy oak tables and canopies of enclosed pews until dug out alive, whereas barefoot crofters in the open aisle had zero shelter."}, {"tag": "THE GAELIC GRACE NOTE // BILINGUAL SABBATH CUSTOM", "heading": "Spared by Mere Yards on the Wet Kirkyard Grass", "text": "Because 18th-century Highland parishes held sequential English and Gaelic services, dozens of native Gaelic families were standing outdoors waiting their turn when the roof came down."}, {"tag": "THE PULPIT WRECKAGE // REV. DONALD ROSS", "heading": "The New Minister Pinned Alive Beneath Splintered Oak", "text": "Badly bruised and trapped near the shattered pulpit inside the choking lime dust lay Rev. Donald Ross—calling out from the rubble as rescuers scrambled."}]}, {"num": "04", "id": "chapter-04", "nav_label": "04. Am Ministear Làidir", "folio_header": "CHAPTER IV // THE SHOULDER BENEATH THE COLLAPSING STONE LINTEL", "era_stamp": "October 10, 1742 • Eastern Doorway of Fearn Abbey, Easter Ross", "classification": "CHERISHED HIGHLAND TRADITION", "classification_tone": "amber", "title": "Am Ministear Làidir: Holding the Doorway Open by Bone and Iron Will", "drop_lead": "Visiting Fearn Abbey that Sunday to hear his former Lochbroom mentor Rev. Donald Ross preach was James Robertson—a broad-shouldered Highland schoolmaster and catechist celebrated across Ross-shire for extraordinary physical power.", "body_paragraphs": ["Escaping the initial roof fall through blinding chalk-white lime mortar dust, Robertson rushed toward the principal eastern doorway where terrified women, elders, and survivors were scrambling over jagged flagstones toward the kirkyard rain.", "As enduring 19th-century Easter Ross and Ross-shire ecclesiastical histories tell it, Robertson saw the massive cracked sandstone doorway lintel tilting downward on its stone jamb—about to crash shut and seal everyone still trapped inside the ruined nave.", "Stepping squarely into the collapsing threshold, Robertson braced his broad back against the jamb, planted his muscular shoulder beneath the falling end of the stone lintel, and held that deadweight by bone and iron will until the surviving parishioners cleared the arch—before turning straight back into the ruin to heave the splintered oak pulpit off injured Donald Ross. From that afternoon onward, Gaelic speakers across Ross-shire called him Am Ministear Làidir—'The Strong Minister.'"], "primary_source_box": {"badge": "HISTORIAN TRANSPARENCY // HOW OUR LYRICS HONOR ORAL TRADITION", "quote": "\"And down in Easter Ross today the parish elders tell / How James stepped underneath the beam before the archway fell / He set his broad back to the jamb, his shoulder to the sill / And held that broken lintel up by bone and iron will!\"", "citation": "— Verse 2 (Explicitly Framing Ross-shire Oral Lore Alongside 1742 Parish Fact)"}, "lyric_echo": "Put your shoulder to the lintel when the ancient rafters give! / Hold the doorway in the rubble so the helpless ones may live! / Just a shepherd in the falling dust until the last ones pass!", "plate_primary": "assets/stills/film-s25-shoulder-braced-stone.webp", "plate_primary_caption": "Plate IV: Broad Shoulder & Forearm Braced Against the Shifting Red-and-Grey Sandstone Lintel of Fearn Abbey", "plate_secondary": "assets/stills/film-s30-lifts-pulpit-off-mentor.webp", "plate_secondary_caption": "35mm Cinema Frame: Returning Into the Mortar Smoke to Lift Splintered Oak Off Injured Mentor Rev. Donald Ross", "notes_title": "Why 'The Strong Minister' Endures in Gaelic Memory", "notes": [{"tag": "ZERO SELF-PROMOTION // SHEPHERD'S INSTINCT", "heading": "Stepping Inward While Everyone Else Ran Outward", "text": "Robertson held no noble title, silver cushion, or brass plaque—only mud-caked boots, mortar-streaked wool, and an unshakeable refusal to leave his neighbors behind."}, {"tag": "LOYALTY TO HIS MENTOR // REV. DONALD ROSS", "heading": "Going Back Inside Once the Threshold Cleared", "text": "After holding the exit for fleeing families, Robertson returned into the unstable ruin to pull his badly injured friend and predecessor Rev. Donald Ross alive from the pulpit debris."}, {"tag": "COPPERPLATE & OIL TRADITION // VISUAL RELIC", "heading": "The Cracked Sandstone Archway as Moral Metaphor", "text": "Across Highland memory, holding the lintel at Fearn became the physical emblem of a lifetime spent bearing the weight of his parish."}]}, {"num": "05", "id": "chapter-05", "nav_label": "05. 500 Miles to London (1746)", "folio_header": "CHAPTER V // THE HANOVERIAN MINISTER WHO SAVED HIS JACOBITE FLOCK", "era_stamp": "Summer 1745 – Autumn 1746 • Clachan Lochbroom, Culloden, Tilbury Hulks & London", "classification": "FACT + FOLKLORE TRADITION", "classification_tone": "retinal", "title": "They Marched Against His Warning—He Walked 500 Miles to Save Them Anyway", "drop_lead": "Three winters after Fearn Abbey fell, in 1745, James Robertson was ordained parish minister of Clachan Lochbroom (near Ullapool in Wester Ross)—just as Bonnie Prince Charlie raised the Jacobite standard at Glenfinnan.", "body_paragraphs": ["Here is where physical strength becomes timeless moral greatness. Politically and theologically, Rev. James Robertson was a staunch Presbyterian Whig and Hanoverian. When the Earl of Cromartie rallied Ross-shire men for Prince Charles, Robertson stood behind his Lochbroom pulpit and pleaded with his young parish boys NOT to march, warning them plainly that the rebellion would bring ruin on their glens. Many hot-blooded young lads ignored his warning and marched anyway.", "After Culloden (April 1746) and the capture of Cromartie's regiment in Sutherland, scores of those defiant Lochbroom husbands and sons were clapped in irons, shipped south to the Thames, and packed into rotting prison hulks at Tilbury Fort and Southwark jails awaiting hanging or plantation exile under Prince William Augustus, Duke of Cumberland.", "Nobody in London could fault James Robertson—he had opposed the Rising and risked his own safety carrying government dispatches. He owed their rebellion nothing. Yet those freezing men were his parish. Traveling over 500 miles south to London, Robertson used his unimpeachable loyalty to win clemency for Lochbroom prisoners (including local smith Alexander Gower / Gobha). In cherished Highland folklore, when Cumberland curtly refused mercy and offered a dismissive hand, the iron grip that had braced Fearn's lintel closed around the Duke's knuckles until sweat beaded on his brow—refusing to let go until pardons were signed to bring his Lochbroom lads home."], "primary_source_box": {"badge": "THE MORAL CRUX // SHEPHERD ABOVE POLITICAL FACTION (1746)", "quote": "\"I stood against their war, my Lord, I never wore their plaid / Yet I'll not leave this London room without each Lochbroom lad!\"", "citation": "— Bridge of 'The Lintel of Fearn Abbey' (Historical 1746 Intercession & Ross-shire Handshake Lore)"}, "lyric_echo": "I begged those boys to keep their plows and spare their mothers' tears / They marched against my word at dawn ... Five hundred miles through mire and frost he walked to London town", "plate_primary": "assets/stills/film-s46-iron-highland-grip.webp", "plate_primary_caption": "Plate V: London, 1746 — The Mud-Stained Highland Grip That Answered 'No' Until Pardons Were Signed for Lochbroom", "plate_secondary": "assets/stills/film-s40-tilbury-hulk-chains.webp", "plate_secondary_caption": "35mm Cinema Frame: Captured Lochbroom Lads Locked Below Deck Aboard the Rotting Thames Prison Hulks at Tilbury", "notes_title": "Three Stages of the 1745–1746 Redemption Arc", "notes": [{"tag": "AUTUMN 1745 // CLACHAN LOCHBROOM PULPIT", "heading": "Speaking Hard Truth Before the Drumbeat", "text": "Robertson never flattered his congregation into doom: he stood firmly against the white cockade and begged mothers' sons to stay by their plows."}, {"tag": "SUMMER 1746 // 500+ MILES TO LONDON (DOCUMENTED FACT)", "heading": "Spending His Own Political Credit for Boys Who Defied Him", "text": "Because Robertson had actively supported the Crown, London officials had to hear him—and he spent every ounce of that standing to free captured Jacobite parishioners."}, {"tag": "HIGHLAND FOLKLORE // THE 'WHALEBONE' HANDSHAKE", "heading": "The Grip That Cracked Royal Indifference", "text": "Remembered across Lochbroom and Ross-shire as the ultimate showdown between an empire's arrogance and a shepherd's iron resolve—ending with crimson wax pressed onto release warrants."}]}, {"num": "06", "id": "chapter-06", "nav_label": "06. Fact vs. Lore & 1772 Rebuild", "folio_header": "CHAPTER VI // THIRTY WINTERS ROOFLESS & HISTORIAN'S LEDGER", "era_stamp": "1742 – 1772 – 1776 – Present • Restored Fearn Abbey & Lochbroom", "classification": "VERIFIED ARCHIVE", "classification_tone": "emerald", "title": "Thirty Winters Beneath the Rain—And The Lamp Raised Again (1772)", "drop_lead": "After October 10, 1742, Fearn Abbey's shattered walls stood open and roofless to thirty Highland winters while the parish worshipped outdoors or in temporary shelters—until the church was finally rebuilt and re-roofed in 1771–1772.", "body_paragraphs": ["Rev. Donald Ross survived his 1742 pulpit injuries and served his parish until his death in 1775. Over in Wester Ross, Rev. James Robertson—Am Ministear Làidir—shepherded Clachan Lochbroom for thirty-one years until his death in 1776, remembered equally for his fierce learning, his thunderous Gaelic preaching, his legendary strength, and the compassion that brought his parish boys back from the Thames.", "Today, Fearn Abbey still stands in peaceful golden stone among the fields of Easter Ross—its mended walls and ancient Clan Ross aisle quietly reminding every traveler that any man can preach when the rafters hold, while a true shepherd holds the doorway when the sky comes down."], "primary_source_box": {"badge": "EPILOGUE // THE MEASURE OF A SHEPHERD (1742–1776)", "quote": "\"In Easter Ross and Lochbroom, they still call James Robertson the Strong Minister.\nAny man can preach when the rafters hold.\nA shepherd holds the doorway when the sky comes down.\"", "citation": "— Spoken Epilogue of 'The Lintel of Fearn Abbey' • Dedicated to @sarakdemir7987 & Easter Ross"}, "lyric_echo": "Thirty winters lay the roofless walls beneath the northern rain / Before they raised the Lamp of Ross above the fields again", "plate_primary": "assets/stills/film-s61-restored-lamp-of-ross.webp", "plate_primary_caption": "Plate VI: 1771–1772 — Restored Fearn Abbey ('The Lamp of the North') Rising Above the Fields of Easter Ross Again", "plate_secondary": "assets/stills/03-copperplate-etching.webp", "plate_secondary_caption": "Archival Copperplate Study: Broadsheet Etching of 'Am Ministear Làidir' Holding the Cracked Archway in October Rain", "notes_title": "Three Takeaways for Visitors & Family Historians", "notes": [{"tag": "EASTER ROSS & WESTER ROSS ROOTS", "heading": "Clan Ross, Clan Robertson (Donnachaidh) & Clan Munro", "text": "The story links both coasts of Ross-shire: Fearn Abbey near Tain & Balnagown on the eastern Tarbat peninsula, and Clachan Lochbroom near Ullapool on the western firth."}, {"tag": "PRONUNCIATION GUIDE // FEÀRNA = 'FERN'", "heading": "Why Locals Say 'Fern' Abbey", "text": "Rooted in Gaelic Feàrna (alder tree), Fearn is pronounced just like 'Fern'—honored phonetically in both our vocals and our historical notes."}, {"tag": "HISTORIAN HONESTY // ZERO CONFUSION", "heading": "Documented 1742 Dispatches + Honored Oral Tradition", "text": "Explore the interactive Fact vs. Oral Tradition Verification Ledger directly below to see exactly how every event in the ballad is classified."}]}];
@@ -1242,8 +1348,13 @@
         `).join('');
       }
 
-      // Keyboard Support (Esc for lightbox, Arrows in Spread mode)
+      // Keyboard Support (Esc for video modal & lightbox, Arrows in Spread mode)
       document.addEventListener('keydown', function(e) {
+        const videoModal = document.getElementById('video-modal');
+        if (videoModal && !videoModal.classList.contains('hidden')) {
+          if (e.key === 'Escape') closeVideoModal();
+          return;
+        }
         const lightbox = document.getElementById('plate-lightbox');
         if (lightbox && !lightbox.classList.contains('hidden')) {
           if (e.key === 'Escape') closePlateLightbox();
@@ -1254,6 +1365,26 @@
           else if (e.key === 'ArrowLeft') { currentSpreadIdx = Math.max(0, currentSpreadIdx - 1); renderSpreadMode(); }
         }
       });
+
+      // Video Modal functions
+      window.openVideoModal = function(ytId, title) {
+        const modal = document.getElementById('video-modal');
+        const iframe = document.getElementById('modal-video-iframe');
+        const titleEl = document.getElementById('modal-video-title');
+        const ytLink = document.getElementById('modal-youtube-link');
+        if (!modal || !iframe) return;
+        if (titleEl && title) titleEl.textContent = title;
+        if (ytLink && ytId) ytLink.href = `https://www.youtube.com/watch?v=${encodeURIComponent(ytId)}`;
+        iframe.src = `https://www.youtube.com/embed/${encodeURIComponent(ytId)}?autoplay=1&rel=0`;
+        modal.classList.remove('hidden');
+      };
+
+      window.closeVideoModal = function() {
+        const modal = document.getElementById('video-modal');
+        const iframe = document.getElementById('modal-video-iframe');
+        if (iframe) iframe.src = '';
+        if (modal) modal.classList.add('hidden');
+      };
 
       window.openPlateLightbox = function(src, caption) {
         const modal = document.getElementById('plate-lightbox');
