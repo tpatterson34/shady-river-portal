@@ -2326,6 +2326,154 @@
             "[Spoken Outro]\nIn Easter Ross and Lochbroom, they still call James Robertson the Strong Minister.\nAny man can preach when the rafters hold.\nA shepherd holds the doorway when the sky comes down."
       ],
       "copyright_notice": "© 2026 The Shady River Bard / Shady River Homestead LLC. All rights reserved."
+},
+
+    // =========================================================================
+    // SINGLE 10: THE BEASTS OF HOLM
+    // Permalink: https://theshadyriverbard.com/singles/the-beasts-of-holm/
+    // =========================================================================
+    {
+      "id": "the-beasts-of-holm",
+      "slug": "the-beasts-of-holm",
+      "permalink": "https://theshadyriverbard.com/singles/the-beasts-of-holm/",
+      "relative_url": "the-beasts-of-holm/",
+      "number": 10,
+      "number_padded": "10",
+      "badge": "STANDALONE SINGLE 10 // JAN 1, 1919 HMY IOLAIRE & ISLE OF LEWIS",
+      "card_badge": "Single #10 • Out Now",
+      "key_tempo_badge": "Key of D Minor // 72 BPM Scottish Folk-Rock Ballad",
+      "key": "D Minor",
+      "bpm": 72,
+      "duration": "05:33",
+      "release_year": 2026,
+      "release_date_display": "December 7, 2026 (12/07/2026)",
+      "release_status": "Official Audio & Music Video Out Now",
+      "hasHistoryBook": true,
+      "historyBookTitle": "HMY Iolaire & The Beasts of Holm Interactive Historical Chronicle (1914–2019)",
+      "title": "The Beasts of Holm",
+      "title_accent_split": [
+            "The Beasts of",
+            "Holm"
+      ],
+      "subtitle": "New Year's Morning, January 1, 1919 (Stornoway, Isle of Lewis): HMY Iolaire ('The Eagle'), Seaman John Finlay Macleod's Lifeline, Donald 'Am Patch' Morrison, and the Painted Wooden Horses in the Surf",
+      "location": "Kyle of Lochalsh • The Minch • Biastan Thuilm (Holm) • Stornoway, Isle of Lewis",
+      "genre": "Scottish Folk-Rock & Dark Celtic-Americana Ballad (Fingerpicked Acoustic Guitar, Bowed Cello, Metallic Resonator Slide, Weeping Fiddle, Bodhrán & Floor Toms)",
+      "thesis": "An Empire that could mobilize five million men across three oceans could not spare lifebelts or a second passenger steamer to carry three hundred Hebridean sailors the last forty miles home—leaving painted wooden toys in the kelp twenty yards from their own front doors, and sealing the Admiralty inquiry for fifty years.",
+      "thesis_attribution": "— Historical Thesis • Sparked on the Porch in Scots by Subscriber @MoiraMacGillivray • HMY Iolaire (January 1, 1919, Stornoway, Isle of Lewis)",
+      "dedication": "Sparked by subscriber @MoiraMacGillivray (commenting in Scots under 'The Greenock Slate and the Gold Watch') and dedicated to the memory of the men of HMY Iolaire, Seaman John Finlay Macleod CGM, Donald 'Am Patch' Morrison, and the families of Lewis, Harris, and Berneray.",
+      "telemetry": [
+            {
+                  "label": "Impact Time",
+                  "value": "1:55 AM, Jan 1, 1919",
+                  "color_cls": "text-rose-400"
+            },
+            {
+                  "label": "Distance to Shore",
+                  "value": "< 20 Yards",
+                  "color_cls": "text-amber-400"
+            },
+            {
+                  "label": "Souls Lost",
+                  "value": "205 of ~284 Aboard",
+                  "color_cls": "text-retinal-400"
+            },
+            {
+                  "label": "Saved on Rope",
+                  "value": "~40 via J.F. Macleod",
+                  "color_cls": "text-emerald-400"
+            }
+      ],
+      "hero_art_caption_label": "Biastan Thuilm (The Beasts of Holm) • Stornoway, Isle of Lewis, Jan 1, 1919",
+      "hero_art_caption_title": "John Finlay Macleod Bracing the Hempen Hawser, HMY Iolaire in the Surf & Painted Wooden Horse in the Kelp",
+      "media": {
+            "youtubeVideoUrl": "https://youtu.be/Ej-MhBASSow",
+            "spotifyUrl": "[INSERT_SPOTIFY_URL_OR_LEAVE_PENDING]",
+            "appleMusicUrl": "[INSERT_APPLE_MUSIC_URL_OR_LEAVE_PENDING]",
+            "amazonMusicUrl": "[INSERT_AMAZON_MUSIC_URL_OR_LEAVE_PENDING]"
+      },
+      "art_banner": "assets/art/the-beasts-of-holm-banner.webp",
+      "art_square": "assets/art/the-beasts-of-holm-cover.webp",
+      "art_alt": "At grey January 1, 1919 dawn on wet black Lewisian gneiss rock outside Stornoway harbour on the Isle of Lewis, barefoot 32-year-old Scottish Royal Naval Reserve seaman John Finlay Macleod crouches with kicked-off leather sea boots beside him, gripping a taut wet hempen hawser stretching toward the stricken black-hulled steam yacht HMY Iolaire tilted at a forty-degree starboard list in crashing white Atlantic breakers twenty yards offshore, while in the kelp-strewn foreground beside a glowing brass storm lantern lie a chipped painted wooden toy horse and stationary Scottish Border Collie Fraoch beneath distant warm harbour lights.",
+      "pillar_badges": [
+            "Official Video Out Now",
+            "1:55 AM, Jan 1, 1919 (HMY Iolaire)",
+            "John Finlay Macleod CGM (~40 Saved)",
+            "Sparked by @MoiraMacGillivray",
+            "Interactive Archival Chronicle"
+      ],
+      "tags": [
+            "HMYIolaire",
+            "TheBeastsOfHolm",
+            "BiastanThuilm",
+            "IsleOfLewis",
+            "Stornoway",
+            "JohnFinlayMacleod",
+            "DonaldMorrisonAmPatch",
+            "ScottishHistory"
+      ],
+      "quote": "So close you could smell the sweet smoke on the gale\nSo close you could hear the old harbour bell wail\nTwenty yards from the heather, twenty yards from the shore\nWhere the Beasts of Holm wait in the black winter roar\nAnd the Eagle went down in the foam and the stone\nIn sight of the windows we called our own",
+      "bards_story": [
+            "Under my WWI ballad 'The Greenock Slate and the Gold Watch,' subscriber @MoiraMacGillivray left a heartfelt note in Scots asking if I knew the history of the HMY Iolaire—and once you read what washed up on the stones outside Stornoway harbour on New Year's morning, 1919, it never leaves you. Seven weeks after the Armistice of November 11, 1918 ended the First World War, nearly five hundred Royal Naval Reservists—crofters' sons and deep-sea fishermen from Lewis, Harris, and Berneray who had spent four brutal years sweeping mines, hunting U-boats, and fighting from Jutland to Gallipoli—stepped off the Highland Railway trains onto the pier at Kyle of Lochalsh on Hogmanay (December 31, 1918). Their canvas kitbags were stuffed with tins of sweets, ribbons, dolls, and small painted wooden horses for children some of them had never yet held.",
+            "When the regular mail steamer SS Sheila filled to capacity, roughly 280 to 284 remaining islanders—95% to 98% of them genuine Royal Naval Reserve and Royal Navy sailors—were packed shoulder-to-shoulder onto an aging, 37-year-old requisitioned iron steam yacht: HMY Iolaire ('The Eagle' in Scottish Gaelic). Nobody took a passenger manifest. For nearly three hundred men sailing into a rising winter gale across the Minch, the Admiralty vessel carried fewer than a hundred lifebelts and two small lifeboats capable of holding barely fifty souls between them.",
+            "By 1:50 AM on New Year's Day (January 1, 1919), the worst of the open sea was behind them. Across the dark water, the welcoming streetlights of Stornoway shimmered scarcely a mile away, and the smell of burning peat smoke drifted off the island on the southerly gale. Then, in a blinding rain squall at 1:55 AM, instead of swinging safely past Arnish Point Lighthouse into the sheltered bay, the Iolaire failed to alter course in time and drove straight onto the jagged coastal reef known locally as The Beasts of Holm (Biastan Thuilm)—less than twenty yards from the rocky shore of their own island.",
+            "Weighted down in heavy naval greatcoats and hobnailed sea boots, unable to swim against vertical cliffs and violent backwash breakers, men who had survived every shell and torpedo of a world war drowned within stone's throw of the heather. Amid the terror, 32-year-old Seaman John Finlay Macleod of Port of Ness kicked off his boots, knotted a light heaving line around his body, and swam through freezing surf onto razor-sharp rock—hauling across a thick hempen hawser from the foremast so roughly forty brothers could pull themselves hand-over-hand to life—while 19-year-old Donald 'Am Patch' Morrison clung alone to the swaying iron mast for nearly eight hours until rescued at grey daylight as the 79th and final survivor.",
+            "When morning broke on January 1, 1919, mothers, wives, and fathers walked down toward Stornoway expecting pipes and a homecoming, only to meet carts coming back from the Holm cliffs and 205 dead (201 confirmed on the modern CWGC Roll of Honour) laid out along the shore—while tangled in the kelp and cold winter spindrift lay the painted wooden toy horses and Hogmanay presents bought on the mainland. Nearly one in five Lewis men who served and survived the Great War died at their own threshold that morning, leaving roughly ninety widows and nearly three hundred fatherless children across an island whose sorrow was compounded when the Admiralty sealed its internal Court of Inquiry for fifty-one years."
+      ],
+      "musical_direction": {
+            "summary": "Scottish Folk-Rock & Dark Celtic-Americana Ballad in D Minor at 72 BPM (05:33).",
+            "details": "Opens over close-mic fingerpicked acoustic guitar and a mournful bowed cello drone, rising through earthy bodhrán heartbeat and weeping roots fiddle into a sweeping folk-rock chorus with soaring female harmony and a nineteen-second metallic resonator slide guitar and bowed cello storm duel, before stripping back to a lone weeping headland fiddle and wordless female elegy hum over the coiled rope memorial."
+      },
+      "pillars_section": {
+            "badge": "Interactive Framework I // 3-Pillar Historical Matrix",
+            "title": "Transport Neglect at Kyle, Macleod's Lifeline & Fifty Sealed Years (1914–1970)",
+            "intro": "Every verse of 'The Beasts of Holm' is anchored in the 1919 Stornoway Fatal Accident Inquiry, the 1970 declassified Admiralty Court of Inquiry, and Hebridean oral and CWGC Roll of Honour records."
+      },
+      "pillars": [
+            {
+                  "number": "I",
+                  "code": "PILLAR I // IMPERIAL SERVICE VS. TRANSPORT NEGLECT",
+                  "title": "Packed Like Cargo After Four Years of War",
+                  "stat_highlight": "6,200+ Lewis Men",
+                  "stat_sub": "21%+ of island population served • ~284 packed on 37-yr-old yacht • <100 lifebelts & 0 manifest",
+                  "icon": "fa-solid fa-ship",
+                  "summary": "No community in Britain gave more per capita in WWI than the Isle of Lewis—over 6,200 men in uniform, two-thirds of them Royal Naval Reserve sailors. Yet on Hogmanay 1918, ~284 returning sailors were packed onto a requisitioned 1881 pleasure yacht.",
+                  "analysis": "While civilians and Army troops filled the regular mail steamer SS Sheila, Admiralty authorities loaded overflow RNR and RN drafts onto HMY Iolaire (ex-Iolanthe / Amalthaea) with zero boarding manifest, only two small boats (~50 seats total), and fewer than 100 lifebelts stowed mostly below deck.",
+                  "lyric_echo": "The Crown took their youth for a foreign king's fight / Then packed them like cargo into the dark night"
+            },
+            {
+                  "number": "II",
+                  "code": "PILLAR II // COURAGE IN THE SURF (1:55 AM, JAN 1, 1919)",
+                  "title": "A Heaving Line Through the Teeth of the Wave",
+                  "stat_highlight": "~40 Saved on Rope",
+                  "stat_sub": "John Finlay Macleod (32, CGM) swam line ashore • Donald 'Am Patch' Morrison (19) 8 hrs on mast",
+                  "icon": "fa-solid fa-anchor",
+                  "summary": "Twenty yards off the vertical Holm cliffs in a midnight force-8 gale, heavy sodden greatcoats and hobnailed boots dragged veteran fishermen under the violent backwash.",
+                  "analysis": "Seaman John Finlay Macleod of Port of Ness kicked off his sea boots and swam a light heaving line onto razor-sharp Lewisian gneiss so a heavy foremast hawser could be rigged ashore, saving ~40 brothers (earning the Conspicuous Gallantry Medal), while 19-year-old Donald Morrison clung eight hours to the masthead until daylight as the 79th and last survivor.",
+                  "lyric_echo": "While John Finlay swam through the teeth of the wave / With a rope in his hand for the forty he saved"
+            },
+            {
+                  "number": "III",
+                  "code": "PILLAR III // THE THRESHOLD & THE SILENCE (1919–1970)",
+                  "title": "Toys in the Kelp & Fifty Sealed Years",
+                  "stat_highlight": "205 (201 CWGC) Lost",
+                  "stat_sub": "~90 widows & ~300 fatherless children • Toys in tideline • Admiralty inquiry sealed until 1970",
+                  "icon": "fa-solid fa-landmark",
+                  "summary": "At grey daybreak on New Year's Day 1919, families walking down to Stornoway pier met over two hundred dead laid along the shore beside painted wooden horses and Hogmanay sweets tangled in the kelp.",
+                  "analysis": "While a February 1919 Stornoway Sheriff Court jury courageously censured both the navigation and lack of safety gear, the Royal Navy shielded its Kyle of Lochalsh logistics behind closed doors and kept its internal Court of Inquiry sealed for fifty-one years until 1970.",
+                  "lyric_echo": "And there in the tangle of kelp and cold spray / Lay the painted wood horses they bought for the day"
+            }
+      ],
+      "clean_lyrics_stanzas": [
+            "[Verse 1]\nFour winters of iron, four summers of mud\nWe paid the King's ledger in Hebridean blood\nFrom the Kyle of Lochalsh on a Hogmanay tide\nThree hundred tall sailors packed shoulder to side\nWith presents in canvas and sweets in our coats\nThe salt of the Minch burning cold in our throats",
+            "[Verse 2]\nWe had crossed every ocean the Empire could claim\nSurvived every shell that was carved with our name\nNow the lanterns of Stornoway shimmered ahead\nWhere the peat fires burned warm and the tables were spread\nJust one mile to the pier where our mothers stood fast\nThe war was behind us, we were homeward at last",
+            "[Chorus]\nSo close you could smell the sweet smoke on the gale\nSo close you could hear the old harbour bell wail\nTwenty yards from the heather, twenty yards from the shore\nWhere the Beasts of Holm wait in the black winter roar\nAnd the Eagle went down in the foam and the stone\nIn sight of the windows we called our own",
+            "[Verse 3]\nAt two in the morning the keel struck the fang\nThe iron plates shattered, the dark water sprang\nIn heavy grey greatcoats and nail-studded boots\nThe breakers tore brothers away by the roots\nWhile John Finlay swam through the teeth of the wave\nWith a rope in his hand for the forty he saved",
+            "[Verse 4]\nWhen the grey dawn of January broke on the strand\nThe women came down to the lip of the land\nNo pipes on the quay and no laughter to greet\nJust two hundred sons lying still at their feet\nAnd there in the tangle of kelp and cold spray\nLay the painted wood horses they bought for the day",
+            "[Chorus]\nSo close you could smell the sweet smoke on the gale\nSo close you could hear the old harbour bell wail\nTwenty yards from the heather, twenty yards from the shore\nWhere the Beasts of Holm wait in the black winter roar\nAnd the Eagle went down in the foam and the stone\nIn sight of the windows we called our own",
+            "[Bridge]\nThe Crown took their youth for a foreign king's fight\nThen packed them like cargo into the dark night\nNo lifeboats could launch in that merciless swell\nJust a hawser of hemp through the gates of salt hell\nThrough the gates of salt hell",
+            "[Outro]\nEvery village on Lewis went dark with the tide\nTwo hundred and five on the threshold had died\nWith toys in the tideline and bells in the bay\nOn the first morning light of the New Year's Day"
+      ],
+      "copyright_notice": "© 2026 The Shady River Bard / Shady River Homestead LLC. All rights reserved."
 }
   ];
 
