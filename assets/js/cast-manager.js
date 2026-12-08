@@ -378,20 +378,26 @@
       }
 
       const mediaEl = this;
-      const curSrc = mediaEl.currentSrc || mediaEl.src || '';
+      // Always prefer mediaEl.src (the newly assigned track URL) over mediaEl.currentSrc.
+      // Right after `audio.src = nextTrack; audio.load(); audio.play();`, mediaEl.currentSrc
+      // still holds the PREVIOUS track's URL and networkState is transiently 3 (NETWORK_NO_SOURCE)
+      // until the browser's async resource selection task completes.
+      const rawSrcAttr = mediaEl.getAttribute ? mediaEl.getAttribute('src') : '';
+      const targetSrc = rawSrcAttr ? mediaEl.src : (mediaEl.src || mediaEl.currentSrc || '');
 
       // If a stale cached album-data.js handed us a deleted same-origin assets/audio/*.mp3 URL,
       // transparently upgrade it to the Cloudflare R2 CDN URL before playing.
-      const r2Upgrade = resolveR2FallbackUrl(curSrc);
-      if (r2Upgrade && r2Upgrade !== curSrc) {
+      const r2Upgrade = resolveR2FallbackUrl(targetSrc);
+      if (r2Upgrade && r2Upgrade !== targetSrc) {
         logDebug('Upgrading stale local audio URL to R2 CDN: ' + r2Upgrade);
         mediaEl.src = r2Upgrade;
         mediaEl.load();
-      } else if (curSrc && (mediaEl.error || mediaEl.networkState === 3)) {
-        // Recover cleanly from prior metadata load error / NETWORK_NO_SOURCE / bfcache drop
-        logDebug('Recovering errored/unloaded media element before play(): ' + curSrc);
+      } else if (targetSrc && mediaEl.error) {
+        // Recover only from a genuine prior MediaError (never on transient networkState === 3
+        // immediately following a normal track switch).
+        logDebug('Recovering errored media element before play(): ' + targetSrc);
         try {
-          mediaEl.src = curSrc;
+          mediaEl.src = targetSrc;
           mediaEl.load();
         } catch (e) {}
       }
@@ -412,7 +418,7 @@
           if (!err || err.name === 'NotAllowedError' || err.name === 'AbortError') {
             throw err;
           }
-          const activeSrc = mediaEl.currentSrc || mediaEl.src || '';
+          const activeSrc = mediaEl.src || mediaEl.currentSrc || '';
           if (!activeSrc || mediaEl._srbRetriedSrc === activeSrc) {
             throw err;
           }
@@ -438,7 +444,7 @@
       if (window._appAudio) allAudio.add(window._appAudio);
       allAudio.forEach((a) => {
         if (!a || !a.paused) return;
-        const s = a.currentSrc || a.src || '';
+        const s = a.src || a.currentSrc || '';
         if (!s) return;
         const upgraded = resolveR2FallbackUrl(s) || s;
         if (a.error || a.readyState === 0 || a.networkState === 3 || upgraded !== s) {
