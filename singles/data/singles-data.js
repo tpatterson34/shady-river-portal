@@ -2474,6 +2474,156 @@
             "[Outro]\nEvery village on Lewis went dark with the tide\nTwo hundred and five on the threshold had died\nWith toys in the tideline and bells in the bay\nOn the first morning light of the New Year's Day"
       ],
       "copyright_notice": "© 2026 The Shady River Bard / Shady River Homestead LLC. All rights reserved."
+},
+
+    // =========================================================================
+    // SINGLE 11: THE CROSS OF KILMUIR (FLORA'S RETURN)
+    // Permalink: https://theshadyriverbard.com/singles/the-cross-of-kilmuir/
+    // =========================================================================
+    {
+      "id": "the-cross-of-kilmuir",
+      "slug": "the-cross-of-kilmuir",
+      "permalink": "https://theshadyriverbard.com/singles/the-cross-of-kilmuir/",
+      "relative_url": "the-cross-of-kilmuir/",
+      "number": 11,
+      "number_padded": "11",
+      "badge": "STANDALONE SINGLE 11 // 1774–1790 FLORA MACDONALD • SKYE, CAROLINA & NOVA SCOTIA",
+      "card_badge": "Single #11 • Premiering Sat, Dec 12",
+      "key_tempo_badge": "Key of E Minor // 74 BPM Transatlantic Scottish Folk-Rock Ballad",
+      "key": "E Minor",
+      "bpm": 74,
+      "duration": "06:55",
+      "release_year": 2026,
+      "release_date_display": "Premiering Saturday, December 12, 2026",
+      "release_status": "Official Music Video Premiering Saturday, Dec 12",
+      "hasHistoryBook": true,
+      "historyBookTitle": "The Cross of Kilmuir (Flora's Return) Interactive Historical Chronicle (1773–1790)",
+      "title": "The Cross of Kilmuir (Flora's Return)",
+      "title_accent_split": [
+            "The Cross of",
+            "Kilmuir"
+      ],
+      "subtitle": "1774–1790 (Isle of Skye to North Carolina, Nova Scotia, and Home Again): The Unbroken Highland Oath, Moore's Creek Bridge, Cannon Smoke on the Lord Dunmore, and Forty-Four Years of Folded White Linen",
+      "location": "Kingsburgh & Kilmuir (Isle of Skye) • Campbeltown • Cross Creek & Killiegrey (NC) • Moore's Creek Bridge • Fort Edward (Nova Scotia) • North Atlantic",
+      "genre": "Cinematic Scottish-Appalachian Folk-Rock Ballad (Solo Scottish Female Mezzo-Soprano, Smallpipes, Celtic Harp, Cape Fear Fiddle, Cello & Acoustic Guitar)",
+      "thesis": "History froze Flora MacDonald at twenty-four in a rowboat off Skye, because empires prefer a romantic fairytale to what came thirty years later: a fifty-two-year-old mother priced off her own island by Highland rack-rents, crushed in North Carolina for keeping a sworn Highland oath she refused to break, blasted by cannon fire on the North Atlantic, and sailing home with a shattered arm and one folded linen sheet to claim six feet of Skye earth.",
+      "thesis_attribution": "— Historical Thesis • Inspired & Researched With Bob McNair (@bobmcnair9234) • Skye, North Carolina & Nova Scotia (1774–1790)",
+      "dedication": "Dedicated to the memory of Flora MacDonald (Fionnghal NicDhòmhnaill, 1722–1790) and Allan MacDonald of Kingsburgh, to every emigrant caught between two empires by a sworn word of honor, and to our Scottish friend Bob McNair (@bobmcnair9234) for pointing us to the windswept cross on Trotternish.",
+      "telemetry": [
+            {
+                  "label": "Carolina Exile",
+                  "value": "1774–1779 (Age 52–57)",
+                  "color_cls": "text-amber-400"
+            },
+            {
+                  "label": "Moore's Creek",
+                  "value": "Feb 27, 1776 Ambush",
+                  "color_cls": "text-rose-400"
+            },
+            {
+                  "label": "Sea Skirmish",
+                  "value": "Broken Arm on Deck",
+                  "color_cls": "text-retinal-400"
+            },
+            {
+                  "label": "Burial Shroud",
+                  "value": "44-Yr Folded Linen",
+                  "color_cls": "text-emerald-400"
+            }
+      ],
+      "hero_art_caption_label": "Aboard the Lord Dunmore • North Atlantic Approaching Skye, Autumn 1779",
+      "hero_art_caption_title": "57-Year-Old Flora MacDonald in Her White Linen Sling, The 44-Year Burial Sheet & Silent Witness Cuillin",
+      "media": {
+            "youtubeVideoUrl": "",
+            "comingSoonBadge": "Premiering Sat, Dec 12",
+            "comingSoonLabel": "Official 35mm Cinema Music Video Premiering Saturday, December 12, 2026",
+            "spotifyUrl": "[INSERT_SPOTIFY_URL_OR_LEAVE_PENDING]",
+            "appleMusicUrl": "[INSERT_APPLE_MUSIC_URL_OR_LEAVE_PENDING]",
+            "amazonMusicUrl": "[INSERT_AMAZON_MUSIC_URL_OR_LEAVE_PENDING]"
+      },
+      "art_banner": "assets/art/the-cross-of-kilmuir-banner.webp",
+      "art_square": "assets/art/the-cross-of-kilmuir-cover.webp",
+      "art_alt": "On the rain-slicked oak quarterdeck of the armed sailing ship Lord Dunmore approaching dark basalt cliffs crowned by the Cross of Kilmuir in autumn 1779, resolute 57-year-old Flora MacDonald stands unbowed in a dark wool cloak beside a glowing brass storm lantern with her broken left forearm resting in a clean white linen sling, while an open iron-bound sea chest holding her 44-year folded white linen shroud sits beside stationary Border Collie Cuillin.",
+      "pillar_badges": [
+            "Premiering Sat, Dec 12",
+            "Flora MacDonald (1774–1790)",
+            "Moore's Creek Bridge (1776)",
+            "44-Year White Linen Shroud",
+            "Interactive Archival Chronicle"
+      ],
+      "tags": [
+            "FloraMacDonald",
+            "CrossOfKilmuir",
+            "IsleOfSkye",
+            "MooresCreekBridge",
+            "NorthCarolinaHighlanders",
+            "LordDunmore1779",
+            "FortEdwardNovaScotia",
+            "BobMcNair"
+      ],
+      "quote": "Fold the white linen inside the oak chest\nThrough two broken empires, no harbor of rest\nTen thousand sailed west when the glens bled us dry\nAnd scarce one in a thousand came homeward to Skye\nFrom the Cape Fear pine shadows to Trotternish foam\nTo the Cross of Kilmuir, at last I came home",
+      "bards_story": [
+            "Everybody knows the song about twenty-four-year-old Flora MacDonald rowing a hunted Stuart prince 'over the sea to Skye' in the summer rain of 1746. What almost nobody in America or Scotland knows—until my good Scottish friend and subscriber Bob McNair (@bobmcnair9234), who previously shared the stories behind 'The Guns of Loch Fyne' and 'James Stewart of the Glens' as well as his own family history that formed 'The Greenock Slate and the Gold Watch,' sent over notes and photographs from Kilmuir—is what happened to Flora twenty-eight winters later. When Dr. Samuel Johnson and James Boswell visited Flora and her husband Allan MacDonald at Kingsburgh House on Skye in September 1773, they were sleeping under the roof of a 51-year-old Highland mother being squeezed dry by soaring clan-chief rack-rents, cattle murrain, and post-Culloden debt. Less than a year later, in August 1774, Scotland's most famous heroine boarded the emigrant ship Baliol at Campbeltown and sailed across the Atlantic to the pine forests of North Carolina.",
+            "Bob asked a question that stops every thoughtful student of history dead in their tracks: Why on earth did Scottish Highlanders—whose fathers and brothers had been butchered by British redcoats at Culloden thirty years earlier—fight as Loyalists for King George III in the American Revolution? The answer isn't love for Hanoverian London—it is the sacred gravity of a Highland Oath and the terror of losing a second home. After 1746, pardoned Jacobites and emigrants sailing for royal land grants along North Carolina's Cape Fear River had to swear a solemn oath before God never again to raise steel against the Crown. Barely settled at their new plantation, Killiegrey, on Cheek's Creek in 1775, Allan and son Alexander answered the royal summons in February 1776 and marched with roughly 1,600 Highlanders toward Wilmington—only to charge before dawn on February 27, 1776 onto Moore's Creek Bridge, where Patriot militia had stripped the pine planks, greased the bare log stringers with soft soap and beef tallow, and shattered the column with swivel cannon in three dreadful minutes.",
+            "For the next two years, while Allan and Alexander sat locked in Rebel prisons from Halifax, North Carolina to Reading and Philadelphia (before an August 1777 Congressional prisoner exchange sent Allan to British-held New York), 54-year-old Flora bore the storm alone as armed raiders confiscated Killiegrey, plundered her silver, and hauled her before the Committee of Safety. Reuniting with Allan in New York in early 1778, she braved a brutal sub-zero winter beside him at Fort Edward in Windsor, Nova Scotia (1778–1779), where active-duty Captain Allan in the 84th Royal Highland Emigrants had to remain on post while seeing his ailing wife off at Halifax in October 1779 aboard the armed vessel Lord Dunmore. Attacked mid-Atlantic by a French privateer, 57-year-old Flora refused the captain's order to hide below deck, tended wounded sailors in the cannon smoke until the heaving timber snapped her arm, and wryly observed afterward that she had hazarded her life for both the House of Stuart and the House of Hanover—and gained little from either.",
+            "Even safe on Skye, the Atlantic claimed two of her five sons at sea in 1781–1782 (Lt. Alexander and Royal Marines Capt. Ranald aboard the captured flagship Ville de Paris), before Allan returned poor from Nova Scotia in 1784 after the 84th disbanded and their youngest son Lt. Col. John MacDonald supported his aging parents in comfort from India. When Flora died at Peinduin on March 5, 1790 at age sixty-seven, over three thousand mourners walked across the moor to Kilmuir Churchyard to lay her beneath the Skye turf wrapped in the one clean white linen sheet she had guarded inside her oak chest for forty-four years—watched over today by a 28-foot Aberdeen granite ringed Celtic Cross, an ancient Christian emblem from Iona older than every denominational divide."
+      ],
+      "musical_direction": {
+            "summary": "Transatlantic Scottish-Appalachian Folk-Rock Ballad in E Minor (lifting into relative G Major choruses) at 74 BPM (06:55).",
+            "details": "Anchored by a rich, weathered solo Scottish female mezzo-soprano voice spanning Flora's youth and homecoming, weaving Celtic harp, Cape Fear fiddle, bowed cello, low D tin whistle, bellows-blown Scottish smallpipes, reed harmonium, and fingerpicked acoustic guitar from rain-swept 1746 Skye across North Carolina pine shadows and North Atlantic cannon fire back to Kilmuir headland."
+      },
+      "pillars_section": {
+            "badge": "Interactive Framework I // 3-Pillar Historical Matrix",
+            "title": "The Unbroken Highland Oath, Cannon Smoke on the Lord Dunmore & 44 Years of White Linen",
+            "intro": "Every verse of 'The Cross of Kilmuir (Flora's Return)' traces the rarely told second half of Flora MacDonald's life (1774–1790) through primary eyewitness accounts, Revolutionary prison and Loyalist records, and Bob McNair's Kilmuir notes."
+      },
+      "pillars": [
+            {
+                  "number": "I",
+                  "code": "PILLAR I // THE UNBROKEN HIGHLAND OATH (1774–1776)",
+                  "title": "Priced Off Skye, Bound by Honour on the Cape Fear",
+                  "stat_highlight": "Feb 27, 1776",
+                  "stat_sub": "Sailed on Baliol (Aug 1774, age 52) • Killiegrey on Cheek's Creek • 3-min Moore's Creek ambush",
+                  "icon": "fa-solid fa-scroll",
+                  "summary": "Post-Culloden rack-rents and cattle disease drove 52-year-old Flora and Allan MacDonald from Kingsburgh aboard the emigrant ship Baliol to North Carolina's Cape Fear backcountry—where sworn Oaths of Allegiance bound Highland families to King George III.",
+                  "analysis": "Marching with ~1,600 Highlanders toward Wilmington before dawn on February 27, 1776, Allan and son Alexander charged onto Widow Moore's Creek Bridge—only to find the pine planks stripped and bare log stringers greased with soft soap and beef tallow under hidden Patriot swivel cannon.",
+                  "lyric_echo": "Folks ask why our men wore King George's red coat / They had sworn on the Word when we stepped on that boat"
+            },
+            {
+                  "number": "II",
+                  "code": "PILLAR II // EXILE, NOVA SCOTIA & CANNON SMOKE (1776–1779)",
+                  "title": "Two Years Alone, Fort Edward Snow & The Lord Dunmore",
+                  "stat_highlight": "Broken Arm on Deck",
+                  "stat_sub": "Killiegrey confiscated • Allan exchanged Aug 1777 • Fort Edward 84th Regt • Oct 1779 French privateer",
+                  "icon": "fa-solid fa-anchor",
+                  "summary": "While Allan endured ~18 months of Rebel imprisonment before his August 1777 Congressional exchange to New York, Flora stood unbowed before the Committee of Safety as raiders stripped Killiegrey—guarding her white linen sheet inside her oak chest.",
+                  "analysis": "After enduring a brutal winter beside active-duty Captain Allan at Fort Edward in Windsor, Nova Scotia, 57-year-old Flora sailed home from Halifax in October 1779 aboard the Lord Dunmore—refusing to go below during a French privateer broadside until the heaving deck snapped her left arm.",
+                  "lyric_echo": "The captain cried get every woman below / I stood in my cloak and I answered him no"
+            },
+            {
+                  "number": "III",
+                  "code": "PILLAR III // THE LINEN SHROUD & KILMUIR CROSS (1780–1790)",
+                  "title": "The Rare Emigrant Who Came Home to Skye",
+                  "stat_highlight": "44-Yr White Linen",
+                  "stat_sub": "Allan returned 1784 • Died Mar 5, 1790 (3,000+ mourners) • 28-ft Aberdeen Granite Celtic Cross",
+                  "icon": "fa-solid fa-landmark",
+                  "summary": "Ten thousand Highlanders sailed west when the glens bled dry, and scarce one in a thousand ever returned to Skye. Supported in old age by youngest son Lt. Col. John MacDonald from India, Flora and Allan shared six final quiet winters together.",
+                  "analysis": "On March 5, 1790, over 3,000 mourners walked behind Flora's coffin wrapped in her 44-year folded linen sheet to Kilmuir Churchyard—crowned today by a 28-foot Aberdeen granite ringed Celtic Cross symbolizing early Iona Gaelic Christianity older than every sectarian divide.",
+                  "lyric_echo": "Where a ringed Christian cross of grey granite will stand / Older than factions that divide up this land"
+            }
+      ],
+      "clean_lyrics_stanzas": [
+            "[Spoken Intro]\nFolks still sing of the summer rain in forty-six, when I was twenty-four and rowed a hunted prince over the sea to Skye.\nAlmost nobody remembers what came twenty-eight winters later, when Highland rents drove Allan and me across the ocean at fifty-two, carrying one folded white linen sheet to North Carolina, and through cannon smoke home again.",
+            "[Verse 1]\nWe survived the red heather, then factors raised rent\nTill our silver was gone and our cattle were spent\nAt fifty-two summers from Campbeltown quay\nWe boarded the Baliol for the Carolina sea\nFolks ask why our men wore King George's red coat\nThey had sworn on the Word when we stepped on that boat\nBefore dawn at Moore's Creek rebels stripped every plank\nGreased the stringers with tallow and fired from the bank\nThree minutes of grape shot tore Killiegrey's dream\nAnd they marched my dear Allan in chains from that stream",
+            "[Chorus]\nFold the white linen inside the oak chest\nThrough two broken empires, no harbor of rest\nTen thousand sailed west when the glens bled us dry\nAnd scarce one in a thousand came homeward to Skye\nFrom the Cape Fear pine shadows to northern white foam\nKeep the sheet for my burying, carry me home\nCarry me home",
+            "[Verse 2]\nTwo winters I walked through a plundered pine hall\nWhile Allan lay locked behind Philadelphia's wall\nArmed horsemen rode up to our Killiegrey door\nTook the silver and deed, left me naught on the floor\nThey summoned me in for a rebel decree\nI stood in my shawl and I bent not a knee\nKept my white linen shroud through the Nova Scotia snow\nTill Allan whispered sail before winter lays you low",
+            "[Chorus]\nFold the white linen inside the oak chest\nThrough two broken empires, no harbor of rest\nTen thousand sailed west when the glens bled us dry\nAnd scarce one in a thousand came homeward to Skye\nFrom the Cape Fear pine shadows to northern white foam\nTo the Cross of Kilmuir, oh carry me home",
+            "[Verse 3]\nIn October of seventy-nine on the main\nThe good ship Lord Dunmore rode into the rain\nWhen a fast French privateer ran cannon ports wide\nAnd hammered iron shot through our splintering side\nThe captain cried get every woman below\nI stood in my cloak and I answered him no\nI tended the wounded till timbers gave way\nAnd snapped my left arm in the smoke and the spray\nI risked my young neck for the Stuart's lost name\nRisked my bones for King George, and they paid me the same",
+            "[Bridge]\nIn eighty-four Allan came poor from the west\nSix quiet grey winters we leaned on our rest\nWhen my last breath is drawn in the March-bitten heather\nWrap me deep in the sheet that I kept through all weather\nWhere a ringed Christian cross of grey granite will stand\nOlder than factions that divide up this land\nOlder than every divide",
+            "[Chorus]\nFold the white linen inside the oak chest\nThrough two broken empires, at last I found rest\nTen thousand sailed west when the glens bled us dry\nYet I made it back through the storm to old Skye\nFrom the Cape Fear pine shadows to Trotternish foam\nTo the Cross of Kilmuir, at last I came home",
+            "[Spoken Outro]\nFour thousand miles out, and four thousand miles home...\nJust six feet of Skye earth above the wild Minch, where courage and fidelity are remembered with honour."
+      ],
+      "copyright_notice": "© 2026 The Shady River Bard / Shady River Homestead LLC. All rights reserved."
 }
   ];
 

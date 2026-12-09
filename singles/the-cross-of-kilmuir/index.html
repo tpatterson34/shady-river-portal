@@ -1,0 +1,1398 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Cross of Kilmuir (Flora&rsquo;s Return) &mdash; Interactive Historical Chronicle (1774–1790) | The Shady River Bard</title>
+  <meta name="description" content="Explore the untold second half of Flora MacDonald's life (1774–1790): priced off Skye at 52, Moore's Creek Bridge in North Carolina, winter at Fort Edward in Nova Scotia, cannon fire on the Lord Dunmore, and her 44-year white linen shroud beneath the Cross of Kilmuir.">
+  <meta name="author" content="The Shady River Bard">
+  <link rel="canonical" href="https://theshadyriverbard.com/singles/the-cross-of-kilmuir/">
+  <link rel="icon" type="image/x-icon" href="../../favicon.ico">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="music.song">
+  <meta property="og:title" content="The Cross of Kilmuir (Flora's Return) — Interactive Historical Chronicle | The Shady River Bard">
+  <meta property="og:description" content="1774–1790 (Isle of Skye to North Carolina, Nova Scotia & Home Again): Explore the 8-chapter interactive chronicle, 7-child family roll, and 35mm cinema gallery. Video premiering Saturday, Dec 12, 2026.">
+  <meta property="og:image" content="https://theshadyriverbard.com/singles/assets/art/the-cross-of-kilmuir-banner.webp">
+  <meta property="og:url" content="https://theshadyriverbard.com/singles/the-cross-of-kilmuir/">
+  <meta property="og:site_name" content="The Shady River Bard">
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="The Cross of Kilmuir (Flora's Return) — Historical Chronicle | The Shady River Bard">
+  <meta name="twitter:description" content="Everyone knows Flora MacDonald at 24. Explore what happened at 52 in North Carolina, Nova Scotia, and under cannon fire sailing home to Skye.">
+  <meta name="twitter:image" content="https://theshadyriverbard.com/singles/assets/art/the-cross-of-kilmuir-banner.webp">
+
+  <link rel="preload" as="image" href="assets/art/the-cross-of-kilmuir-cover.webp" type="image/webp" fetchpriority="high">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Lora:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome & Global A11y / Bard Notes -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="../../assets/css/a11y.css">
+  <link rel="stylesheet" href="../../assets/css/bard-notes.css?v=20260920b">
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            display: ['Cinzel', 'Georgia', 'serif'],
+            serif: ['Lora', 'Georgia', 'serif'],
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+            mono: ['JetBrains Mono', 'monospace'],
+          },
+          colors: {
+            clydeslate: {
+              950: '#06090e',
+              900: '#0b1017',
+              850: '#101722',
+              800: '#16202e',
+              700: '#213044',
+            },
+            retinal: {
+              950: '#1c1204',
+              900: '#332006',
+              700: '#925c0f',
+              500: '#d97706',
+              400: '#f59e0b',
+              300: '#fbbf24',
+              200: '#fde68a',
+            },
+            peat: {
+              600: '#7f1d1d',
+              500: '#b91c1c',
+              400: '#dc2626',
+            },
+            clydemist: {
+              100: '#f1f5f9',
+              200: '#e2e8f0',
+              300: '#cbd5e1',
+              400: '#94a3b8',
+            }
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    body {
+      background-color: #06090e;
+      color: #e2e8f0;
+      font-family: 'Inter', system-ui, sans-serif;
+    }
+    .glass-slate {
+      background: rgba(11, 16, 23, 0.88);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+    }
+    .retinal-border {
+      border-color: rgba(245, 179, 53, 0.35);
+    }
+    .retinal-glow {
+      box-shadow: 0 0 42px rgba(245, 179, 53, 0.14);
+    }
+    .chronicle-dropcap::first-letter {
+      font-family: 'Cinzel', Georgia, serif;
+      float: left;
+      font-size: 3.1rem;
+      line-height: 0.86;
+      padding-right: 0.6rem;
+      padding-top: 0.25rem;
+      color: #f5b335;
+      font-weight: 800;
+    }
+    /* Left Sticky Rail Active State */
+    .rail-item.active {
+      background: rgba(245, 179, 53, 0.16);
+      border-color: rgba(245, 179, 53, 0.7);
+      color: #fde6a8;
+    }
+    /* Click-a-Page Spread Mode */
+    .spread-shell {
+      background: radial-gradient(circle at top, rgba(245, 179, 53, 0.10), rgba(6, 9, 14, 0.98) 65%);
+      border: 1px solid rgba(245, 179, 53, 0.32);
+    }
+    .spread-book {
+      background: linear-gradient(90deg, #101722 0%, #151e2c 47%, #070b11 50%, #151e2c 53%, #101722 100%);
+      border: 2px solid rgba(245, 179, 53, 0.42);
+      position: relative;
+      box-shadow: 0 24px 60px rgba(0,0,0,0.75);
+    }
+    .spread-page {
+      transition: background-color 0.2s ease;
+    }
+    .spread-page-clickable {
+      cursor: pointer;
+    }
+    .spread-page-clickable:hover {
+      background-color: rgba(245, 179, 53, 0.045);
+    }
+    .spread-page-clickable .turn-hint {
+      opacity: 0.65;
+      transition: opacity 0.2s ease, transform 0.2s ease;
+    }
+    .spread-page-clickable:hover .turn-hint {
+      opacity: 1;
+      color: #fbd06d;
+    }
+    @keyframes spreadReveal {
+      0% { opacity: 0.25; transform: translateY(6px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+    .spread-animate {
+      animation: spreadReveal 0.28s ease-out;
+    }
+    .sr-only-focusable:not(:focus):not(:focus-within) {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border-width: 0;
+    }
+  </style>
+</head>
+<body class="bg-clydeslate-950 text-clydemist-100 font-sans antialiased selection:bg-retinal-500 selection:text-clydeslate-950 flex flex-col min-h-screen">
+
+  <a href="#main-content" class="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-50 focus:px-4 focus:py-2 focus:bg-retinal-400 focus:text-clydeslate-950 focus:font-bold focus:rounded-lg shadow-xl">
+    Skip to main content
+  </a>
+
+  <!-- TOP NAVIGATION BREADCRUMB BAR -->
+  <aside class="bg-clydeslate-900 border-b border-white/10 px-4 py-2 text-xs font-mono" aria-label="Portal Navigation">
+    <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
+      <div class="flex flex-wrap items-center gap-2 text-clydemist-400">
+        <a href="../../" class="text-clydemist-300 hover:text-retinal-400 transition-colors flex items-center gap-1.5">
+          <i class="fa-solid fa-house text-[10px]" aria-hidden="true"></i>
+          <span>The Shady River</span>
+        </a>
+        <span class="text-white/20">/</span>
+        <a href="../" class="text-retinal-400 hover:text-retinal-300 transition-colors font-semibold flex items-center gap-1.5">
+          <i class="fa-solid fa-record-vinyl text-[10px]" aria-hidden="true"></i>
+          <span>All Singles (11)</span>
+        </a>
+        <span class="text-white/20">/</span>
+        <span class="text-white font-semibold truncate max-w-[240px] sm:max-w-none">The Cross of Kilmuir (Flora&rsquo;s Return)</span>
+      </div>
+      <div class="flex items-center gap-3">
+        <button type="button" onclick="window.openA11yModal && window.openA11yModal()" class="flex items-center gap-1.5 px-2.5 py-1 rounded bg-clydeslate-850 hover:bg-clydeslate-800 border border-white/10 text-clydemist-200 hover:text-white transition-colors">
+          <i class="fa-solid fa-universal-access text-retinal-400" aria-hidden="true"></i>
+          <span>WCAG Display</span>
+        </button>
+      </div>
+    </div>
+  </aside>
+
+  <!-- PREMIERE / ARCHIVAL RIBBON -->
+  <div class="bg-gradient-to-r from-amber-950/95 via-clydeslate-900 to-amber-950/95 border-b border-amber-400/45 px-4 py-2.5 text-center">
+    <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-center gap-2 sm:gap-4 font-mono text-xs">
+      <span class="px-2.5 py-0.5 rounded-full bg-amber-400 text-clydeslate-950 font-extrabold uppercase tracking-wider shadow">
+        <i class="fa-solid fa-film mr-1" aria-hidden="true"></i>Video Premiering Saturday, Dec 12
+      </span>
+      <span class="text-amber-100 font-semibold">
+        Inspired &amp; Researched With <strong class="text-white">Bob McNair (@bobmcnair9234)</strong> &bull; Explore Flora MacDonald&rsquo;s 1774–1790 Historical Chronicle &amp; 35mm Cinema Preview Below
+      </span>
+      <a href="#historical-chronicle" class="px-3 py-1 rounded-lg bg-clydeslate-950/90 hover:bg-clydeslate-900 text-amber-300 border border-amber-400/50 font-bold transition-colors">
+        Read Chronicle &darr;
+      </a>
+    </div>
+  </div>
+
+  <!-- STICKY HEADER -->
+  <header class="sticky top-0 z-40 glass-slate border-b border-white/10" role="banner">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
+      <a href="../" class="flex items-center gap-3 group focus:outline-none focus-visible:ring-2 focus-visible:ring-retinal-400 rounded-xl p-1">
+        <div class="w-10 h-10 rounded-xl bg-clydeslate-900 border border-retinal-400/50 flex items-center justify-center p-1 shadow-md group-hover:scale-105 transition-all shrink-0">
+          <img src="../../assets/images/logo-mark.webp" alt="The Shady River Bard" class="w-full h-full object-contain rounded-lg">
+        </div>
+        <div class="flex flex-col">
+          <span class="font-display text-xs tracking-widest text-retinal-400 font-bold uppercase">The Shady River Bard &bull; Singles Vault</span>
+          <span class="text-sm font-semibold text-white tracking-tight truncate max-w-[200px] sm:max-w-none">The Cross of Kilmuir (Flora&rsquo;s Return)</span>
+        </div>
+      </a>
+
+      <nav class="hidden lg:flex items-center gap-3.5 text-xs font-mono" aria-label="Single Sections">
+        <a href="#hero-overview" class="text-clydemist-300 hover:text-retinal-400 transition-colors">I. Overview</a>
+        <a href="#historical-chronicle" class="px-3 py-1.5 rounded-lg bg-amber-500/20 border border-amber-400/50 text-amber-300 hover:bg-amber-500/30 font-bold transition-colors inline-flex items-center gap-1.5">
+          <i class="fa-solid fa-landmark text-[11px]" aria-hidden="true"></i>
+          <span>II. Chronicle (8 Ch.)</span>
+        </a>
+        <a href="#family-roll" class="text-clydemist-300 hover:text-retinal-400 transition-colors">III. 7 Children</a>
+        <a href="#fact-ledger" class="text-clydemist-300 hover:text-retinal-400 transition-colors">IV. Q&amp;A Ledger</a>
+        <a href="#chronicle-arc" class="text-clydemist-300 hover:text-retinal-400 transition-colors">V. 11 Story Ch.</a>
+        <a href="#complete-lyrics" class="px-3 py-1.5 rounded-lg bg-retinal-500/15 border border-retinal-400/40 text-retinal-300 hover:bg-retinal-500/25 font-bold transition-colors">
+          VI. Lyrics
+        </a>
+      </nav>
+
+      <div class="flex items-center gap-2">
+        <button
+          type="button"
+          onclick="window.openBardNoteModal && window.openBardNoteModal(this.dataset.song, 'Singles Vault', 11)"
+          data-song="The Cross of Kilmuir (Flora's Return)"
+          class="hidden sm:inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-amber-500/15 hover:bg-amber-500 text-amber-300 hover:text-clydeslate-950 border border-amber-400/50 font-mono text-xs font-bold transition-all shadow-md"
+        >
+          <i class="fa-regular fa-envelope text-xs" aria-hidden="true"></i>
+          <span>Message the Bard</span>
+        </button>
+        <a href="#historical-chronicle" class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-lg bg-amber-500 hover:bg-amber-400 text-clydeslate-950 font-mono text-xs font-extrabold transition-all shadow-md">
+          <i class="fa-solid fa-scroll text-xs" aria-hidden="true"></i>
+          <span>Read Dossier</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" tabindex="-1" class="flex-grow focus:outline-none">
+
+    <!-- =================================================================== -->
+    <!-- 1. HERO SECTION                                                     -->
+    <!-- =================================================================== -->
+    <section id="hero-overview" class="relative py-12 sm:py-18 lg:py-20 overflow-hidden border-b border-white/10">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 space-y-10">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+
+          <!-- Left Column (7 cols) -->
+          <div class="lg:col-span-7 space-y-6">
+            <div class="flex flex-wrap items-center gap-2">
+              <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-retinal-950/90 border border-retinal-400/50 text-retinal-300 font-mono text-[11px] font-bold uppercase tracking-widest shadow-sm">
+                <i class="fa-solid fa-scroll text-peat-500" aria-hidden="true"></i>
+                <span>STANDALONE SINGLE 11 // 1774–1790 FLORA MACDONALD &bull; SKYE, CAROLINA &amp; NOVA SCOTIA</span>
+              </span>
+              <span class="px-3 py-1 rounded-full bg-amber-500 text-clydeslate-950 font-mono text-[11px] font-extrabold uppercase shadow">
+                <i class="fa-solid fa-film mr-1" aria-hidden="true"></i>Premiering Sat, Dec 12
+              </span>
+              <span class="px-2.5 py-1 rounded-full bg-clydeslate-850 border border-white/10 text-clydemist-300 font-mono text-[11px]">
+                E Minor &bull; 74 BPM &bull; 06:55
+              </span>
+            </div>
+
+            <div class="space-y-3">
+              <h1 class="font-display text-3xl sm:text-5xl lg:text-6xl font-extrabold text-white tracking-tight leading-[1.1]">
+                The Cross of <span class="text-retinal-400">Kilmuir</span> <span class="block text-xl sm:text-2xl lg:text-3xl text-amber-200/90 mt-1">(Flora&rsquo;s Return)</span>
+              </h1>
+              <p class="font-serif text-base sm:text-xl text-clydemist-200 italic leading-relaxed">
+                1774–1790 (Isle of Skye to North Carolina, Nova Scotia, and Home Again): The Unbroken Highland Oath, Moore&rsquo;s Creek Bridge, Cannon Smoke on the <em>Lord Dunmore</em>, and Forty-Four Years of Folded White Linen
+              </p>
+            </div>
+
+            <!-- Thesis Blockquote -->
+            <blockquote class="p-5 sm:p-6 rounded-2xl bg-clydeslate-850/95 border-l-4 border-peat-500 border-t border-r border-b border-white/10 shadow-xl">
+              <p class="font-serif text-sm sm:text-base text-slate-100 italic leading-relaxed">
+                &ldquo;History froze Flora MacDonald at twenty-four in a rowboat off Skye, because empires prefer a romantic fairytale to what came thirty years later: a fifty-two-year-old mother priced off her own island by Highland rack-rents, crushed in North Carolina for keeping a sworn Highland oath she refused to break, blasted by cannon fire on the North Atlantic, and sailing home with a shattered arm and one folded linen sheet to claim six feet of Skye earth.&rdquo;
+              </p>
+              <footer class="mt-3 text-xs font-mono text-retinal-400">
+                — Historical Thesis &bull; Inspired &amp; Researched With Bob McNair (@bobmcnair9234) &bull; Skye, North Carolina &amp; Nova Scotia (1774–1790)
+              </footer>
+            </blockquote>
+
+            <!-- Hero Action Bar -->
+            <div class="flex flex-wrap items-center gap-3 pt-1">
+              <a
+                href="#historical-chronicle"
+                class="px-5 py-2.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-clydeslate-950 font-mono text-xs font-extrabold inline-flex items-center gap-2 shadow-xl transition-all hover:scale-105"
+              >
+                <i class="fa-solid fa-landmark" aria-hidden="true"></i>
+                <span>Read the Historical Chronicle (8 Chapters)</span>
+              </a>
+
+              <a
+                href="#family-roll"
+                class="px-4 py-2.5 rounded-xl bg-clydeslate-850 hover:bg-clydeslate-800 text-amber-300 border border-amber-400/40 font-mono text-xs font-bold inline-flex items-center gap-2 transition-colors"
+              >
+                <i class="fa-solid fa-users" aria-hidden="true"></i>
+                <span>7 Children Family Roll</span>
+              </a>
+
+              <a
+                href="#complete-lyrics"
+                class="px-4 py-2.5 rounded-xl bg-clydeslate-850 hover:bg-clydeslate-800 text-retinal-300 border border-retinal-400/40 font-mono text-xs font-bold inline-flex items-center gap-2 transition-colors"
+              >
+                <i class="fa-solid fa-align-left" aria-hidden="true"></i>
+                <span>Read Complete Lyrics</span>
+              </a>
+
+              <button
+                type="button"
+                onclick="window.openBardNoteModal && window.openBardNoteModal(this.dataset.song, 'Singles Vault', 11)"
+                data-song="The Cross of Kilmuir (Flora's Return)"
+                class="px-4 py-2.5 rounded-xl bg-amber-500/15 hover:bg-amber-500 text-amber-300 hover:text-clydeslate-950 border border-amber-400/50 font-mono text-xs font-bold inline-flex items-center gap-2 transition-all shadow focus:outline-none focus:ring-2 focus:ring-amber-400"
+                aria-label="Message the Bard about The Cross of Kilmuir (Flora's Return)"
+                title="Send an email note directly to the Bard about this song"
+              >
+                <i class="fa-regular fa-envelope" aria-hidden="true"></i>
+                <span>Message the Bard</span>
+              </button>
+            </div>
+
+            <!-- Telemetry Pills -->
+            <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 pt-4 border-t border-white/10 font-mono text-xs">
+        <div class="p-3 rounded-xl bg-clydeslate-850/90 border border-white/10">
+          <span class="text-clydemist-400 block text-[10px] uppercase">Carolina Exile</span>
+          <span class="text-base sm:text-lg font-bold text-amber-400">1774–1779 (Age 52–57)</span>
+        </div>
+        <div class="p-3 rounded-xl bg-clydeslate-850/90 border border-white/10">
+          <span class="text-clydemist-400 block text-[10px] uppercase">Moore&#x27;s Creek</span>
+          <span class="text-base sm:text-lg font-bold text-rose-400">Feb 27, 1776 Ambush</span>
+        </div>
+        <div class="p-3 rounded-xl bg-clydeslate-850/90 border border-white/10">
+          <span class="text-clydemist-400 block text-[10px] uppercase">Sea Skirmish</span>
+          <span class="text-base sm:text-lg font-bold text-retinal-400">Broken Arm on Deck</span>
+        </div>
+        <div class="p-3 rounded-xl bg-clydeslate-850/90 border border-white/10">
+          <span class="text-clydemist-400 block text-[10px] uppercase">Burial Shroud</span>
+          <span class="text-base sm:text-lg font-bold text-emerald-400">44-Yr Folded Linen</span>
+        </div>
+            </div>
+          </div>
+
+          <!-- Right Column: Multi-Still Interactive Showcase (5 cols) -->
+          <div class="lg:col-span-5 space-y-3">
+            <div class="relative rounded-2xl overflow-hidden bg-clydeslate-850 border-2 retinal-border retinal-glow shadow-2xl cursor-pointer group" onclick="openCurrentHeroLightbox()">
+              <div class="relative aspect-video sm:aspect-square overflow-hidden bg-black">
+                <img
+                  id="hero-showcase-img"
+                  src="assets/art/the-cross-of-kilmuir-cover.webp"
+                  alt="On the rain-slicked oak quarterdeck of the armed sailing ship Lord Dunmore approaching dark basalt cliffs crowned by the Cross of Kilmuir in autumn 1779, resolute 57-year-old Flora MacDonald stands unbowed in a dark wool cloak beside a glowing brass storm lantern with her broken left forearm resting in a clean white linen sling, while an open iron-bound sea chest holding her 44-year folded white linen shroud sits beside stationary Border Collie Cuillin."
+                  class="w-full h-full object-cover transition-all duration-500 group-hover:scale-105"
+                  width="1000"
+                  height="1000"
+                  fetchpriority="high"
+                >
+                <div class="absolute inset-0 bg-gradient-to-t from-clydeslate-950 via-clydeslate-950/20 to-transparent"></div>
+                <div class="absolute top-3 left-3 flex items-center gap-2">
+                  <span class="px-3 py-1 rounded-lg bg-amber-500 text-clydeslate-950 font-mono text-[11px] font-extrabold uppercase shadow-lg">
+                    <i class="fa-solid fa-film mr-1" aria-hidden="true"></i>Premiering Sat, Dec 12
+                  </span>
+                </div>
+                <div class="absolute top-3 right-3">
+                  <span class="px-2.5 py-1 rounded-lg bg-black/75 text-amber-300 font-mono text-[10px] font-bold">
+                    <i class="fa-solid fa-magnifying-glass-plus mr-1" aria-hidden="true"></i>Zoom
+                  </span>
+                </div>
+                <div class="absolute bottom-0 inset-x-0 p-5 flex items-end justify-between gap-4">
+                  <div>
+                    <span id="hero-showcase-label" class="text-[10px] font-mono uppercase tracking-widest text-retinal-400 font-bold block">Autumn 1779 &bull; Aboard the Lord Dunmore Approaching Skye</span>
+                    <p id="hero-showcase-caption" class="font-display text-sm sm:text-base font-bold text-white">57-Year-Old Flora MacDonald Unbowed in Her White Linen Sling Beside the Brass Storm Lantern</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Thumbnail Switcher for Hero Stills -->
+            <div id="hero-stills-strip" class="grid grid-cols-5 gap-2">
+              <!-- Populated by JS -->
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Silent Witness & Relics Strip -->
+        <div class="p-4 sm:p-5 rounded-2xl bg-clydeslate-850/90 border border-white/10 flex flex-col lg:flex-row lg:items-center justify-between gap-4">
+          <div class="space-y-1">
+            <div class="flex items-center gap-2 font-mono text-[11px] uppercase tracking-wider text-retinal-400 font-bold">
+              <i class="fa-solid fa-paw text-peat-500" aria-hidden="true"></i>
+              <span>Visual Motif: North Atlantic Storm-Slate, White Linen &amp; Lantern Amber &bull; Silent Witness Cuillin</span>
+            </div>
+            <p class="font-serif text-xs sm:text-sm text-clydemist-300">
+              Beside Flora&rsquo;s iron-bound oak travelling chest on the quarterdeck of the <em>Lord Dunmore</em> and in the sea-bent grass beneath the Cross of Kilmuir sits <strong class="text-retinal-300">Cuillin</strong>, our stationary Scottish Border Collie witness across four thousand miles out and four thousand miles home.
+            </p>
+          </div>
+          <div class="flex flex-wrap items-center gap-2 font-mono text-[11px] shrink-0">
+            <span class="px-3 py-1 rounded-lg bg-clydeslate-950 border border-retinal-400/30 text-retinal-300">44-Year White Linen Sheet</span>
+            <span class="px-3 py-1 rounded-lg bg-clydeslate-950 border border-retinal-400/30 text-retinal-300">Tallow-Greased Bridge</span>
+            <span class="px-3 py-1 rounded-lg bg-clydeslate-950 border border-retinal-400/30 text-retinal-300">Fort Edward Blockhouse</span>
+            <span class="px-3 py-1 rounded-lg bg-clydeslate-950 border border-retinal-400/30 text-retinal-300">28-ft Aberdeen Granite Cross</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- 2. PC-FIRST INTERACTIVE ARCHIVAL CHRONICLE (8 CHAPTERS)             -->
+    <!-- =================================================================== -->
+    <div id="history-book" class="scroll-mt-16"></div>
+    <section id="historical-chronicle" class="py-16 sm:py-22 border-b border-white/10 bg-clydeslate-900/90 scroll-mt-16">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
+
+        <!-- Section Header & Reader Mode Switcher -->
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6">
+          <div class="space-y-3 max-w-3xl">
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-amber-500/20 border border-amber-400/50 text-amber-300 font-mono text-[11px] font-bold uppercase tracking-wider">
+              <i class="fa-solid fa-landmark text-amber-400" aria-hidden="true"></i>
+              <span>Interactive Historical Chronicle // 8 Illustrated Chapters (1773–1790)</span>
+            </div>
+            <h2 class="font-display text-2xl sm:text-4xl lg:text-5xl font-extrabold text-white tracking-tight">
+              The Cross of Kilmuir (Flora&rsquo;s Return) Interactive Chronicle
+            </h2>
+            <p class="font-serif text-sm sm:text-base text-clydemist-200 leading-relaxed">
+              Designed for effortless desktop reading: scroll naturally through all eight chapters with the sticky chapter index on the left&mdash;or switch to <strong class="text-amber-300">Click-a-Page Spread View</strong> where clicking anywhere on the left or right page turns the spread.
+            </p>
+          </div>
+
+          <!-- Reading Mode Toggle -->
+          <div class="flex flex-wrap items-center gap-2 font-mono text-xs shrink-0">
+            <button
+              type="button"
+              id="btn-mode-chronicle"
+              onclick="setReaderMode('chronicle')"
+              class="px-4 py-2.5 rounded-xl bg-amber-500 text-clydeslate-950 font-extrabold inline-flex items-center gap-2 shadow transition-all"
+            >
+              <i class="fa-solid fa-scroll" aria-hidden="true"></i>
+              <span>Scrolling Exhibition (PC Default)</span>
+            </button>
+            <button
+              type="button"
+              id="btn-mode-spread"
+              onclick="setReaderMode('spread')"
+              class="px-4 py-2.5 rounded-xl bg-clydeslate-850 hover:bg-clydeslate-800 text-clydemist-200 border border-white/15 font-semibold inline-flex items-center gap-2 transition-all"
+            >
+              <i class="fa-solid fa-book-open" aria-hidden="true"></i>
+              <span>Click-a-Page Spread View</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- MODE A (DEFAULT): PC-FIRST SCROLLING EXHIBITION WITH STICKY CHAPTER RAIL -->
+        <div id="chronicle-scroll-mode" class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+
+          <!-- Sticky Left Chapter Index Rail -->
+          <aside class="lg:col-span-3 lg:sticky lg:top-24 space-y-4" aria-label="Chronicle Chapters">
+            <div class="p-4 rounded-2xl bg-clydeslate-950/90 border border-retinal-400/30 shadow-xl space-y-3">
+              <div class="flex items-center justify-between font-mono text-[10px] uppercase tracking-widest text-retinal-400 font-bold border-b border-white/10 pb-2">
+                <span>Chapter Index</span>
+                <span id="chronicle-progress-pct">1 / 8</span>
+              </div>
+              <div class="w-full h-1.5 rounded-full bg-clydeslate-800 overflow-hidden">
+                <div id="chronicle-progress-bar" class="h-full bg-amber-400 transition-all duration-300" style="width: 12.5%;"></div>
+              </div>
+              <nav id="chronicle-rail-nav" class="flex lg:flex-col gap-1.5 overflow-x-auto lg:overflow-x-visible pb-1 lg:pb-0 font-mono text-xs">
+                <!-- Populated by JS -->
+              </nav>
+            </div>
+
+            <!-- Gaelic Glossary & Contributor Credit Quick Card -->
+            <div class="hidden lg:block p-4 rounded-2xl bg-clydeslate-850/90 border border-white/10 space-y-2.5 text-xs">
+              <div class="font-mono text-[10px] uppercase tracking-wider text-amber-400 font-bold">
+                <i class="fa-solid fa-volume-high mr-1" aria-hidden="true"></i>Gaelic &amp; Place Glossary
+              </div>
+              <p class="font-serif text-clydemist-200 leading-relaxed">
+                <strong class="text-white">Fionnghal NicDh&ograve;mhnaill</strong> &mdash; Flora MacDonald in Scottish Gaelic.
+              </p>
+              <p class="font-serif text-clydemist-300 leading-relaxed">
+                <strong class="text-white">Kilmuir</strong> (<em>&ldquo;Kil-myoor&rdquo;</em>) &mdash; Trotternish headland churchyard overlooking the Minch.
+              </p>
+              <p class="font-serif text-clydemist-300 leading-relaxed">
+                <strong class="text-white">Mionnan</strong> &mdash; A sacred sworn Highland oath taken before God.
+              </p>
+              <div class="pt-2 border-t border-white/10 font-mono text-[10px] text-clydemist-400">
+                Research Partner: <span class="text-retinal-300 font-bold">Bob McNair (@bobmcnair9234)</span>
+              </div>
+            </div>
+          </aside>
+
+          <!-- Main Scrolling Editorial Canvas -->
+          <div id="chronicle-chapters-stream" class="lg:col-span-9 space-y-10">
+            <!-- Populated by JS -->
+          </div>
+        </div>
+
+        <!-- MODE B (OPTIONAL): CLICK-A-PAGE SPREAD VIEW -->
+        <div id="chronicle-spread-mode" class="hidden spread-shell rounded-3xl p-4 sm:p-6 lg:p-8 space-y-5">
+          <!-- Chapter Tabs -->
+          <div id="spread-chapter-tabs" class="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-8 gap-1.5 font-mono text-[11px]">
+            <!-- Populated by JS -->
+          </div>
+
+          <!-- Helpful Hint Bar -->
+          <div class="flex flex-wrap items-center justify-between gap-3 px-4 py-2.5 rounded-xl bg-clydeslate-950/90 border border-white/10 font-mono text-xs">
+            <span class="text-clydemist-300">
+              <i class="fa-solid fa-computer-mouse text-amber-400 mr-1.5" aria-hidden="true"></i>
+              <strong class="text-white">Tip:</strong> Click anywhere on the <strong class="text-amber-300">Left Page</strong> to go back, or the <strong class="text-amber-300">Right Page</strong> to advance (or use <kbd class="px-1.5 py-0.5 rounded bg-clydeslate-800 border border-white/20">&larr;</kbd> <kbd class="px-1.5 py-0.5 rounded bg-clydeslate-800 border border-white/20">&rarr;</kbd>).
+            </span>
+            <span id="spread-counter-label" class="text-amber-300 font-bold shrink-0">Chapter 1 of 8</span>
+          </div>
+
+          <!-- Clickable 2-Page Spread -->
+          <div id="spread-book-frame" class="spread-book rounded-2xl overflow-hidden mx-auto max-w-6xl">
+            <div id="spread-content-grid" class="grid grid-cols-1 lg:grid-cols-12 min-h-[620px]">
+              <!-- Populated by JS -->
+            </div>
+          </div>
+
+          <!-- Minimal Dot Progress -->
+          <div class="flex items-center justify-center gap-3 pt-1">
+            <div id="spread-dots" class="flex items-center gap-2"></div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- 3. INTERACTIVE FAMILY ROLL: THE SEVEN CHILDREN OF FLORA & ALLAN     -->
+    <!-- =================================================================== -->
+    <section id="family-roll" class="py-16 sm:py-20 border-b border-white/10 bg-clydeslate-950 scroll-mt-16">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+          <div class="space-y-3 max-w-2xl">
+            <span class="px-3 py-1 rounded-full bg-amber-950/90 border border-amber-400/40 text-amber-300 font-mono text-[11px] font-bold uppercase tracking-wider">
+              Verified Family Roll // Cross-Checked With Bob McNair (1751–1869)
+            </span>
+            <h2 class="font-display text-2xl sm:text-4xl font-bold text-white">
+              The Seven Children of Flora &amp; Allan MacDonald
+            </h2>
+            <p class="font-serif text-sm sm:text-base text-clydemist-200 leading-relaxed">
+              All seven children survived infancy to adulthood (five sons and two daughters)—spanning Moore&rsquo;s Creek Bridge, the East India Company, two heartbreaking losses at sea, and living daughter&rsquo;s memory all the way to 1869.
+            </p>
+          </div>
+          <div class="flex flex-wrap items-center gap-2 font-mono text-xs shrink-0" role="group" aria-label="Filter family roll">
+            <button type="button" onclick="filterFamilyRoll('all')" id="family-filter-all" class="px-3.5 py-2 rounded-xl bg-amber-500 text-clydeslate-950 font-extrabold transition-all">All Seven (7)</button>
+            <button type="button" onclick="filterFamilyRoll('son')" id="family-filter-son" class="px-3.5 py-2 rounded-xl bg-clydeslate-850 text-clydemist-200 border border-white/15 hover:bg-clydeslate-800 font-bold transition-all">Five Sons (5)</button>
+            <button type="button" onclick="filterFamilyRoll('daughter')" id="family-filter-daughter" class="px-3.5 py-2 rounded-xl bg-clydeslate-850 text-clydemist-200 border border-white/15 hover:bg-clydeslate-800 font-bold transition-all">Two Daughters (2)</button>
+          </div>
+        </div>
+
+        <div id="family-roll-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+          <!-- Populated by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- 4. INTERACTIVE HISTORIAN'S Q&A & FACT-CHECK LEDGER                  -->
+    <!-- =================================================================== -->
+    <section id="fact-ledger" class="py-16 sm:py-20 border-b border-white/10 bg-clydeslate-900/75 scroll-mt-16">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+          <div class="space-y-3 max-w-2xl">
+            <span class="px-3 py-1 rounded-full bg-emerald-950/90 border border-emerald-400/40 text-emerald-300 font-mono text-[11px] font-bold uppercase tracking-wider">
+              Historian&rsquo;s Q&amp;A // Fact-Checking Viewer Questions &amp; Bob McNair&rsquo;s Notes
+            </span>
+            <h2 class="font-display text-2xl sm:text-4xl font-bold text-white">
+              Primary-Source Answers on Allan&rsquo;s Exchange, Loyalists &amp; The Cross
+            </h2>
+            <p class="font-serif text-sm sm:text-base text-clydemist-200 leading-relaxed">
+              Clearing up the biggest misconceptions about Flora MacDonald&rsquo;s American years, the 1773 tax burden, and early Gaelic Christian heritage.
+            </p>
+          </div>
+          <div class="flex flex-wrap items-center gap-2 font-mono text-xs shrink-0" role="group" aria-label="Filter Q&A ledger">
+            <button type="button" onclick="filterFactLedger('all')" id="ledger-filter-all" class="px-3.5 py-2 rounded-xl bg-amber-500 text-clydeslate-950 font-extrabold transition-all">All (6)</button>
+            <button type="button" onclick="filterFactLedger('flora')" id="ledger-filter-flora" class="px-3.5 py-2 rounded-xl bg-clydeslate-850 text-emerald-300 border border-emerald-500/35 hover:bg-clydeslate-800 font-bold transition-all">Flora &amp; Allan (3)</button>
+            <button type="button" onclick="filterFactLedger('context')" id="ledger-filter-context" class="px-3.5 py-2 rounded-xl bg-clydeslate-850 text-amber-300 border border-amber-500/35 hover:bg-clydeslate-800 font-bold transition-all">18th-C. Context (3)</button>
+          </div>
+        </div>
+
+        <div id="fact-ledger-grid" class="grid grid-cols-1 md:grid-cols-2 gap-4">
+          <!-- Populated by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- 5. 3-PILLAR HISTORICAL MATRIX                                       -->
+    <!-- =================================================================== -->
+    <section id="ledger-matrix" class="py-16 sm:py-20 border-b border-white/10 bg-clydeslate-950 scroll-mt-16">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
+        <div class="max-w-3xl space-y-3">
+          <span class="px-3 py-1 rounded-full bg-retinal-950 border border-retinal-400/40 text-retinal-300 font-mono text-[11px] font-bold uppercase tracking-wider">
+            Interactive Framework I // 3-Pillar Historical Matrix
+          </span>
+          <h2 class="font-display text-2xl sm:text-4xl font-bold text-white">
+            The Unbroken Highland Oath, Cannon Smoke &amp; 44 Years of White Linen
+          </h2>
+          <p class="font-serif text-sm sm:text-base text-clydemist-200 leading-relaxed">
+            Every verse of &lsquo;The Cross of Kilmuir (Flora&rsquo;s Return)&rsquo; follows the rarely told second half of Flora MacDonald&rsquo;s life across Scotland, North Carolina, Nova Scotia, and the North Atlantic.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+        <article class="p-6 sm:p-7 rounded-2xl bg-clydeslate-850/95 border retinal-border flex flex-col justify-between gap-5 shadow-xl">
+          <div class="space-y-4">
+            <div class="flex items-center justify-between gap-2">
+              <span class="px-2.5 py-1 rounded bg-retinal-950 border border-retinal-400/40 text-retinal-300 font-mono text-[10px] font-bold uppercase tracking-wider">
+                PILLAR I // THE UNBROKEN HIGHLAND OATH (1774–1776)
+              </span>
+              <i class="fa-solid fa-scroll text-retinal-400 text-lg" aria-hidden="true"></i>
+            </div>
+            <div>
+              <div class="text-2xl sm:text-3xl font-display font-extrabold text-retinal-400">Feb 27, 1776</div>
+              <div class="text-[11px] font-mono text-clydemist-400 mt-0.5">Sailed on Baliol (Aug 1774, age 52) • Killiegrey on Cheek&#x27;s Creek • 3-min Moore&#x27;s Creek ambush</div>
+            </div>
+            <h3 class="font-display text-lg sm:text-xl font-bold text-white leading-snug">Priced Off Skye, Bound by Honour on the Cape Fear</h3>
+            <p class="font-serif text-xs sm:text-sm text-slate-200 leading-relaxed">Post-Culloden rack-rents and cattle disease drove 52-year-old Flora and Allan MacDonald from Kingsburgh aboard the emigrant ship Baliol to North Carolina&#x27;s Cape Fear backcountry—where sworn Oaths of Allegiance bound Highland families to King George III.</p>
+            <p class="font-sans text-xs text-clydemist-300 leading-relaxed">Marching with ~1,600 Highlanders toward Wilmington before dawn on February 27, 1776, Allan and son Alexander charged onto Widow Moore&#x27;s Creek Bridge—only to find the pine planks stripped and bare log stringers greased with soft soap and beef tallow under hidden Patriot swivel cannon.</p>
+          </div>
+          <blockquote class="p-3.5 rounded-xl bg-clydeslate-950/90 border-l-2 border-retinal-400 font-serif text-xs italic text-retinal-200">
+            &ldquo;Folks ask why our men wore King George&#x27;s red coat / They had sworn on the Word when we stepped on that boat&rdquo;
+          </blockquote>
+        </article>
+        <article class="p-6 sm:p-7 rounded-2xl bg-clydeslate-850/95 border retinal-border flex flex-col justify-between gap-5 shadow-xl">
+          <div class="space-y-4">
+            <div class="flex items-center justify-between gap-2">
+              <span class="px-2.5 py-1 rounded bg-retinal-950 border border-retinal-400/40 text-retinal-300 font-mono text-[10px] font-bold uppercase tracking-wider">
+                PILLAR II // EXILE, NOVA SCOTIA &amp; CANNON SMOKE (1776–1779)
+              </span>
+              <i class="fa-solid fa-anchor text-retinal-400 text-lg" aria-hidden="true"></i>
+            </div>
+            <div>
+              <div class="text-2xl sm:text-3xl font-display font-extrabold text-retinal-400">Broken Arm on Deck</div>
+              <div class="text-[11px] font-mono text-clydemist-400 mt-0.5">Killiegrey confiscated • Allan exchanged Aug 1777 • Fort Edward 84th Regt • Oct 1779 French privateer</div>
+            </div>
+            <h3 class="font-display text-lg sm:text-xl font-bold text-white leading-snug">Two Years Alone, Fort Edward Snow &amp; The Lord Dunmore</h3>
+            <p class="font-serif text-xs sm:text-sm text-slate-200 leading-relaxed">While Allan endured ~18 months of Rebel imprisonment before his August 1777 Congressional exchange to New York, Flora stood unbowed before the Committee of Safety as raiders stripped Killiegrey—guarding her white linen sheet inside her oak chest.</p>
+            <p class="font-sans text-xs text-clydemist-300 leading-relaxed">After enduring a brutal winter beside active-duty Captain Allan at Fort Edward in Windsor, Nova Scotia, 57-year-old Flora sailed home from Halifax in October 1779 aboard the Lord Dunmore—refusing to go below during a French privateer broadside until the heaving deck snapped her left arm.</p>
+          </div>
+          <blockquote class="p-3.5 rounded-xl bg-clydeslate-950/90 border-l-2 border-retinal-400 font-serif text-xs italic text-retinal-200">
+            &ldquo;The captain cried get every woman below / I stood in my cloak and I answered him no&rdquo;
+          </blockquote>
+        </article>
+        <article class="p-6 sm:p-7 rounded-2xl bg-clydeslate-850/95 border retinal-border flex flex-col justify-between gap-5 shadow-xl">
+          <div class="space-y-4">
+            <div class="flex items-center justify-between gap-2">
+              <span class="px-2.5 py-1 rounded bg-retinal-950 border border-retinal-400/40 text-retinal-300 font-mono text-[10px] font-bold uppercase tracking-wider">
+                PILLAR III // THE LINEN SHROUD &amp; KILMUIR CROSS (1780–1790)
+              </span>
+              <i class="fa-solid fa-landmark text-retinal-400 text-lg" aria-hidden="true"></i>
+            </div>
+            <div>
+              <div class="text-2xl sm:text-3xl font-display font-extrabold text-retinal-400">44-Yr White Linen</div>
+              <div class="text-[11px] font-mono text-clydemist-400 mt-0.5">Allan returned 1784 • Died Mar 5, 1790 (3,000+ mourners) • 28-ft Aberdeen Granite Celtic Cross</div>
+            </div>
+            <h3 class="font-display text-lg sm:text-xl font-bold text-white leading-snug">The Rare Emigrant Who Came Home to Skye</h3>
+            <p class="font-serif text-xs sm:text-sm text-slate-200 leading-relaxed">Ten thousand Highlanders sailed west when the glens bled dry, and scarce one in a thousand ever returned to Skye. Supported in old age by youngest son Lt. Col. John MacDonald from India, Flora and Allan shared six final quiet winters together.</p>
+            <p class="font-sans text-xs text-clydemist-300 leading-relaxed">On March 5, 1790, over 3,000 mourners walked behind Flora&#x27;s coffin wrapped in her 44-year folded linen sheet to Kilmuir Churchyard—crowned today by a 28-foot Aberdeen granite ringed Celtic Cross symbolizing early Iona Gaelic Christianity older than every sectarian divide.</p>
+          </div>
+          <blockquote class="p-3.5 rounded-xl bg-clydeslate-950/90 border-l-2 border-retinal-400 font-serif text-xs italic text-retinal-200">
+            &ldquo;Where a ringed Christian cross of grey granite will stand / Older than factions that divide up this land&rdquo;
+          </blockquote>
+        </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- 6. 11 VISUAL STORY CHAPTERS & 35MM CINEMA GALLERY                   -->
+    <!-- =================================================================== -->
+    <section id="chronicle-arc" class="py-16 sm:py-20 border-b border-white/10 bg-clydeslate-900/60 scroll-mt-16">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+          <div class="space-y-3 max-w-3xl">
+            <span class="px-3 py-1 rounded-full bg-retinal-950 border border-retinal-400/40 text-retinal-300 font-mono text-[11px] font-bold uppercase tracking-wider">
+              Interactive Framework II // 11 Story Chapters &amp; 35mm Cinema Stills
+            </span>
+            <h2 class="font-display text-2xl sm:text-4xl font-bold text-white">
+              Scene-by-Scene Visual Architecture (06:55)
+            </h2>
+            <p class="font-serif text-sm sm:text-base text-clydemist-200 leading-relaxed">
+              Preview all eleven visual chapters from the 78-scene 35mm cinema music video (<strong class="text-amber-300">Premiering Saturday, December 12, 2026</strong>). Click any frame below to inspect it in high resolution.
+            </p>
+          </div>
+          <span class="px-3.5 py-2 rounded-xl bg-amber-500/15 border border-amber-400/40 text-amber-300 font-mono text-xs font-bold shrink-0">
+            <i class="fa-solid fa-film mr-1.5" aria-hidden="true"></i>78 Scenes &bull; 35mm Kodak Vision3 500T Look
+          </span>
+        </div>
+
+        <div id="story-chapters-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+          <!-- Populated by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- 7. VIDEO PREMIERE CARD, THE BARD'S STORY & COMPLETE LYRICS          -->
+    <!-- =================================================================== -->
+    <section id="single-vault-card" class="py-16 sm:py-20 bg-clydeslate-950 scroll-mt-16">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
+
+        <!-- Video Premiere Banner Card -->
+        <div class="rounded-3xl overflow-hidden bg-clydeslate-900 border-2 border-amber-400/50 shadow-2xl">
+          <div class="relative aspect-video w-full overflow-hidden bg-clydeslate-950">
+            <img
+              src="assets/art/the-cross-of-kilmuir-banner.webp"
+              alt="On the rain-slicked oak quarterdeck of the armed sailing ship Lord Dunmore approaching dark basalt cliffs crowned by the Cross of Kilmuir in autumn 1779, resolute 57-year-old Flora MacDonald stands unbowed in a dark wool cloak beside a glowing brass storm lantern with her broken left forearm resting in a clean white linen sling, while an open iron-bound sea chest holding her 44-year folded white linen shroud sits beside stationary Border Collie Cuillin."
+              class="w-full h-full object-cover opacity-75"
+            >
+            <div class="absolute inset-0 bg-gradient-to-t from-clydeslate-950 via-clydeslate-950/60 to-black/45 flex flex-col items-center justify-center p-6 text-center space-y-4">
+              <span class="px-4 py-1.5 rounded-full bg-amber-400 text-clydeslate-950 font-mono text-xs sm:text-sm font-extrabold uppercase tracking-widest shadow-lg">
+                <i class="fa-solid fa-film mr-1.5" aria-hidden="true"></i>Official 35mm Cinema Music Video &bull; Premiering Saturday, Dec 12, 2026
+              </span>
+              <h3 class="font-display text-2xl sm:text-4xl font-extrabold text-white max-w-2xl">
+                The Cross of Kilmuir (Flora&rsquo;s Return)
+              </h3>
+              <p class="font-serif text-xs sm:text-base text-slate-200 max-w-xl">
+                Mastered in 24fps North Atlantic Storm-Slate &amp; White-Linen Chiaroscuro (06:55) with solo Scottish female mezzo-soprano, smallpipes, Celtic harp, fiddle, cello, and acoustic guitar. Subscribe on YouTube or message the Bard to catch Saturday&rsquo;s premiere!
+              </p>
+              <div class="flex flex-wrap items-center justify-center gap-3 pt-2">
+                <a
+                  href="https://www.youtube.com/@TheShadyRiverBard"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="px-4 py-2.5 rounded-xl bg-red-600 hover:bg-red-500 text-white font-mono text-xs font-extrabold inline-flex items-center gap-2 shadow transition-colors"
+                >
+                  <i class="fa-brands fa-youtube text-sm" aria-hidden="true"></i>
+                  <span>Follow @TheShadyRiverBard &#8599;</span>
+                </a>
+                <button
+                  type="button"
+                  onclick="window.openBardNoteModal && window.openBardNoteModal(this.dataset.song, 'Singles Vault', 11)"
+                  data-song="The Cross of Kilmuir (Flora's Return)"
+                  class="px-4 py-2.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-clydeslate-950 font-mono text-xs font-extrabold inline-flex items-center gap-2 shadow transition-colors"
+                >
+                  <i class="fa-regular fa-envelope" aria-hidden="true"></i>
+                  <span>Message the Bard</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- The Bard's Story Essay -->
+        <div class="p-6 sm:p-8 rounded-3xl bg-clydeslate-900/95 border retinal-border space-y-4 shadow-xl">
+          <div class="flex items-center gap-2 font-mono text-xs text-retinal-400 uppercase tracking-wider">
+            <i class="fa-solid fa-feather" aria-hidden="true"></i>
+            <span class="font-bold text-white">The Bard&rsquo;s Story &bull; &ldquo;The Woman Who Came Back Over the Sea&rdquo;</span>
+          </div>
+          <div class="space-y-4">
+            <p class="font-serif text-sm sm:text-base text-slate-200 leading-relaxed">Everybody knows the song about twenty-four-year-old Flora MacDonald rowing a hunted Stuart prince &#x27;over the sea to Skye&#x27; in the summer rain of 1746. What almost nobody in America or Scotland knows—until my good Scottish friend and subscriber Bob McNair (@bobmcnair9234), who previously shared the stories behind &#x27;The Guns of Loch Fyne&#x27; and &#x27;James Stewart of the Glens&#x27; as well as his own family history that formed &#x27;The Greenock Slate and the Gold Watch,&#x27; sent over notes and photographs from Kilmuir—is what happened to Flora twenty-eight winters later. When Dr. Samuel Johnson and James Boswell visited Flora and her husband Allan MacDonald at Kingsburgh House on Skye in September 1773, they were sleeping under the roof of a 51-year-old Highland mother being squeezed dry by soaring clan-chief rack-rents, cattle murrain, and post-Culloden debt. Less than a year later, in August 1774, Scotland&#x27;s most famous heroine boarded the emigrant ship Baliol at Campbeltown and sailed across the Atlantic to the pine forests of North Carolina.</p><p class="font-serif text-sm sm:text-base text-slate-200 leading-relaxed">Bob asked a question that stops every thoughtful student of history dead in their tracks: Why on earth did Scottish Highlanders—whose fathers and brothers had been butchered by British redcoats at Culloden thirty years earlier—fight as Loyalists for King George III in the American Revolution? The answer isn&#x27;t love for Hanoverian London—it is the sacred gravity of a Highland Oath and the terror of losing a second home. After 1746, pardoned Jacobites and emigrants sailing for royal land grants along North Carolina&#x27;s Cape Fear River had to swear a solemn oath before God never again to raise steel against the Crown. Barely settled at their new plantation, Killiegrey, on Cheek&#x27;s Creek in 1775, Allan and son Alexander answered the royal summons in February 1776 and marched with roughly 1,600 Highlanders toward Wilmington—only to charge before dawn on February 27, 1776 onto Moore&#x27;s Creek Bridge, where Patriot militia had stripped the pine planks, greased the bare log stringers with soft soap and beef tallow, and shattered the column with swivel cannon in three dreadful minutes.</p><p class="font-serif text-sm sm:text-base text-slate-200 leading-relaxed">For the next two years, while Allan and Alexander sat locked in Rebel prisons from Halifax, North Carolina to Reading and Philadelphia (before an August 1777 Congressional prisoner exchange sent Allan to British-held New York), 54-year-old Flora bore the storm alone as armed raiders confiscated Killiegrey, plundered her silver, and hauled her before the Committee of Safety. Reuniting with Allan in New York in early 1778, she braved a brutal sub-zero winter beside him at Fort Edward in Windsor, Nova Scotia (1778–1779), where active-duty Captain Allan in the 84th Royal Highland Emigrants had to remain on post while seeing his ailing wife off at Halifax in October 1779 aboard the armed vessel Lord Dunmore. Attacked mid-Atlantic by a French privateer, 57-year-old Flora refused the captain&#x27;s order to hide below deck, tended wounded sailors in the cannon smoke until the heaving timber snapped her arm, and wryly observed afterward that she had hazarded her life for both the House of Stuart and the House of Hanover—and gained little from either.</p><p class="font-serif text-sm sm:text-base text-slate-200 leading-relaxed">Even safe on Skye, the Atlantic claimed two of her five sons at sea in 1781–1782 (Lt. Alexander and Royal Marines Capt. Ranald aboard the captured flagship Ville de Paris), before Allan returned poor from Nova Scotia in 1784 after the 84th disbanded and their youngest son Lt. Col. John MacDonald supported his aging parents in comfort from India. When Flora died at Peinduin on March 5, 1790 at age sixty-seven, over three thousand mourners walked across the moor to Kilmuir Churchyard to lay her beneath the Skye turf wrapped in the one clean white linen sheet she had guarded inside her oak chest for forty-four years—watched over today by a 28-foot Aberdeen granite ringed Celtic Cross, an ancient Christian emblem from Iona older than every denominational divide.</p>
+          </div>
+          <div class="pt-4 border-t border-white/10 font-serif text-xs sm:text-sm text-retinal-300 italic">
+            Dedicated to the memory of Flora MacDonald (Fionnghal NicDh&ograve;mhnaill, 1722–1790) and Allan MacDonald of Kingsburgh, to every emigrant caught between two empires by a sworn word of honor, and to our Scottish friend Bob McNair (@bobmcnair9234) for pointing us to the windswept cross on Trotternish.
+          </div>
+        </div>
+
+        <!-- Complete Verified Lyrics Vault -->
+        <div id="complete-lyrics" class="p-6 sm:p-8 lg:p-10 rounded-3xl bg-clydeslate-900/95 border-2 retinal-border space-y-6 shadow-2xl scroll-mt-24">
+          <div class="flex flex-wrap items-center justify-between gap-4 border-b border-white/10 pb-5">
+            <div>
+              <span class="font-mono text-[11px] uppercase tracking-wider text-retinal-400 font-bold block">Verified Publishing Text</span>
+              <h2 class="font-display text-2xl sm:text-3xl font-bold text-white">Complete Lyrics &mdash; The Cross of Kilmuir (Flora&rsquo;s Return)</h2>
+            </div>
+            <div class="flex flex-wrap items-center gap-2">
+              <button
+                type="button"
+                onclick="copyDedicatedLyrics()"
+                id="btn-copy-dedicated-lyrics"
+                class="px-4 py-2 rounded-xl bg-retinal-500 hover:bg-retinal-400 text-clydeslate-950 font-mono text-xs font-bold inline-flex items-center gap-2 shadow transition-all"
+              >
+                <i class="fa-regular fa-copy" aria-hidden="true"></i>
+                <span id="label-copy-dedicated">Copy Complete Lyrics</span>
+              </button>
+              <button
+                type="button"
+                onclick="window.openBardNoteModal && window.openBardNoteModal(this.dataset.song, 'Singles Vault', 11)"
+                data-song="The Cross of Kilmuir (Flora's Return)"
+                class="px-4 py-2 rounded-xl bg-amber-500/15 hover:bg-amber-500 text-amber-300 hover:text-clydeslate-950 border border-amber-400/50 font-mono text-xs font-bold inline-flex items-center gap-2 shadow transition-all focus:outline-none focus:ring-2 focus:ring-amber-400"
+                aria-label="Message the Bard about The Cross of Kilmuir (Flora's Return)"
+                title="Send an email note directly to the Bard about this song"
+              >
+                <i class="fa-regular fa-envelope" aria-hidden="true"></i>
+                <span>Message the Bard</span>
+              </button>
+            </div>
+          </div>
+
+          <div id="lyrics-stanzas-grid" class="grid grid-cols-1 md:grid-cols-2 gap-4">
+            <div class="p-5 rounded-2xl bg-clydeslate-900/90 border border-white/10 space-y-1.5"><span class="text-retinal-400 font-mono text-xs font-bold uppercase tracking-wider block mb-2">[Spoken Intro]</span><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">Folks still sing of the summer rain in forty-six, when I was twenty-four and rowed a hunted prince over the sea to Skye.</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">Almost nobody remembers what came twenty-eight winters later, when Highland rents drove Allan and me across the ocean at fifty-two, carrying one folded white linen sheet to North Carolina, and through cannon smoke home again.</div></div><div class="p-5 rounded-2xl bg-clydeslate-900/90 border border-white/10 space-y-1.5"><span class="text-retinal-400 font-mono text-xs font-bold uppercase tracking-wider block mb-2">[Verse 1]</span><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">We survived the red heather, then factors raised rent</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">Till our silver was gone and our cattle were spent</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">At fifty-two summers from Campbeltown quay</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">We boarded the Baliol for the Carolina sea</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">Folks ask why our men wore King George&#x27;s red coat</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">They had sworn on the Word when we stepped on that boat</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">Before dawn at Moore&#x27;s Creek rebels stripped every plank</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">Greased the stringers with tallow and fired from the bank</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">Three minutes of grape shot tore Killiegrey&#x27;s dream</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">And they marched my dear Allan in chains from that stream</div></div><div class="p-5 rounded-2xl bg-clydeslate-900/90 border border-white/10 space-y-1.5"><span class="text-retinal-400 font-mono text-xs font-bold uppercase tracking-wider block mb-2">[Chorus]</span><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">Fold the white linen inside the oak chest</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">Through two broken empires, no harbor of rest</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">Ten thousand sailed west when the glens bled us dry</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">And scarce one in a thousand came homeward to Skye</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">From the Cape Fear pine shadows to northern white foam</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">Keep the sheet for my burying, carry me home</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">Carry me home</div></div><div class="p-5 rounded-2xl bg-clydeslate-900/90 border border-white/10 space-y-1.5"><span class="text-retinal-400 font-mono text-xs font-bold uppercase tracking-wider block mb-2">[Verse 2]</span><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">Two winters I walked through a plundered pine hall</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">While Allan lay locked behind Philadelphia&#x27;s wall</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">Armed horsemen rode up to our Killiegrey door</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">Took the silver and deed, left me naught on the floor</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">They summoned me in for a rebel decree</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">I stood in my shawl and I bent not a knee</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">Kept my white linen shroud through the Nova Scotia snow</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">Till Allan whispered sail before winter lays you low</div></div><div class="p-5 rounded-2xl bg-clydeslate-900/90 border border-white/10 space-y-1.5"><span class="text-retinal-400 font-mono text-xs font-bold uppercase tracking-wider block mb-2">[Chorus]</span><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">Fold the white linen inside the oak chest</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">Through two broken empires, no harbor of rest</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">Ten thousand sailed west when the glens bled us dry</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">And scarce one in a thousand came homeward to Skye</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">From the Cape Fear pine shadows to northern white foam</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">To the Cross of Kilmuir, oh carry me home</div></div><div class="p-5 rounded-2xl bg-clydeslate-900/90 border border-white/10 space-y-1.5"><span class="text-retinal-400 font-mono text-xs font-bold uppercase tracking-wider block mb-2">[Verse 3]</span><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">In October of seventy-nine on the main</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">The good ship Lord Dunmore rode into the rain</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">When a fast French privateer ran cannon ports wide</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">And hammered iron shot through our splintering side</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">The captain cried get every woman below</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">I stood in my cloak and I answered him no</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">I tended the wounded till timbers gave way</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">And snapped my left arm in the smoke and the spray</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">I risked my young neck for the Stuart&#x27;s lost name</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">Risked my bones for King George, and they paid me the same</div></div><div class="p-5 rounded-2xl bg-clydeslate-900/90 border border-white/10 space-y-1.5"><span class="text-retinal-400 font-mono text-xs font-bold uppercase tracking-wider block mb-2">[Bridge]</span><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">In eighty-four Allan came poor from the west</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">Six quiet grey winters we leaned on our rest</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">When my last breath is drawn in the March-bitten heather</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">Wrap me deep in the sheet that I kept through all weather</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">Where a ringed Christian cross of grey granite will stand</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">Older than factions that divide up this land</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">Older than every divide</div></div><div class="p-5 rounded-2xl bg-clydeslate-900/90 border border-white/10 space-y-1.5"><span class="text-retinal-400 font-mono text-xs font-bold uppercase tracking-wider block mb-2">[Chorus]</span><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">Fold the white linen inside the oak chest</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">Through two broken empires, at last I found rest</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">Ten thousand sailed west when the glens bled us dry</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">Yet I made it back through the storm to old Skye</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">From the Cape Fear pine shadows to Trotternish foam</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">To the Cross of Kilmuir, at last I came home</div></div><div class="p-5 rounded-2xl bg-clydeslate-900/90 border border-white/10 space-y-1.5"><span class="text-retinal-400 font-mono text-xs font-bold uppercase tracking-wider block mb-2">[Spoken Outro]</span><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">Four thousand miles out, and four thousand miles home...</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">Just six feet of Skye earth above the wild Minch, where courage and fidelity are remembered with honour.</div></div>
+          </div>
+
+          <div class="pt-4 border-t border-white/10 flex flex-wrap items-center justify-between gap-3 font-mono text-xs text-clydemist-400">
+            <span>&copy; 2026 The Shady River Bard / Shady River Homestead LLC. All rights reserved.</span>
+            <a href="../" class="text-retinal-400 hover:underline">&larr; Return to The Singles Vault (All 11 Singles)</a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- LIGHTBOX MODAL FOR BOOK PLATES & CINEMA STILLS -->
+  <div
+    id="plate-lightbox"
+    onclick="if(event.target === this) closePlateLightbox()"
+    class="fixed inset-0 z-50 hidden bg-black/90 backdrop-blur-md flex items-center justify-center p-4"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="lightbox-caption"
+  >
+    <div class="relative max-w-5xl w-full rounded-2xl overflow-hidden bg-clydeslate-950 border-2 retinal-border shadow-2xl">
+      <div class="p-3.5 border-b border-white/10 flex items-center justify-between gap-4">
+        <p id="lightbox-caption" class="font-mono text-xs sm:text-sm text-retinal-300 font-bold truncate"></p>
+        <button
+          type="button"
+          onclick="closePlateLightbox()"
+          class="px-3 py-1 rounded-lg bg-clydeslate-850 hover:bg-clydeslate-800 text-white font-mono text-xs font-bold"
+        >
+          Close [Esc]
+        </button>
+      </div>
+      <div class="bg-black flex items-center justify-center">
+        <img id="lightbox-img" src="" alt="" class="max-h-[80vh] w-auto object-contain">
+      </div>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="border-t border-white/10 bg-clydeslate-950 py-12 px-4 sm:px-6 lg:px-8 text-xs font-mono text-clydemist-400" role="contentinfo">
+    <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-6 text-center md:text-left">
+      <div class="flex items-center gap-3">
+        <img src="../../assets/images/logo-mark.webp" alt="The Shady River Bard" class="w-8 h-8 rounded-lg border border-retinal-400/40 object-contain">
+        <div class="space-y-1 text-left">
+          <p class="text-white font-semibold">&copy; 2026 The Shady River Bard &bull; The Shady River Homestead, LLC. All rights reserved.</p>
+          <p class="text-[11px] text-clydemist-400">
+            The Cross of Kilmuir (Flora&rsquo;s Return) &bull; Interactive Historical Chronicle &amp; Singles Vault &bull; WCAG 2.1 AA Compliant
+          </p>
+        </div>
+      </div>
+      <div class="flex flex-wrap items-center justify-center gap-5">
+        <a href="../../" class="hover:text-retinal-400 transition-colors">&larr; The Shady River</a>
+        <a href="../" class="hover:text-retinal-400 transition-colors">Singles Vault (11)</a>
+        <a href="../../vault/" class="hover:text-retinal-400 transition-colors">28-Album Vault</a>
+        <a href="#hero-overview" class="hover:text-retinal-400 transition-colors">Back to Top &uarr;</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../../assets/js/a11y.js"></script>
+  <script src="../data/singles-data.js?v=20261209_11"></script>
+  <script>
+    (function() {
+      const CHAPTERS = [{"num": "01", "id": "chapter-01", "nav_label": "01. Skye & Baliol (1773–74)", "folio_header": "CHAPTER I // BEYOND THE SUMMER RAIN OF 1746", "era_stamp": "September 1773 – August 1774 • Kingsburgh House (Skye) & Campbeltown Quay", "classification": "DOCUMENTED FACT", "classification_tone": "emerald", "title": "When Skye Could No Longer Feed Its Own Heroine (Age 52)", "drop_lead": "Born in 1722 at Milton on South Uist, Flora MacDonald (Fionnghal NicDhòmhnaill) became famous across Europe at age twenty-four in June 1746 for disguising fugitive Prince Charles Edward Stuart as her spinning-maid 'Betty Burke' and rowing him 'over the sea to Skye.'", "body_paragraphs": ["Yet fame paid no landlord's ledger. After imprisonment at Dunstaffnage Castle and before the Tower of London, Flora won release under the 1747 Act of Indemnity and married Allan MacDonald of Kingsburgh in November 1750, bearing seven children (five sons and two daughters).", "By the early 1770s, traditional Highland tacksmen and sub-tenants across Skye faced ruthless clan-chief rack-rents, failed harvests, cattle disease (murrain), and the 1772 Ayr Bank collapse. When Dr. Samuel Johnson and James Boswell stayed with Flora and Allan at Kingsburgh on September 12–13, 1773—sleeping in the very bedstead the Prince had used twenty-seven years earlier—Allan whispered frankly that they were preparing to leave Scotland for America.", "In August 1774, at age fifty-two, Flora kissed her youngest children goodbye in trusted Scottish care, boarded the emigrant ship Baliol at Campbeltown, Kintyre alongside Allan and their older children, and sailed west across the Atlantic carrying one neatly folded white linen sheet inside her oak travelling chest."], "primary_source_box": {"badge": "VERBATIM EYEWITNESS // JAMES BOSWELL AT KINGSBURGH (SEPT 13, 1773)", "quote": "\"She is a little woman, of a genteel appearance, and uncommonly mild and well-bred... To see Dr. Samuel Johnson salute Miss Flora MacDonald was a wonderful romantic scene to me.\"", "citation": "— James Boswell, The Journal of a Tour to the Hebrides (1773 / pub. 1785)"}, "lyric_echo": "We survived the red heather, then factors raised rent / Till our silver was gone and our cattle were spent / At fifty-two summers from Campbeltown quay / We boarded the Baliol for the Carolina sea", "plate_primary": "assets/stills/film-s13-campbeltown-quay-baliol.webp", "plate_primary_caption": "Plate I: August 1774 — 52-Year-Old Flora MacDonald & Allan Boarding the Emigrant Ship Baliol at Campbeltown Quay", "plate_secondary": "assets/stills/05-young-flora-1746.webp", "plate_secondary_caption": "Archival Portrait Study: Young Flora MacDonald at 24 (Summer 1746) — The Legend Before Twenty-Eight Winters Passed", "notes_title": "Dramatis Personae & Two-Era Visual Design", "notes": [{"tag": "TWO-ERA FLORA // AGE 24 → 52–57", "heading": "Fionnghal NicDhòmhnaill (1722–1790)", "text": "The film contrasts radiant 24-year-old Flora in 1746 rain with 52-to-57-year-old Flora crossing two oceans with unbroken spine and silver-threaded braid."}, {"tag": "HUSBAND & OFFICER // KINGSBURGH", "heading": "Allan MacDonald of Kingsburgh (d. 1792)", "text": "Pushed off Skye by rack-rents, captured at Moore's Creek Bridge, exchanged in Aug 1777, and held on active duty in Nova Scotia until 1784."}, {"tag": "PORCH CO-CREATION // SILENT WITNESS", "heading": "Bob McNair (@bobmcnair9234) & Cuillin", "text": "Sparked by Bob McNair's notes and Kilmuir photographs; stationary Border Collie Cuillin keeps quiet vigil from Skye to Cape Fear and back."}]}, {"num": "02", "id": "chapter-02", "nav_label": "02. Killiegrey, NC (1774–75)", "folio_header": "CHAPTER II // CAPE FEAR LONGLEAF PINES & KILLIEGREY", "era_stamp": "Autumn 1774 – Winter 1775 • Wilmington, Cross Creek & Cheek's Creek, North Carolina", "classification": "DOCUMENTED FACT", "classification_tone": "emerald", "title": "A Gaelic Colony in the Longleaf Pines of North Carolina", "drop_lead": "Stepping ashore at Wilmington, North Carolina in the autumn of 1774, Flora and Allan were greeted with bagpipes, banquets, and Highland balls up the Cape Fear River to Cross Creek (modern Fayetteville)—then home to 10,000–20,000 Gaelic-speaking Highlanders.", "body_paragraphs": ["Seeking fertile upland soil away from coastal fevers, Allan purchased a 550-acre plantation complete with a dwelling house, gristmill, and orchards along Cheek's Creek in Anson County (present-day Montgomery County, in the Uwharrie foothills), naming their new home Killiegrey (Killegray).", "For barely twelve months, Flora believed the long storm of her life had finally cleared—a fresh timber hearth under southern pines where their children might prosper free of Skye's crushing leases.", "Then in April 1775, musket fire echoed north at Lexington and Concord. Within weeks, armed neighborhood committees were riding down muddy pine lanes demanding signatures against the King."], "primary_source_box": {"badge": "FLORA MACDONALD'S OWN WORDS // MEMORIAL TO SIR JOHN MACPHERSON (1789)", "quote": "\"We arrived in North Carolina in the end of the year 1774... flatt'ring ourselves with the hopes of living quietly and comfortably in that plentiful Country; when alas! scarce had we got seated in our new purchase, when the whole Continent was thrown into Confusion.\"", "citation": "— Flora MacDonald's Memorial (1789)"}, "lyric_echo": "From the Cape Fear pine shadows to northern white foam / Keep the sheet for my burying, carry me home", "plate_primary": "assets/stills/film-s26-cape-fear-longleaf-pines.webp", "plate_primary_caption": "Plate II: Autumn 1774 — Tall Rain-Soaked Longleaf Pines Along North Carolina's Cape Fear & Cheek's Creek Backcountry", "plate_secondary": "assets/stills/film-s04-folding-white-linen.webp", "plate_secondary_caption": "35mm Cinema Frame: Folding the 1746 White Handwoven Linen Sheet Carefully Inside the Iron-Bound Oak Travelling Chest", "notes_title": "Three Realities of Cape Fear Highland Settlement", "notes": [{"tag": "CROSS CREEK // FAYETTEVILLE, NC", "heading": "Largest Gaelic Colony Outside Scotland", "text": "Between 1739 and 1775, over ten thousand displaced Highlanders settled up the Cape Fear River—where Gaelic sermons were preached well into the 1800s."}, {"tag": "550 ACRES ON CHEEK'S CREEK", "heading": "Killiegrey Plantation (1775)", "text": "Located in today's Montgomery County, NC, Killiegrey represented the last family savings Allan and Flora could scrape together after leaving Skye."}, {"tag": "TWELVE MONTHS OF PEACE", "heading": "Caught in Someone Else's Civil War", "text": "Arriving in late 1774 meant the MacDonalds had barely unpacked their trunks when the American Revolution tore North Carolina apart in spring 1775."}]}, {"num": "03", "id": "chapter-03", "nav_label": "03. The Highland Oath (1776)", "folio_header": "CHAPTER III // WHY CULLODEN FAMILIES WORE KING GEORGE'S COAT", "era_stamp": "January – February 1776 • Cross Creek Square (Fayetteville, North Carolina)", "classification": "HISTORICAL ANALYSIS", "classification_tone": "emerald", "title": "Bound by Iron & Scripture: Decoding the Great Highland Paradox", "drop_lead": "Scottish contributor Bob McNair asked the question that stops every thoughtful student of history cold: Why on earth did Highlanders—whose kin had bled against Hanoverian redcoats at Culloden thirty years earlier—fight as Loyalists for King George III in 1776?", "body_paragraphs": ["The answer was never fondness for London politicians. First stood the Unbreakable Highland Oath (mionnan): under the 1747 Indemnity pardons, and again before boarding emigrant ships for Crown land grants in North Carolina, Highlanders swore a solemn oath before Almighty God never again to raise steel against the Crown. In traditional Gaelic morality, breaking a sworn word meant mortal dishonor.", "Second came Crown land grants versus coastal Whig planters: royal governors had offered tax exemptions and guaranteed backcountry titles, while North Carolina's Revolutionary leadership was dominated by English-descended coastal planters who frequently distrusted Gaelic newcomers.", "Third was the fresh memory of Culloden's ashes: older men like Allan MacDonald had seen the full crushing weight of the British Empire firsthand in 1746 and feared rebellion would end once more in gallows and burned homesteads. In mid-February 1776, ~1,600 Highlanders rallied in Cross Creek square—where tradition recalls 53-year-old Flora addressing the clansmen in Gaelic before Allan and son Alexander marched toward the coast."], "primary_source_box": {"badge": "THE FOUR CONVERGING TRUTHS // ANSWERING BOB MCNAIR'S QUESTION", "quote": "1. Sacred Sworn Oath of Allegiance (mionnan) taken before God on Scripture & iron.\n2. Crown land-grant titles & tax exemptions vs. coastal planter distrust.\n3. Living memory of 1746 Culloden's imperial retribution.\n4. Royal Governor Josiah Martin's commissions & 200-acre bounties in the 84th Royal Highland Emigrants.", "citation": "— Cape Fear Highland Loyalist Historiography & Cross Creek Records (Feb 1776)"}, "lyric_echo": "Folks ask why our men wore King George's red coat / They had sworn on the Word when we stepped on that boat", "plate_primary": "assets/stills/film-s15-killiegrey-oath.webp", "plate_primary_caption": "Plate III: February 1776 — Candlelit Reckoning at Killiegrey Farmhouse Before Allan & Alexander March Toward Cross Creek", "plate_secondary": "assets/stills/film-s05-factor-rent-ledger.webp", "plate_secondary_caption": "35mm Cinema Frame: The Factor's Rent Ledger That Drove Ten Thousand Displaced Highlanders Across the Atlantic", "notes_title": "Understanding Highland Loyalist Conscience", "notes": [{"tag": "GAELIC COVENANT // MIONNAN", "heading": "A Sworn Word Could Never Be Broken", "text": "Having sworn allegiance on Scripture to keep their families alive after 1746 and to board ships in 1774, Highlanders treated perjury as spiritual ruin."}, {"tag": "BACKCOUNTRY VS. TIDEWATER", "heading": "Protecting a Second Hard-Won Home", "text": "Having just lost ancestral Skye leases to landlords, Cape Fear Gaels believed royal patents were the sole legal guarantee of their Carolina farms."}, {"tag": "CROSS CREEK MUSTER // FEB 1776", "heading": "1,600 Highlanders With Barely 500 Muskets", "text": "Outgunned from day one, more than two-thirds of the Loyalist column marched toward Wilmington armed only with broadswords and dirks."}]}, {"num": "04", "id": "chapter-04", "nav_label": "04. Moore's Creek (Feb 27)", "folio_header": "CHAPTER IV // THREE MINUTES ON THE TALLOW-GREASED BEAMS", "era_stamp": "5:00 AM, Tuesday, February 27, 1776 • Widow Moore's Creek Bridge (Currie, NC)", "classification": "DOCUMENTED BATTLE RECORD", "classification_tone": "emerald", "title": "Soft Soap, Beef Tallow, and \"King George and Broadswords!\"", "drop_lead": "When aged commander Brig. Gen. Donald MacDonald fell ill on the march toward Wilmington, fierce young Lt. Col. Donald MacLeod led the ~1,600 Highlanders—only ~500 carrying muskets—toward the dark cypress swamp crossing at Widow Moore's Creek.", "body_paragraphs": ["Waiting 18 miles north of Wilmington were ~1,000 North Carolina Patriots under Colonels Richard Caswell and Alexander Lillington. Overnight, Caswell pulled a devastating ruse: leaving campfires burning on the west bank as bait, he withdrew across the narrow wooden bridge, stripped off most of the pine flooring planks, coated the two bare bark-peeled log stringers with soft soap and rendered beef tallow, and trained earthwork muskets plus two artillery pieces ('Old Mother Covington and her daughter') straight down the bottleneck.", "One hour before dawn on February 27, 1776, mistaking the empty camp for a retreat, Capt. John Campbell and Lt. Col. MacLeod shouted the watchword—'King George and Broadswords!'—and charged onto the greased logs in pitch darkness.", "Men slipped instantly into the deep black swamp creek while grape-shot and volley fire tore down the bridge. Within three dreadful minutes, MacLeod fell pierced by over twenty balls, 30–50 Highlanders lay dead or drowning, and ~850 men—including Allan MacDonald and son Alexander—were captured within days and marched off to prisons in Halifax (NC), Virginia, Reading (PA), and Philadelphia."], "primary_source_box": {"badge": "MILITARY DISPATCH // BATTLE OF MOORE'S CREEK BRIDGE (FEB 27, 1776)", "quote": "Patriot militia stripped the pine planks, greased the bare log stringers with soft soap and beef tallow, and opened canister and musket fire at point-blank range. In three minutes the Loyalist Highland rising in North Carolina was shattered—accelerating the Halifax Resolves two months later.", "citation": "— North Carolina Revolutionary War Records & Moore's Creek National Battlefield Archive"}, "lyric_echo": "Before dawn at Moore's Creek rebels stripped every plank / Greased the stringers with tallow and fired from the bank / Three minutes of grape shot tore Killiegrey's dream / And they marched my dear Allan in chains from that stream", "plate_primary": "assets/stills/film-s17-moores-creek-bridge.webp", "plate_primary_caption": "Plate IV: 5:00 AM, February 27, 1776 — Pre-Dawn Mist Over the Dismantled Timber Bridge Across Widow Moore's Creek Swamp", "plate_secondary": "assets/stills/film-s18-tallow-stringers.webp", "plate_secondary_caption": "35mm Cinema Frame: Bare Bark-Peeled Pine Log Stringers Smeared Slick With Soft Soap & Beef Tallow", "notes_title": "Three Minutes That Changed Two Nations", "notes": [{"tag": "THE SWAMP TRAP // FEB 27, 1776", "heading": "Greased Logs & Swivel Cannon", "text": "Forced to edge single-file across soapy wet beams in pre-dawn fog, broadsword-armed Highlanders had zero chance against entrenched grapeshot."}, {"tag": "850 HIGHLANDERS CAPTURED", "heading": "Allan & Alexander Marched in Chains", "text": "Allan MacDonald and his son Alexander were marched north across four colonies into roughly eighteen months of captivity ending in Reading and Philadelphia."}, {"tag": "THE LEXINGTON OF THE SOUTH", "heading": "Crushing Royal Rule in North Carolina", "text": "The Patriot victory ended British control of North Carolina for years and directly propelled the Halifax Resolves calling for American independence."}]}, {"num": "05", "id": "chapter-05", "nav_label": "05. Killiegrey Alone (1776–78)", "folio_header": "CHAPTER V // CONFISCATION, RAIDERS & THE LINEN IN THE CHEST", "era_stamp": "Spring 1776 – Spring 1778 • Killiegrey & Ingram's Plantation, North Carolina", "classification": "DOCUMENTED + MYTH-BUSTER", "classification_tone": "amber", "title": "Interrogated, Plundered, and Unbroken for Two Winters Alone", "drop_lead": "While Allan and son Alexander spent ~18 months behind prison walls in Halifax (NC), Virginia, Reading, and Philadelphia—and son James fought in the British Legion—54-year-old Flora MacDonald stood alone in hostile backcountry alongside her married daughter Anne.", "body_paragraphs": ["Summoned on horseback before the North Carolina Committee of Safety to answer for her role at Cross Creek, Flora faced sharp interrogation with such cool, dignified composure—recorded even by unsympathetic contemporaries as 'spirited behaviour'—that the committee declined to jail her.", "Yet North Carolina's 1777 Confiscation Acts stripped Loyalists of everything they owned. Armed bands raided Killiegrey, carried off Flora's silver plate and livestock, ransacked her rooms, and drove her from her own threshold into cramped rented quarters while typhus and war privation swept the backcountry.", "Historical Myth-Buster: local 20th-century North Carolina folklore pointed to two small fieldstone graves near Killiegrey as Flora's 'typhus children,' yet documented Scottish parish and military rolls prove all seven of Flora and Allan's children survived infancy to adulthood (with two grown sons later lost at sea in 1781–1782). Through every raid, Flora guarded the folded white linen sheet from Kingsburgh inside her oak chest."], "primary_source_box": {"badge": "HISTORIAN MYTH-BUSTER // THE SEVEN CHILDREN & THE COMMITTEE OF SAFETY", "quote": "All seven children of Flora & Allan MacDonald (five sons and two daughters) reached adulthood—busting the later Carolina myth of childhood typhus graves at Killiegrey. Meanwhile, contemporary NC accounts confirmed Flora stood before the Committee of Safety without bending a knee.", "citation": "— North Carolina Committee of Safety Minutes & MacDonald Family Parish Rolls"}, "lyric_echo": "Armed horsemen rode up to our Killiegrey door / Took the silver and deed, left me naught on the floor / They summoned me in for a rebel decree / I stood in my shawl and I bent not a knee", "plate_primary": "assets/stills/film-s32-killiegrey-confiscation.webp", "plate_primary_caption": "Plate V: 1777 — Armed Raiders Stripping Family Silver & Deeds From Killiegrey Under the North Carolina Confiscation Acts", "plate_secondary": "assets/stills/film-s30-philadelphia-prison-wall.webp", "plate_secondary_caption": "35mm Cinema Frame: Allan MacDonald Held Behind Cold Stone Prison Walls in Reading & Philadelphia (1776–1777)", "notes_title": "Two Years of Quiet Defiance", "notes": [{"tag": "COMMITTEE OF SAFETY // 1776", "heading": "Unbowed Under Interrogation", "text": "The same quiet poise that baffled London interrogators in 1746 earned reluctant respect from North Carolina's Revolutionary committee thirty years later."}, {"tag": "1777 CONFISCATION ACTS", "heading": "Silver, Livestock & Deed Stripped", "text": "Loyalist estates were seized and auctioned off; Flora's family lost virtually every shilling invested in their 550-acre Carolina dream."}, {"tag": "THE UNTOUCHED RELIC", "heading": "White Linen Kept Through Every Raid", "text": "Even when forced out of Killiegrey into rented rooms, Flora never parted with the clean white linen sheet brought from Skye in 1774."}]}, {"num": "06", "id": "chapter-06", "nav_label": "06. Nova Scotia (1777–79)", "folio_header": "CHAPTER VI // PRISONER EXCHANGE, NEW YORK & FORT EDWARD SNOW", "era_stamp": "August 1777 – October 1779 • Reading/Philadelphia → New York → Fort Edward (Windsor, NS)", "classification": "DOCUMENTED FACT", "classification_tone": "emerald", "title": "Why Allan Was Free in Nova Scotia — Yet Forced to Stay Behind", "drop_lead": "A crucial historical nuance often garbled in casual summaries: Allan MacDonald was NOT still in prison when Flora sailed home in October 1779—he was right beside her in Nova Scotia, held back only by active military duty!", "body_paragraphs": ["After roughly eighteen months of captivity in North Carolina, Virginia, Reading, and Philadelphia—during which Allan petitioned the Continental Congress for parole to help his sick, dispossessed wife—Congress approved an official prisoner-of-war exchange in August 1777, releasing Allan and son Alexander to British-held New York City, where Allan joined active duty as Captain in the 84th Regiment of Foot (Royal Highland Emigrants, 2nd Battalion).", "Selling nearly her last remaining possessions for a flag-of-truce pass through Wilmington in early 1778, Flora sailed north into New York harbor and embraced Allan after more than two years apart. Ordered north with the 84th Regiment in autumn 1778, Allan and Flora wintered side-by-side at Fort Edward in Windsor, Nova Scotia—Canada's oldest surviving wooden military blockhouse—part of the historic exodus of 40,000–55,000 Loyalists into British North America.", "During that brutal sub-zero Nova Scotia winter, an overturned ice-sleigh injured Flora's wrist and shattered her remaining health. Because military law forbade active-duty Captain Allan from abandoning his garrison post while the war raged, he personally escorted Flora and daughter Anne onto the Lord Dunmore at Halifax in October 1779 so another Maritime winter would not kill her—staying on duty until the 84th disbanded in 1783–1784."], "primary_source_box": {"badge": "MILITARY & CONGRESSIONAL RECORD // EXCHANGE & FORT EDWARD (1777–1779)", "quote": "Exchanged by order of the Continental Congress in August 1777, Capt. Allan MacDonald (84th Royal Highland Emigrants) reunited with Flora in New York (1778) and wintered beside her at Fort Edward, Windsor, Nova Scotia—remaining on garrison duty after sending her home from Halifax in October 1779.", "citation": "— Journals of the Continental Congress (Aug 1777) & 84th Regiment Muster Rolls, Nova Scotia"}, "lyric_echo": "Kept my white linen shroud through the Nova Scotia snow / Till Allan whispered sail before winter lays you low", "plate_primary": "assets/stills/film-s36-fort-edward-nova-scotia.webp", "plate_primary_caption": "Plate VI: Winter 1778–1779 — Allan & Flora Outside the Snow-Banked Timber Blockhouse of Fort Edward in Windsor, Nova Scotia", "plate_secondary": "assets/stills/film-s20-allan-marched-chains.webp", "plate_secondary_caption": "35mm Cinema Frame: From Eighteen Months of Captivity After Moore's Creek to Prisoner Exchange & Garrison Duty", "notes_title": "Three Crucial Nova Scotia Facts", "notes": [{"tag": "AUG 1777 EXCHANGE", "heading": "Freed by Congressional Order", "text": "Allan's 18-month imprisonment ended in August 1777—nearly two full years before Flora sailed back across the Atlantic."}, {"tag": "FORT EDWARD // WINDSOR, NS", "heading": "Canada's Oldest Timber Blockhouse", "text": "Still standing on a hilltop overlooking the Avon River tides, Fort Edward sheltered Flora and Allan through the bitter winter of 1778–1779."}, {"tag": "UNITED EMPIRE LOYALIST TIDE", "heading": "40,000–55,000 Fled to Canada", "text": "Among tens of thousands of refugees reshaping Nova Scotia and New Brunswick, Flora became one of the rare Highlanders to sail all the way back to Skye."}]}, {"num": "07", "id": "chapter-07", "nav_label": "07. Lord Dunmore (Oct 1779)", "folio_header": "CHAPTER VII // CANNON SMOKE & A SHATTERED ARM ON THE ATLANTIC", "era_stamp": "October – December 1779 • North Atlantic Ocean Aboard the Armed Ship Lord Dunmore", "classification": "DOCUMENTED FACT", "classification_tone": "emerald", "title": "\"She Refused to Go Below\" — Age 57 in a Broadside Fight", "drop_lead": "In October 1779, 57-year-old Flora boarded the 24-gun British armed merchantman Lord Dunmore in Halifax Harbour alongside daughter Anne, bound east across the North Atlantic toward Britain.", "body_paragraphs": ["Days out into the grey ocean—now that France had entered the Revolutionary War alongside the American colonies—a fast French privateer warship overhauled the Lord Dunmore and ran out her cannon ports, hammering iron shot through the hull.", "While the captain ordered every woman passenger down into the dark bilge hold below the waterline, Flora MacDonald stood fast in her wool cloak and refused—declaring she would remain on deck in the open air to encourage the Scottish and British gun crews and tend sailors struck by splinters.", "In the violent heave of a broadside, Flora was hurled across the wet oak planking, snapping her left arm—leaving both arms injured after her Nova Scotia sleigh accident. As the Lord Dunmore beat off the privateer and limped into London in late 1779, Flora delivered one of the sharpest dry-wit verdicts in Scottish history: she had hazarded her life for both the House of Stuart and the House of Hanover, and gained little from either."], "primary_source_box": {"badge": "FLORA MACDONALD'S FAMOUS WRY VERDICT // LATE 1779", "quote": "\"I have hazarded my life both for the House of Stuart and the House of Hanover, and I do not see that I have been a great gainer by either.\"", "citation": "— Recorded by Contemporary Biographers Upon Flora's Return to London & Scotland (1779–1780)"}, "lyric_echo": "The captain cried get every woman below / I stood in my cloak and I answered him no / I risked my young neck for the Stuart's lost name / Risked my bones for King George, and they paid me the same", "plate_primary": "assets/stills/film-s51-cannon-broadsides.webp", "plate_primary_caption": "Plate VII: October 1779 — Thunderous Orange Cannon Broadsides Flashing Across the Rain-Swept North Atlantic Against the Lord Dunmore", "plate_secondary": "assets/stills/film-s53-flora-answered-no.webp", "plate_secondary_caption": "35mm Cinema Frame: 57-Year-Old Flora Standing Unbowed on the Splintered Quarterdeck Refusing to Hide Below", "notes_title": "Courage Unchanged Across Thirty-Three Years", "notes": [{"tag": "24-GUN ARMED MERCHANTMAN", "heading": "French Privateer Engagement (Oct 1779)", "text": "With France at war with Britain since 1778, North Atlantic crossings from Halifax were gauntlet runs through privateer hunting grounds."}, {"tag": "BROKEN ARM ON DECK", "heading": "Tending the Wounded Amid Smoke & Spray", "text": "Already nursing a wrist hurt in Nova Scotia's ice, Flora broke her other arm when a broadside slammed the Lord Dunmore—yet stayed steadfast."}, {"tag": "HOME TO SKYE // 1780", "heading": "Reunited With Youngest Daughter Fanny", "text": "Returning north to Skye in 1780, Flora embraced daughter Frances ('Fanny'), left in Scottish care at age eight in 1774, and healed with Anne at Dunvegan."}]}, {"num": "08", "id": "chapter-08", "nav_label": "08. Cross of Kilmuir (1790)", "folio_header": "CHAPTER VIII // TWO SONS LOST, THE WHITE SHROUD & THE GRANITE CROSS", "era_stamp": "1781 – 1784 – March 5, 1790 – 1880 – Present • Peinduin & Kilmuir Churchyard, Isle of Skye", "classification": "VERIFIED ARCHIVE", "classification_tone": "emerald", "title": "Forty-Four Years of White Linen & The Ringed Cross Above the Minch", "drop_lead": "Even safe on Skye, the Atlantic demanded one more bitter toll: in 1781–1782 Flora learned that two of her five sons—Lt. Alexander MacDonald (who had endured Moore's Creek and prison with Allan) and Royal Marines Capt. Ranald MacDonald (aboard the captured 104-gun flagship Ville de Paris)—had both been lost at sea.", "body_paragraphs": ["When peace came and the 84th Regiment disbanded in 1784, Allan sailed home from Nova Scotia to Skye. Though Whitehall's Loyalist Claims Commission brushed off most of their ruined Carolina estate, their youngest son Lt. Col. John MacDonald—serving as an East India Company military engineer in Sumatra and Bengal—generously supported his aging parents in comfort through six quiet final winters together (five of their seven children outliving Flora).", "On March 5, 1790, Flora died peacefully at Peinduin at age sixty-seven. Fulfilling her forty-four-year vow, her family wrapped her body in the clean white linen sheet she had carried from Kingsburgh to Carolina, through Nova Scotia snow, and across the cannon-swept deck of the Lord Dunmore. Over three thousand mourners walked behind her coffin across the March heather to Kilmuir Cemetery.", "After souvenir hunters chipped away Lt. Col. John's original marble slab and an 1873 Hebridean hurricane snapped the 1871 monument, architect Alexander Ross erected the towering 28-foot Aberdeen grey granite ringed Celtic Cross in 1880. As Bob McNair rightly emphasized, the ringed Celtic Cross—born on Iona in early Gaelic Christianity (6th–9th centuries)—is neither sectarian nor exclusively Roman Catholic: it unites all Gaeldom above a devout Scottish Presbyterian heroine remembered forever with honour."], "primary_source_box": {"badge": "DR. SAMUEL JOHNSON'S EPITAPH // CARVED AT KILMUIR CEMETERY", "quote": "\"Her name will be mentioned in history, and if courage and fidelity be virtues, mentioned with honour.\"", "citation": "— Dr. Samuel Johnson, A Journey to the Western Islands of Scotland (1775) — Inscribed on the Cross of Kilmuir"}, "lyric_echo": "When my last breath is drawn in the March-bitten heather / Wrap me deep in the sheet that I kept through all weather / Where a ringed Christian cross of grey granite will stand / Older than factions that divide up this land", "plate_primary": "assets/stills/film-s63-kilmuir-granite-cross.webp", "plate_primary_caption": "Plate VIII: The 28-Foot Aberdeen Grey Granite Ringed Celtic Cross of Kilmuir Overlooking the Wild Minch on Trotternish, Isle of Skye", "plate_secondary": "assets/stills/02-maritime-oil-impasto.webp", "plate_secondary_caption": "Archival Maritime Oil-Impasto Study: 57-Year-Old Flora Returning Home Past the Cross of Kilmuir With Her Linen Chest & Cuillin", "notes_title": "The Monument's Three-Part History", "notes": [{"tag": "MARCH 5, 1790 // 3,000+ MOURNERS", "heading": "Wrapped in the 44-Year Linen Shroud", "text": "Allan outlived Flora by two and a half years (d. Sept 1792), resting beside her on the Trotternish headland above the Hebridean sea."}, {"tag": "1871 HURRICANE → 1880 GRANITE", "heading": "Indestructible Aberdeen Grey Granite", "text": "After an 1873 gale snapped the first 28-foot cross, architect Alexander Ross raised the monumental granite cross standing unshaken today."}, {"tag": "EARLY IONA CHRISTIAN HERITAGE", "heading": "Older Than Every Sectarian Divide", "text": "Ringed Celtic crosses predate the Reformation by ~900 years—honoring a Presbyterian heroine who saved a Catholic prince and kept her word."}]}];
+      const FAMILY_ROLL = [{"name": "Capt. Charles MacDonald, 8th of Kingsburgh", "dates": "1751–1795", "group": "son", "outcome": "Survived Flora", "tone": "emerald", "summary": "Eldest son; served with distinction as a Captain in the British Army (including the Queen's Rangers in America) and East India Company. Inherited the family representation as 8th of Kingsburgh; hailed at his Kilmuir burial as 'the most finished gentleman of my family and name.'"}, {"name": "Lt. Alexander MacDonald", "dates": "1755 – c. 1781/82", "group": "son", "outcome": "Lost at Sea", "tone": "rose", "summary": "Emigrated to North Carolina aboard the Baliol in 1774, fought beside Allan at Moore's Creek Bridge (Feb 27, 1776), and endured Rebel imprisonment before entering naval/maritime service—lost at sea shortly after Flora returned to Skye."}, {"name": "Capt. Ranald MacDonald, Royal Marines", "dates": "1756 – Sept 1782", "group": "son", "outcome": "Lost on Ville de Paris", "tone": "rose", "summary": "Remained in Britain in 1774 to pursue his military commission, rising to Captain in the Royal Marines. Drowned in the Great Central Atlantic Hurricane of September 1782 when the captured 104-gun French flagship Ville de Paris foundered."}, {"name": "Capt. James MacDonald of Flodigarry", "dates": "1757–1807", "group": "son", "outcome": "Survived Flora", "tone": "emerald", "summary": "Sailed to North Carolina at age 17 in 1774 and served fiercely as a Captain in the British Legion (Tarleton's Raiders) in the Southern Campaign. Returned to Skye, married Emily MacDonald of Skaebost, and became tacksman of Flodigarry just down the Trotternish coast from Kilmuir."}, {"name": "Lt. Col. John MacDonald, FRS", "dates": "1759–1831", "group": "son", "outcome": "Supported Parents From India", "tone": "emerald", "summary": "Stayed behind in Scotland at age 15 for Edinburgh schooling before serving as an East India Company military engineer in Sumatra & Bengal. Elected Fellow of the Royal Society (FRS) for naval telegraphy treatises; financially rescued Flora & Allan in their final Skye years and sent home Flora's original marble memorial slab."}, {"name": "Anne MacDonald MacLeod", "dates": "1754–1834", "group": "daughter", "outcome": "Survived Flora (Age 80)", "tone": "emerald", "summary": "Married Major General Alexander MacLeod of Lochbay / Glaundle. Emigrated to North Carolina beside her parents in 1774, endured the Revolutionary upheaval with Flora, sailed home with her aboard the Lord Dunmore in October 1779, and hosted Flora at Dunvegan while her arm healed."}, {"name": "Frances 'Fanny' MacDonald", "dates": "1766–1869", "group": "daughter", "outcome": "Lived to Age 103!", "tone": "amber", "summary": "Left in trusted Highland care as an 8-year-old girl in 1774 and reunited joyfully with Flora upon her 1779–1780 return. Married Lt. Donald MacDonald of Cuidreach and lived past 100 years old (1766–1869)—carrying first-hand daughter's memory of Flora MacDonald deep into the Victorian era!"}];
+      const STORY_CHAPTERS = [{"time": "0:00", "scenes": "Chapter I", "title": "Prologue — Beyond the Summer Rain of 1746", "still": "assets/stills/film-s01-young-flora-rowboat.webp", "note": "Young 24-year-old Flora grips the gunwale in 1746 summer rain before folding the crisp white linen sheet inside her candlelit stone chamber."}, {"time": "0:33", "scenes": "Chapter II", "title": "Celtic Harp, Fiddle & Low Whistle Over Skye", "still": "assets/stills/film-s07-highland-fiddle-strings.webp", "note": "Weeping Highland fiddle, bowed cello, and low whistle sweep over Trotternish as soaring rack-rent ledgers bleed Skye's tacksmen dry."}, {"time": "0:54", "scenes": "Chapter III", "title": "Campbeltown Quay, The Highland Oath & Moore's Creek Bridge", "still": "assets/stills/film-s17-moores-creek-bridge.webp", "note": "At 52, Matured Flora boards the Baliol for North Carolina—leading to the sworn Highland oath and the three-minute soap-and-tallow ambush at Moore's Creek."}, {"time": "1:48", "scenes": "Chapter IV", "title": "Fold the White Linen Inside the Oak Chest", "still": "assets/stills/film-s22-linen-in-oak-chest.webp", "note": "First soaring chorus lifts from E Minor into G Major across Cape Fear longleaf pines and abandoned roofless stone crofts back on Skye."}, {"time": "2:29", "scenes": "Chapter V", "title": "Plundered Killiegrey, Philadelphia Walls & Nova Scotia Snow", "still": "assets/stills/film-s36-fort-edward-nova-scotia.webp", "note": "Armed riders strip Killiegrey while Allan endures Philadelphia stone walls—leading to Flora's defiant Committee stand and sub-zero winter at Fort Edward."}, {"time": "3:14", "scenes": "Chapter VI", "title": "Scarce One in a Thousand Came Homeward to Skye", "still": "assets/stills/film-s39-atlantic-storm-waves.webp", "note": "Second chorus surges across towering North Atlantic storm swells as Flora's belt echoes across the windswept Trotternish cliffs."}, {"time": "3:47", "scenes": "Chapter VII", "title": "Highland Smallpipes, Low D Whistle & Fiddle Duel", "still": "assets/stills/film-s46-highland-smallpipes.webp", "note": "Bellows-blown Scottish smallpipes, flying fiddle bow, and taut wet hemp rigging drive the instrumental sea-crossing interlude."}, {"time": "4:07", "scenes": "Chapter VIII", "title": "October 1779: Cannon Fire Aboard the Lord Dunmore", "still": "assets/stills/film-s51-cannon-broadsides.webp", "note": "Attacked by a French privateer, 57-year-old Flora refuses to hide below deck, snapping her left arm in the smoke—matching back to 1746 youth in one flash."}, {"time": "5:02", "scenes": "Chapter IX", "title": "Reunited in 1784 & The Granite Christian Cross", "still": "assets/stills/film-s60-allan-reunion-1784.webp", "note": "Allan returns poor from the west in 1784 for six quiet winters beside the peat hearth before the towering ringed granite Cross of Kilmuir rises."}, {"time": "5:38", "scenes": "Chapter X", "title": "From Cape Fear Pine Shadows to Trotternish Foam", "still": "assets/stills/film-s71-homecoming-skye-slipway.webp", "note": "Luminous final chorus brings Flora stepping home onto wet Skye stone under golden sunset light breaking across the Minch."}, {"time": "6:14", "scenes": "Chapter XI", "title": "Epilogue — Six Feet of Skye Earth Above the Wild Minch", "still": "assets/stills/film-s75-twilight-kilmuir-vigil.webp", "note": "Quiet acoustic guitar and twilight vigil beside the Cross of Kilmuir: 'Where courage and fidelity are remembered with honour.'"}];
+      const HERO_STILLS = [{"src": "assets/art/the-cross-of-kilmuir-cover.webp", "label": "Autumn 1779 • Aboard the Lord Dunmore Approaching Skye", "caption": "57-Year-Old Flora MacDonald Unbowed in Her White Linen Sling Beside the Brass Storm Lantern"}, {"src": "assets/stills/00-kilmuir-quarterdeck-tableau.webp", "label": "Widescreen 35mm Cinema Tableau • Storm-Slate & White Linen", "caption": "Quarterdeck Homecoming: The 44-Year Linen Chest, Silent Witness Cuillin & The Cross of Kilmuir Ahead"}, {"src": "assets/stills/film-s17-moores-creek-bridge.webp", "label": "5:00 AM, February 27, 1776 • Widow Moore's Creek, NC", "caption": "Bare Tallow-Greased Log Stringers Across the Pre-Dawn North Carolina Cypress Swamp"}, {"src": "assets/stills/03-woodcut-indigo-wash.webp", "label": "Archival Woodcut & Indigo Wash Study • Trotternish & Atlantic", "caption": "Two Oceans Crossed: The Folded White Linen Shroud & Ringed Cross Above the Minch"}, {"src": "assets/stills/film-s63-kilmuir-granite-cross.webp", "label": "Kilmuir Churchyard • Trotternish Peninsula, Isle of Skye", "caption": "The 28-Foot Aberdeen Grey Granite Ringed Celtic Cross (1880) Older Than Every Divide"}];
+      const FACT_LEDGER = [{"element": "Was Allan still in prison when Flora sailed home in Oct 1779?", "category": "flora", "badge": "Prisoner Exchange & Active Duty", "notes": "No! After ~18 months in Rebel prisons (Feb 1776 – Aug 1777), Allan was freed in an August 1777 Congressional prisoner exchange to New York, reunited with Flora in early 1778, and wintered beside her at Fort Edward, Windsor, Nova Scotia as active-duty Captain in the 84th Royal Highland Emigrants—required by military law to stay on post until 1784."}, {"element": "Did any of Flora's children die of typhus at Killiegrey?", "category": "flora", "badge": "Historical Myth-Buster", "notes": "No! Although later 20th-century NC folklore pointed to two fieldstone graves as Flora's 'typhus children,' documented parish and military records confirm all seven children (5 sons, 2 daughters) survived infancy to adulthood—with two grown sons (Alexander & Ranald) later lost at sea in 1781–1782."}, {"element": "The Ringed Celtic Cross Is Shared Early Christian Heritage, Not Sectarian", "category": "flora", "badge": "Verified With Bob McNair", "notes": "Ringed high crosses originated on Iona and in early insular Gaelic Christianity (6th–9th centuries)—nearly 900 years before the Reformation. Flora herself lived and died a devout Scottish Presbyterian who risked her neck for a Catholic prince."}, {"element": "Did ~40,000–55,000 Loyalists flee to British North America (Canada)?", "category": "context", "badge": "Verified Historical Fact", "notes": "Spot-on! Modern historians estimate 60,000–80,000 total Loyalists left the Thirteen Colonies, with roughly 40,000–50,000+ settling in Nova Scotia, New Brunswick, Quebec, and Upper Canada—including Allan & Flora's winter garrison at Fort Edward."}, {"element": "Did British taxpayers pay 20–25× more tax than American colonists in 1773?", "category": "context", "badge": "Verified Economic Record", "notes": "100% true! After the Seven Years' War (1763), British subjects paid ~25–26 shillings/year vs. ~1 shilling/year in the colonies. The 1773 Tea Act actually lowered legal East India tea prices to undercut smuggled Dutch tea—igniting the clash over 'no taxation without representation.'"}, {"element": "Tecumseh, the War of 1812, Treaty of Ghent & Annapolis 'God of 2.0'", "category": "context", "badge": "Bob McNair Side-Note", "notes": "Shawnee chief Tecumseh & Sir Isaac Brock turned back repeated invasions before Tecumseh fell at the Thames (Oct 5, 1813); Ghent was signed Dec 24, 1814 two weeks before New Orleans (Jan 8, 1815). Bonus twist: the U.S. Naval Academy's bronze 'Tecumseh' figurehead was originally carved in 1821 as Lenape chief Tamanend!"}];
+
+      let currentHeroIdx = 0;
+      let currentSpreadIdx = 0;
+      let currentReaderMode = 'chronicle';
+
+      function escapeHtml(str) {
+        if (!str) return '';
+        return String(str)
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;')
+          .replace(/'/g, '&#039;');
+      }
+
+      function tonePillClass(tone) {
+        if (tone === 'emerald') return 'bg-emerald-950/90 border-emerald-400/50 text-emerald-300';
+        if (tone === 'amber') return 'bg-amber-950/90 border-amber-400/50 text-amber-300';
+        return 'bg-retinal-950/90 border-retinal-400/50 text-retinal-300';
+      }
+
+      // 1. Hero Stills
+      function renderHeroStills() {
+        const strip = document.getElementById('hero-stills-strip');
+        if (!strip) return;
+        strip.innerHTML = HERO_STILLS.map((st, idx) => `
+          <button
+            type="button"
+            onclick="selectHeroStill(${idx})"
+            class="rounded-xl overflow-hidden border-2 ${idx === 0 ? 'border-amber-400' : 'border-white/15 hover:border-retinal-400'} aspect-video bg-black transition-all focus:outline-none focus:ring-2 focus:ring-amber-400"
+            title="${escapeHtml(st.caption)}"
+          >
+            <img src="${escapeHtml(st.src)}" alt="${escapeHtml(st.caption)}" class="w-full h-full object-cover">
+          </button>
+        `).join('');
+      }
+
+      window.selectHeroStill = function(idx) {
+        const st = HERO_STILLS[idx];
+        if (!st) return;
+        currentHeroIdx = idx;
+        const img = document.getElementById('hero-showcase-img');
+        const cap = document.getElementById('hero-showcase-caption');
+        const lbl = document.getElementById('hero-showcase-label');
+        if (img) img.src = st.src;
+        if (cap) cap.textContent = st.caption;
+        if (lbl) lbl.textContent = st.label;
+        const strip = document.getElementById('hero-stills-strip');
+        if (strip) {
+          Array.from(strip.children).forEach((btn, i) => {
+            btn.className = `rounded-xl overflow-hidden border-2 ${i === idx ? 'border-amber-400 scale-105' : 'border-white/15 hover:border-retinal-400'} aspect-video bg-black transition-all`;
+          });
+        }
+      };
+
+      window.openCurrentHeroLightbox = function() {
+        const st = HERO_STILLS[currentHeroIdx] || HERO_STILLS[0];
+        if (st) openPlateLightbox(st.src, `${st.label} — ${st.caption}`);
+      };
+
+      // 2. Render PC-First Scrolling Exhibition Chronicle
+      function renderScrollingChronicle() {
+        const rail = document.getElementById('chronicle-rail-nav');
+        const stream = document.getElementById('chronicle-chapters-stream');
+        if (!rail || !stream) return;
+
+        rail.innerHTML = CHAPTERS.map((ch, idx) => `
+          <a
+            href="#${ch.id}"
+            data-rail-idx="${idx}"
+            class="rail-item ${idx === 0 ? 'active' : ''} shrink-0 lg:shrink px-3 py-2 rounded-xl border border-white/10 hover:border-retinal-400/50 text-clydemist-300 hover:text-white transition-all flex items-center justify-between gap-2"
+          >
+            <span class="truncate">${escapeHtml(ch.nav_label)}</span>
+            <i class="fa-solid fa-chevron-right text-[9px] opacity-60 hidden lg:inline" aria-hidden="true"></i>
+          </a>
+        `).join('');
+
+        stream.innerHTML = CHAPTERS.map((ch, idx) => `
+          <article id="${ch.id}" data-chapter-idx="${idx}" class="scroll-mt-24 rounded-3xl bg-clydeslate-950/95 border border-retinal-400/30 shadow-2xl overflow-hidden">
+            <!-- Chapter Top Banner -->
+            <div class="p-6 sm:p-8 lg:p-10 space-y-6">
+              <div class="flex flex-wrap items-center justify-between gap-2 border-b border-white/10 pb-4 font-mono text-[11px]">
+                <span class="text-amber-400 font-bold uppercase tracking-wider">${escapeHtml(ch.folio_header)}</span>
+                <span class="px-2.5 py-0.5 rounded-full border ${tonePillClass(ch.classification_tone)} font-bold uppercase tracking-wider text-[10px]">
+                  ${escapeHtml(ch.classification)}
+                </span>
+              </div>
+
+              <div class="space-y-2.5">
+                <span class="inline-block px-2.5 py-0.5 rounded bg-retinal-950 border border-retinal-400/40 text-retinal-300 font-mono text-[10px] font-semibold">
+                  ${escapeHtml(ch.era_stamp)}
+                </span>
+                <h3 class="font-display text-2xl sm:text-3xl lg:text-4xl font-extrabold text-white leading-tight">
+                  ${escapeHtml(ch.title)}
+                </h3>
+              </div>
+
+              <!-- Dual High-Res Cinema Plates -->
+              <div class="grid grid-cols-1 md:grid-cols-12 gap-4">
+                <div class="md:col-span-7 rounded-2xl overflow-hidden bg-black border-2 border-retinal-400/45 shadow-lg group cursor-pointer" onclick="openPlateLightbox('${escapeHtml(ch.plate_primary)}', '${escapeHtml(ch.plate_primary_caption)}')">
+                  <div class="relative aspect-video overflow-hidden">
+                    <img src="${escapeHtml(ch.plate_primary)}" alt="${escapeHtml(ch.plate_primary_caption)}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy">
+                    <span class="absolute top-2.5 right-2.5 px-2.5 py-1 rounded-lg bg-black/80 text-amber-300 font-mono text-[10px] font-bold">
+                      <i class="fa-solid fa-magnifying-glass-plus mr-1"></i>Enlarge Plate
+                    </span>
+                  </div>
+                  <div class="p-3 bg-clydeslate-900 font-mono text-[11px] text-amber-200 leading-snug border-t border-white/10">
+                    ${escapeHtml(ch.plate_primary_caption)}
+                  </div>
+                </div>
+                <div class="md:col-span-5 rounded-2xl overflow-hidden bg-black border border-white/15 shadow-lg group cursor-pointer flex flex-col justify-between" onclick="openPlateLightbox('${escapeHtml(ch.plate_secondary)}', '${escapeHtml(ch.plate_secondary_caption)}')">
+                  <div class="relative aspect-video overflow-hidden">
+                    <img src="${escapeHtml(ch.plate_secondary)}" alt="${escapeHtml(ch.plate_secondary_caption)}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy">
+                    <span class="absolute top-2.5 right-2.5 px-2 py-0.5 rounded bg-black/80 text-slate-200 font-mono text-[10px]">
+                      <i class="fa-solid fa-expand"></i>
+                    </span>
+                  </div>
+                  <div class="p-3 bg-clydeslate-900 font-mono text-[11px] text-clydemist-300 leading-snug border-t border-white/10 flex-grow">
+                    ${escapeHtml(ch.plate_secondary_caption)}
+                  </div>
+                </div>
+              </div>
+
+              <!-- Narrative Body -->
+              <div class="space-y-4">
+                <p class="chronicle-dropcap font-serif text-base sm:text-lg text-amber-100 leading-relaxed">
+                  ${escapeHtml(ch.drop_lead)}
+                </p>
+                ${(ch.body_paragraphs || []).map(p => `<p class="font-serif text-sm sm:text-base text-slate-200 leading-relaxed">${escapeHtml(p)}</p>`).join('')}
+              </div>
+
+              <!-- Primary Source Archival Box -->
+              <div class="p-5 rounded-2xl bg-amber-950/30 border-l-4 border-amber-400 border border-amber-400/35 space-y-2 shadow-inner">
+                <div class="flex items-center gap-1.5 font-mono text-[10px] text-amber-300 font-bold uppercase tracking-wider">
+                  <i class="fa-solid fa-scroll text-amber-400" aria-hidden="true"></i>
+                  <span>${escapeHtml(ch.primary_source_box.badge)}</span>
+                </div>
+                <p class="font-serif text-xs sm:text-sm text-slate-100 italic leading-relaxed whitespace-pre-line">${escapeHtml(ch.primary_source_box.quote)}</p>
+                <div class="font-mono text-[10px] text-retinal-400">${escapeHtml(ch.primary_source_box.citation)}</div>
+              </div>
+
+              <!-- Three Contextual Field Notes -->
+              <div class="space-y-3 pt-2">
+                <div class="font-mono text-xs text-retinal-400 font-bold uppercase tracking-wider flex items-center gap-2">
+                  <i class="fa-solid fa-compass-drafting text-amber-400" aria-hidden="true"></i>
+                  <span>${escapeHtml(ch.notes_title)}</span>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-3.5">
+                  ${(ch.notes || []).map(n => `
+                    <div class="p-4 rounded-xl bg-clydeslate-900/90 border border-retinal-400/25 space-y-1.5">
+                      <span class="font-mono text-[10px] text-amber-400 font-bold uppercase tracking-wider block">${escapeHtml(n.tag)}</span>
+                      <h4 class="font-display text-sm font-bold text-white leading-snug">${escapeHtml(n.heading)}</h4>
+                      <p class="font-sans text-xs text-clydemist-200 leading-relaxed">${escapeHtml(n.text)}</p>
+                    </div>
+                  `).join('')}
+                </div>
+              </div>
+
+              <!-- Lyric Echo Footer -->
+              <div class="p-4 rounded-xl bg-clydeslate-900/80 border border-white/10 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                <div>
+                  <span class="font-mono text-[9px] uppercase tracking-widest text-retinal-400 block mb-0.5">Verbatim Song Lyric Echo</span>
+                  <p class="font-serif text-xs sm:text-sm italic text-slate-200">&ldquo;${escapeHtml(ch.lyric_echo)}&rdquo;</p>
+                </div>
+                ${idx < CHAPTERS.length - 1 ? `
+                  <a href="#${CHAPTERS[idx + 1].id}" class="shrink-0 px-3.5 py-2 rounded-lg bg-amber-500/15 hover:bg-amber-500 text-amber-300 hover:text-clydeslate-950 border border-amber-400/40 font-mono text-[11px] font-bold transition-all">
+                    Next: Ch. ${CHAPTERS[idx + 1].num} &darr;
+                  </a>
+                ` : `
+                  <a href="#family-roll" class="shrink-0 px-3.5 py-2 rounded-lg bg-emerald-500/15 hover:bg-emerald-500 text-emerald-300 hover:text-clydeslate-950 border border-emerald-400/40 font-mono text-[11px] font-bold transition-all">
+                    Family Roll &amp; Q&amp;A &darr;
+                  </a>
+                `}
+              </div>
+            </div>
+          </article>
+        `).join('');
+
+        // Scroll-Spy for Sticky Left Rail
+        const articles = stream.querySelectorAll('article[data-chapter-idx]');
+        if ('IntersectionObserver' in window && articles.length) {
+          const obs = new IntersectionObserver((entries) => {
+            entries.forEach((entry) => {
+              if (entry.isIntersecting) {
+                const activeIdx = parseInt(entry.target.dataset.chapterIdx, 10);
+                rail.querySelectorAll('a[data-rail-idx]').forEach((a) => {
+                  const i = parseInt(a.dataset.railIdx, 10);
+                  a.classList.toggle('active', i === activeIdx);
+                });
+                const pctEl = document.getElementById('chronicle-progress-pct');
+                const barEl = document.getElementById('chronicle-progress-bar');
+                if (pctEl) pctEl.textContent = `${activeIdx + 1} / ${CHAPTERS.length}`;
+                if (barEl) barEl.style.width = `${((activeIdx + 1) / CHAPTERS.length) * 100}%`;
+              }
+            });
+          }, { rootMargin: '-25% 0px -55% 0px', threshold: 0.05 });
+          articles.forEach(a => obs.observe(a));
+        }
+      }
+
+      // 3. Optional Click-a-Page Spread Mode (Click Left Page = Prev, Click Right Page = Next)
+      function renderSpreadMode() {
+        const tabs = document.getElementById('spread-chapter-tabs');
+        const grid = document.getElementById('spread-content-grid');
+        const counter = document.getElementById('spread-counter-label');
+        const dots = document.getElementById('spread-dots');
+        const frame = document.getElementById('spread-book-frame');
+        const ch = CHAPTERS[currentSpreadIdx];
+        if (!ch || !grid) return;
+
+        if (counter) counter.textContent = `Chapter ${currentSpreadIdx + 1} of ${CHAPTERS.length} • ${ch.nav_label}`;
+
+        if (tabs) {
+          tabs.innerHTML = CHAPTERS.map((c, i) => `
+            <button
+              type="button"
+              onclick="goToSpread(${i})"
+              class="px-2.5 py-2 rounded-t-xl border font-bold truncate text-left transition-all ${i === currentSpreadIdx ? 'bg-amber-500/20 border-amber-400 text-amber-200' : 'bg-clydeslate-900 hover:bg-clydeslate-800 border-white/15 text-clydemist-300'}"
+            >
+              <span class="block text-[9px] text-amber-400">Chapter ${c.num}</span>
+              <span class="truncate block">${escapeHtml(c.nav_label.replace(/^\d+\.\s*/, ''))}</span>
+            </button>
+          `).join('');
+        }
+
+        if (dots) {
+          dots.innerHTML = CHAPTERS.map((c, i) => `
+            <button
+              type="button"
+              onclick="goToSpread(${i})"
+              aria-label="Go to Chapter ${i + 1}"
+              class="w-3 h-3 rounded-full transition-all ${i === currentSpreadIdx ? 'bg-amber-400 scale-125' : 'bg-clydeslate-700 hover:bg-retinal-400'}"
+            ></button>
+          `).join('');
+        }
+
+        const canPrev = currentSpreadIdx > 0;
+        const canNext = currentSpreadIdx < CHAPTERS.length - 1;
+
+        grid.innerHTML = `
+          <!-- LEFT PAGE (CLICK ANYWHERE TO GO BACK) -->
+          <div
+            onclick="handlePageSurfaceClick(event, -1)"
+            class="lg:col-span-6 spread-page ${canPrev ? 'spread-page-clickable' : ''} p-6 sm:p-8 lg:p-10 flex flex-col justify-between gap-6 border-b lg:border-b-0 lg:border-r border-white/10"
+            title="${canPrev ? 'Click left page for previous chapter' : 'Opening chapter'}"
+          >
+            <div class="space-y-4">
+              <div class="flex items-center justify-between font-mono text-[11px] border-b border-retinal-400/25 pb-2.5">
+                <span class="text-amber-400 font-bold uppercase">${escapeHtml(ch.folio_header)}</span>
+                <span class="text-clydemist-400">Ch. ${ch.num}</span>
+              </div>
+              <h3 class="font-display text-xl sm:text-3xl font-extrabold text-white leading-tight">${escapeHtml(ch.title)}</h3>
+              <p class="chronicle-dropcap font-serif text-sm sm:text-base text-amber-100 leading-relaxed">${escapeHtml(ch.drop_lead)}</p>
+              ${(ch.body_paragraphs || []).map(p => `<p class="font-serif text-sm text-slate-200 leading-relaxed">${escapeHtml(p)}</p>`).join('')}
+              <div class="p-4 rounded-xl bg-amber-950/30 border-l-4 border-amber-400 border border-amber-400/30 space-y-1.5">
+                <span class="font-mono text-[10px] text-amber-300 font-bold uppercase block">${escapeHtml(ch.primary_source_box.badge)}</span>
+                <p class="font-serif text-xs text-slate-100 italic whitespace-pre-line">${escapeHtml(ch.primary_source_box.quote)}</p>
+              </div>
+            </div>
+            <div class="pt-3 border-t border-white/10 flex items-center justify-between font-mono text-[11px] text-clydemist-400">
+              <span class="turn-hint">${canPrev ? '&larr; Click Left Page for Previous Chapter' : 'Opening Chapter'}</span>
+              <span>Left Folio</span>
+            </div>
+          </div>
+
+          <!-- RIGHT PAGE (CLICK ANYWHERE TO TURN FORWARD) -->
+          <div
+            onclick="handlePageSurfaceClick(event, 1)"
+            class="lg:col-span-6 spread-page ${canNext ? 'spread-page-clickable' : ''} p-6 sm:p-8 lg:p-10 flex flex-col justify-between gap-6"
+            title="${canNext ? 'Click right page for next chapter' : 'Final chapter (click to return to Ch. 1)'}"
+          >
+            <div class="space-y-5">
+              <div class="flex items-center justify-between font-mono text-[11px] border-b border-retinal-400/25 pb-2.5">
+                <span class="text-clydemist-300 uppercase">Archival Plates &amp; Field Notes</span>
+                <span class="px-2 py-0.5 rounded-full border ${tonePillClass(ch.classification_tone)} text-[10px] font-bold">${escapeHtml(ch.classification)}</span>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-12 gap-3">
+                <div class="sm:col-span-7 rounded-xl overflow-hidden bg-black border-2 border-retinal-400/45 cursor-pointer group" onclick="event.stopPropagation(); openPlateLightbox('${escapeHtml(ch.plate_primary)}', '${escapeHtml(ch.plate_primary_caption)}')">
+                  <div class="relative aspect-video overflow-hidden">
+                    <img src="${escapeHtml(ch.plate_primary)}" alt="${escapeHtml(ch.plate_primary_caption)}" class="w-full h-full object-cover group-hover:scale-105 transition-transform">
+                    <span class="absolute top-2 right-2 px-2 py-0.5 rounded bg-black/80 text-amber-300 font-mono text-[9px] font-bold">Enlarge</span>
+                  </div>
+                  <div class="p-2 bg-clydeslate-950 font-mono text-[10px] text-amber-200">${escapeHtml(ch.plate_primary_caption)}</div>
+                </div>
+                <div class="sm:col-span-5 rounded-xl overflow-hidden bg-black border border-white/20 cursor-pointer group flex flex-col justify-between" onclick="event.stopPropagation(); openPlateLightbox('${escapeHtml(ch.plate_secondary)}', '${escapeHtml(ch.plate_secondary_caption)}')">
+                  <div class="relative aspect-video overflow-hidden">
+                    <img src="${escapeHtml(ch.plate_secondary)}" alt="${escapeHtml(ch.plate_secondary_caption)}" class="w-full h-full object-cover group-hover:scale-105 transition-transform">
+                  </div>
+                  <div class="p-2 bg-clydeslate-950 font-mono text-[10px] text-clydemist-300 flex-grow">${escapeHtml(ch.plate_secondary_caption)}</div>
+                </div>
+              </div>
+
+              <div class="space-y-2.5">
+                <div class="font-mono text-xs text-retinal-400 font-bold uppercase">${escapeHtml(ch.notes_title)}</div>
+                ${(ch.notes || []).map(n => `
+                  <div class="p-3.5 rounded-xl bg-clydeslate-950/90 border border-retinal-400/25 space-y-1">
+                    <span class="font-mono text-[10px] text-amber-400 font-bold uppercase block">${escapeHtml(n.tag)}</span>
+                    <h4 class="font-display text-sm font-bold text-white">${escapeHtml(n.heading)}</h4>
+                    <p class="font-sans text-xs text-clydemist-200 leading-relaxed">${escapeHtml(n.text)}</p>
+                  </div>
+                `).join('')}
+              </div>
+            </div>
+            <div class="pt-3 border-t border-white/10 flex items-center justify-between font-mono text-[11px] text-clydemist-400">
+              <span>Right Folio</span>
+              <span class="turn-hint font-bold text-amber-300">${canNext ? 'Click Right Page for Next Chapter &rarr;' : 'Click Right Page to Return to Ch. 1 &circlearrowleft;'}</span>
+            </div>
+          </div>
+        `;
+
+        if (frame) {
+          frame.classList.remove('spread-animate');
+          void frame.offsetWidth;
+          frame.classList.add('spread-animate');
+        }
+      }
+
+      window.handlePageSurfaceClick = function(event, delta) {
+        // Never hijack text selection or clicks on buttons/links/images
+        if (window.getSelection && window.getSelection().toString().trim().length > 0) return;
+        if (event.target.closest('a, button, img')) return;
+        if (delta > 0) {
+          currentSpreadIdx = (currentSpreadIdx + 1) % CHAPTERS.length;
+          renderSpreadMode();
+        } else if (delta < 0 && currentSpreadIdx > 0) {
+          currentSpreadIdx -= 1;
+          renderSpreadMode();
+        }
+      };
+
+      window.goToSpread = function(idx) {
+        if (idx < 0 || idx >= CHAPTERS.length) return;
+        currentSpreadIdx = idx;
+        renderSpreadMode();
+      };
+
+      window.setReaderMode = function(mode) {
+        currentReaderMode = mode;
+        const scrollEl = document.getElementById('chronicle-scroll-mode');
+        const spreadEl = document.getElementById('chronicle-spread-mode');
+        const btnChron = document.getElementById('btn-mode-chronicle');
+        const btnSpread = document.getElementById('btn-mode-spread');
+        if (!scrollEl || !spreadEl) return;
+
+        if (mode === 'spread') {
+          scrollEl.classList.add('hidden');
+          spreadEl.classList.remove('hidden');
+          renderSpreadMode();
+          if (btnSpread) btnSpread.className = 'px-4 py-2.5 rounded-xl bg-amber-500 text-clydeslate-950 font-extrabold inline-flex items-center gap-2 shadow transition-all';
+          if (btnChron) btnChron.className = 'px-4 py-2.5 rounded-xl bg-clydeslate-850 hover:bg-clydeslate-800 text-clydemist-200 border border-white/15 font-semibold inline-flex items-center gap-2 transition-all';
+        } else {
+          spreadEl.classList.add('hidden');
+          scrollEl.classList.remove('hidden');
+          if (btnChron) btnChron.className = 'px-4 py-2.5 rounded-xl bg-amber-500 text-clydeslate-950 font-extrabold inline-flex items-center gap-2 shadow transition-all';
+          if (btnSpread) btnSpread.className = 'px-4 py-2.5 rounded-xl bg-clydeslate-850 hover:bg-clydeslate-800 text-clydemist-200 border border-white/15 font-semibold inline-flex items-center gap-2 transition-all';
+        }
+      };
+
+      // 4. Fact vs. Tradition Filterable Ledger
+      window.filterFactLedger = function(cat) {
+        const grid = document.getElementById('fact-ledger-grid');
+        if (!grid) return;
+        const rows = cat === 'all' ? FACT_LEDGER : FACT_LEDGER.filter(r => r.category === cat);
+        grid.innerHTML = rows.map(r => `
+          <div class="p-5 rounded-2xl bg-clydeslate-900/95 border ${r.category === 'fact' ? 'border-emerald-500/35' : 'border-amber-400/40'} space-y-2 shadow-lg">
+            <div class="flex items-center justify-between gap-2">
+              <span class="px-2.5 py-0.5 rounded-full font-mono text-[10px] font-bold uppercase tracking-wider ${r.category === 'fact' ? 'bg-emerald-950 text-emerald-300 border border-emerald-500/40' : 'bg-amber-950 text-amber-300 border border-amber-500/40'}">
+                <i class="fa-solid ${r.category === 'fact' ? 'fa-circle-check' : 'fa-feather-pointed'} mr-1"></i>${escapeHtml(r.badge)}
+              </span>
+            </div>
+            <h3 class="font-display text-base sm:text-lg font-bold text-white leading-snug">${escapeHtml(r.element)}</h3>
+            <p class="font-serif text-xs sm:text-sm text-clydemist-200 leading-relaxed">${escapeHtml(r.notes)}</p>
+          </div>
+        `).join('');
+
+        ['all', 'flora', 'context'].forEach(k => {
+          const btn = document.getElementById('ledger-filter-' + k);
+          if (!btn) return;
+          if (k === cat) {
+            btn.className = 'px-3.5 py-2 rounded-xl bg-amber-500 text-clydeslate-950 font-extrabold transition-all shadow';
+          } else {
+            btn.className = 'px-3.5 py-2 rounded-xl bg-clydeslate-850 text-clydemist-200 border border-white/15 hover:bg-clydeslate-800 font-bold transition-all';
+          }
+        });
+      };
+
+      // 5. Render 10 Story Chapters
+      function renderStoryChapters() {
+        const grid = document.getElementById('story-chapters-grid');
+        if (!grid) return;
+        grid.innerHTML = STORY_CHAPTERS.map(ch => `
+          <article class="rounded-2xl overflow-hidden bg-clydeslate-900 border retinal-border flex flex-col justify-between shadow-xl group">
+            <div class="relative aspect-video bg-black overflow-hidden cursor-pointer" onclick="openPlateLightbox('${escapeHtml(ch.still)}', '${escapeHtml(ch.time)} — ${escapeHtml(ch.title)}')">
+              <img src="${escapeHtml(ch.still)}" alt="${escapeHtml(ch.title)}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy">
+              <div class="absolute top-2.5 left-2.5 flex items-center gap-1.5">
+                <span class="px-2.5 py-0.5 rounded bg-clydeslate-950/90 border border-amber-400/50 text-amber-300 font-mono text-[11px] font-bold">
+                  ${escapeHtml(ch.time)}
+                </span>
+                <span class="px-2 py-0.5 rounded bg-black/80 text-clydemist-300 font-mono text-[10px]">
+                  ${escapeHtml(ch.scenes)}
+                </span>
+              </div>
+            </div>
+            <div class="p-5 space-y-2 flex-grow">
+              <h3 class="font-display text-base sm:text-lg font-bold text-white">${escapeHtml(ch.title)}</h3>
+              <p class="font-serif text-xs sm:text-sm text-clydemist-200 leading-relaxed">${escapeHtml(ch.note)}</p>
+            </div>
+          </article>
+        `).join('');
+      }
+
+      // Keyboard Support (Esc for video modal & lightbox, Arrows in Spread mode)
+      document.addEventListener('keydown', function(e) {
+        const videoModal = document.getElementById('video-modal');
+        if (videoModal && !videoModal.classList.contains('hidden')) {
+          if (e.key === 'Escape') closeVideoModal();
+          return;
+        }
+        const lightbox = document.getElementById('plate-lightbox');
+        if (lightbox && !lightbox.classList.contains('hidden')) {
+          if (e.key === 'Escape') closePlateLightbox();
+          return;
+        }
+        if (currentReaderMode === 'spread' && !['INPUT', 'TEXTAREA'].includes((e.target && e.target.tagName) || '')) {
+          if (e.key === 'ArrowRight') { currentSpreadIdx = Math.min(CHAPTERS.length - 1, currentSpreadIdx + 1); renderSpreadMode(); }
+          else if (e.key === 'ArrowLeft') { currentSpreadIdx = Math.max(0, currentSpreadIdx - 1); renderSpreadMode(); }
+        }
+      });
+
+      // Video Modal functions
+      window.openVideoModal = function(ytId, title) {
+        const modal = document.getElementById('video-modal');
+        const iframe = document.getElementById('modal-video-iframe');
+        const titleEl = document.getElementById('modal-video-title');
+        const ytLink = document.getElementById('modal-youtube-link');
+        if (!modal || !iframe) return;
+        if (titleEl && title) titleEl.textContent = title;
+        if (ytLink && ytId) ytLink.href = `https://www.youtube.com/watch?v=${encodeURIComponent(ytId)}`;
+        iframe.src = `https://www.youtube.com/embed/${encodeURIComponent(ytId)}?autoplay=1&rel=0`;
+        modal.classList.remove('hidden');
+      };
+
+      window.closeVideoModal = function() {
+        const modal = document.getElementById('video-modal');
+        const iframe = document.getElementById('modal-video-iframe');
+        if (iframe) iframe.src = '';
+        if (modal) modal.classList.add('hidden');
+      };
+
+      window.openPlateLightbox = function(src, caption) {
+        const modal = document.getElementById('plate-lightbox');
+        const img = document.getElementById('lightbox-img');
+        const cap = document.getElementById('lightbox-caption');
+        if (!modal || !img) return;
+        img.src = src;
+        img.alt = caption || '';
+        if (cap) cap.textContent = caption || '';
+        modal.classList.remove('hidden');
+      };
+
+      window.closePlateLightbox = function() {
+        const modal = document.getElementById('plate-lightbox');
+        if (modal) modal.classList.add('hidden');
+      };
+
+      window.copyDedicatedLyrics = function() {
+        const s = window.SINGLES_DATA && window.SINGLES_DATA.bySlug && window.SINGLES_DATA.bySlug['the-cross-of-kilmuir'];
+        if (!s) return;
+        const text = (s.clean_lyrics_stanzas || []).join('\n\n') + '\n\n' + s.copyright_notice;
+        navigator.clipboard.writeText(text).then(() => {
+          const lbl = document.getElementById('label-copy-dedicated');
+          if (lbl) {
+            lbl.textContent = 'Copied to Clipboard!';
+            setTimeout(() => { lbl.textContent = 'Copy Complete Lyrics'; }, 2200);
+          }
+        });
+      };
+
+
+      window.filterFamilyRoll = function(group) {
+        const grid = document.getElementById('family-roll-grid');
+        if (!grid) return;
+        const rows = group === 'all' ? FAMILY_ROLL : FAMILY_ROLL.filter(c => c.group === group);
+        grid.innerHTML = rows.map(c => {
+          const badgeCls = c.tone === 'rose'
+            ? 'bg-rose-950/90 border-rose-400/45 text-rose-300'
+            : (c.tone === 'amber'
+              ? 'bg-amber-950/90 border-amber-400/45 text-amber-300'
+              : 'bg-emerald-950/90 border-emerald-400/45 text-emerald-300');
+          return `
+            <article class="p-5 rounded-2xl bg-clydeslate-900/95 border border-white/10 hover:border-retinal-400/45 transition-colors space-y-2.5 shadow-lg">
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <span class="font-mono text-[10px] text-amber-300 font-bold uppercase tracking-wider">${escapeHtml(c.dates)}</span>
+                <span class="px-2.5 py-0.5 rounded-full border font-mono text-[10px] font-bold uppercase ${badgeCls}">${escapeHtml(c.outcome)}</span>
+              </div>
+              <h3 class="font-display text-base sm:text-lg font-bold text-white leading-snug">${escapeHtml(c.name)}</h3>
+              <p class="font-serif text-xs sm:text-sm text-clydemist-200 leading-relaxed">${escapeHtml(c.summary)}</p>
+            </article>
+          `;
+        }).join('');
+
+        ['all', 'son', 'daughter'].forEach(k => {
+          const btn = document.getElementById('family-filter-' + k);
+          if (!btn) return;
+          if (k === group) {
+            btn.className = 'px-3.5 py-2 rounded-xl bg-amber-500 text-clydeslate-950 font-extrabold transition-all';
+          } else {
+            btn.className = 'px-3.5 py-2 rounded-xl bg-clydeslate-850 text-clydemist-200 border border-white/15 hover:bg-clydeslate-800 font-bold transition-all';
+          }
+        });
+      };
+
+      renderHeroStills();
+      filterFamilyRoll('all');
+      renderScrollingChronicle();
+      filterFactLedger('all');
+      renderStoryChapters();
+    })();
+  </script>
+  <script src="../../assets/js/bard-notes.js?v=20260920b"></script>
+</body>
+</html>
