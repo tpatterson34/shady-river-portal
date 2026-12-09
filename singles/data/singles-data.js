@@ -2346,7 +2346,7 @@
       "bpm": 72,
       "duration": "05:33",
       "release_year": 2026,
-      "release_date_display": "December 7, 2026 (12/07/2026)",
+      "release_date_display": "December 9, 2026 (12/09/2026)",
       "release_status": "Official Audio & Music Video Out Now",
       "hasHistoryBook": true,
       "historyBookTitle": "HMY Iolaire & The Beasts of Holm Interactive Historical Chronicle (1914–2019)",
@@ -2386,7 +2386,7 @@
       "hero_art_caption_label": "Biastan Thuilm (The Beasts of Holm) • Stornoway, Isle of Lewis, Jan 1, 1919",
       "hero_art_caption_title": "John Finlay Macleod Bracing the Hempen Hawser, HMY Iolaire in the Surf & Painted Wooden Horse in the Kelp",
       "media": {
-            "youtubeVideoUrl": "https://youtu.be/Ej-MhBASSow",
+            "youtubeVideoUrl": "https://youtu.be/ZFxk827iM1U",
             "spotifyUrl": "[INSERT_SPOTIFY_URL_OR_LEAVE_PENDING]",
             "appleMusicUrl": "[INSERT_APPLE_MUSIC_URL_OR_LEAVE_PENDING]",
             "amazonMusicUrl": "[INSERT_AMAZON_MUSIC_URL_OR_LEAVE_PENDING]"
