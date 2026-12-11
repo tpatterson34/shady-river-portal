@@ -1889,8 +1889,8 @@ window.DISCOGRAPHY_DATA = {
         "https://theshadyriverbard.substack.com/p/the-liner-notes-devalued",
         "https://theshadyriverbard.substack.com/p/the-liner-notes-the-ghost-rig",
         "https://theshadyriverbard.substack.com/p/the-liner-notes-the-digital-dustbowl",
-        null,
-        null,
+        "https://theshadyriverbard.substack.com/p/the-liner-notes-universal-extreme",
+        "https://theshadyriverbard.substack.com/p/the-liner-notes-your-grandfathers",
         null,
         null
       ],
@@ -1914,8 +1914,8 @@ window.DISCOGRAPHY_DATA = {
         "JZThoE4YYYo",
         "nxXutbyxcOY",
         "bfevKaagTwI",
-        "https://music.youtube.com/watch?v=dVWceVoJNqk&list=OLAK5uy_nYNUpq3Jnxfw0WoeGWwHe2D0EaakXXr-k",
-        "https://music.youtube.com/watch?v=r0qqDg4g2VM&list=OLAK5uy_nYNUpq3Jnxfw0WoeGWwHe2D0EaakXXr-k",
+        "6NH0lNU4gCQ",
+        "DvWdkG_oQw8",
         "https://music.youtube.com/watch?v=24ZkYOiaHT8&list=OLAK5uy_nYNUpq3Jnxfw0WoeGWwHe2D0EaakXXr-k",
         "https://music.youtube.com/watch?v=8lUsLD-A0_g&list=OLAK5uy_nYNUpq3Jnxfw0WoeGWwHe2D0EaakXXr-k"
       ]
