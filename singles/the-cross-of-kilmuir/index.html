@@ -12,7 +12,7 @@
   <!-- Open Graph -->
   <meta property="og:type" content="music.song">
   <meta property="og:title" content="The Cross of Kilmuir (Flora's Return) — Interactive Historical Chronicle | The Shady River Bard">
-  <meta property="og:description" content="1774–1790 (Isle of Skye to North Carolina, Nova Scotia & Home Again): Explore the 8-chapter interactive chronicle, 7-child family roll, and 35mm cinema gallery. Video premiering Saturday, Dec 12, 2026.">
+  <meta property="og:description" content="1774–1790 (Isle of Skye to North Carolina, Nova Scotia & Home Again): Watch the official music video and explore the 8-chapter interactive chronicle, 7-child family roll, and 35mm cinema gallery.">
   <meta property="og:image" content="https://theshadyriverbard.com/singles/assets/art/the-cross-of-kilmuir-banner.webp">
   <meta property="og:url" content="https://theshadyriverbard.com/singles/the-cross-of-kilmuir/">
   <meta property="og:site_name" content="The Shady River Bard">
@@ -193,15 +193,23 @@
     </div>
   </aside>
 
-  <!-- PREMIERE / ARCHIVAL RIBBON -->
-  <div class="bg-gradient-to-r from-amber-950/95 via-clydeslate-900 to-amber-950/95 border-b border-amber-400/45 px-4 py-2.5 text-center">
+  <!-- OFFICIAL RELEASE RIBBON -->
+  <div class="bg-gradient-to-r from-red-950/95 via-clydeslate-900 to-amber-950/95 border-b border-red-500/45 px-4 py-2.5 text-center">
     <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-center gap-2 sm:gap-4 font-mono text-xs">
-      <span class="px-2.5 py-0.5 rounded-full bg-amber-400 text-clydeslate-950 font-extrabold uppercase tracking-wider shadow">
-        <i class="fa-solid fa-film mr-1" aria-hidden="true"></i>Video Premiering Saturday, Dec 12
+      <span class="px-2.5 py-0.5 rounded-full bg-red-600 text-white font-extrabold uppercase tracking-wider shadow">
+        <i class="fa-solid fa-circle-play mr-1" aria-hidden="true"></i>Official Video Out Now
       </span>
       <span class="text-amber-100 font-semibold">
-        Inspired &amp; Researched With <strong class="text-white">Bob McNair (@bobmcnair9234)</strong> &bull; Explore Flora MacDonald&rsquo;s 1774–1790 Historical Chronicle &amp; 35mm Cinema Preview Below
+        Inspired &amp; Researched With <strong class="text-white">Bob McNair (@bobmcnair9234)</strong> &bull; Watch the Official Music Video &amp; Explore Flora MacDonald&rsquo;s 1774–1790 Chronicle
       </span>
+      <button
+        type="button"
+        onclick="openVideoModal('OZGVJVoE_qU', 'The Cross of Kilmuir (Flora\'s Return)')"
+        class="px-3 py-1 rounded-lg bg-red-600 hover:bg-red-500 text-white font-bold transition-colors shadow inline-flex items-center gap-1.5"
+      >
+        <i class="fa-solid fa-play text-[10px]" aria-hidden="true"></i>
+        <span>Watch Video</span>
+      </button>
       <a href="#historical-chronicle" class="px-3 py-1 rounded-lg bg-clydeslate-950/90 hover:bg-clydeslate-900 text-amber-300 border border-amber-400/50 font-bold transition-colors">
         Read Chronicle &darr;
       </a>
@@ -238,6 +246,14 @@
       <div class="flex items-center gap-2">
         <button
           type="button"
+          onclick="openVideoModal('OZGVJVoE_qU', 'The Cross of Kilmuir (Flora\'s Return)')"
+          class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-lg bg-red-600 hover:bg-red-500 text-white font-mono text-xs font-extrabold transition-all shadow-md"
+        >
+          <i class="fa-solid fa-play text-[10px]" aria-hidden="true"></i>
+          <span>Watch Video</span>
+        </button>
+        <button
+          type="button"
           onclick="window.openBardNoteModal && window.openBardNoteModal(this.dataset.song, 'Singles Vault', 11)"
           data-song="The Cross of Kilmuir (Flora's Return)"
           class="hidden sm:inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-amber-500/15 hover:bg-amber-500 text-amber-300 hover:text-clydeslate-950 border border-amber-400/50 font-mono text-xs font-bold transition-all shadow-md"
@@ -245,7 +261,7 @@
           <i class="fa-regular fa-envelope text-xs" aria-hidden="true"></i>
           <span>Message the Bard</span>
         </button>
-        <a href="#historical-chronicle" class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-lg bg-amber-500 hover:bg-amber-400 text-clydeslate-950 font-mono text-xs font-extrabold transition-all shadow-md">
+        <a href="#historical-chronicle" class="hidden md:inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-lg bg-amber-500 hover:bg-amber-400 text-clydeslate-950 font-mono text-xs font-extrabold transition-all shadow-md">
           <i class="fa-solid fa-scroll text-xs" aria-hidden="true"></i>
           <span>Read Dossier</span>
         </a>
@@ -269,8 +285,8 @@
                 <i class="fa-solid fa-scroll text-peat-500" aria-hidden="true"></i>
                 <span>STANDALONE SINGLE 11 // 1774–1790 FLORA MACDONALD &bull; SKYE, CAROLINA &amp; NOVA SCOTIA</span>
               </span>
-              <span class="px-3 py-1 rounded-full bg-amber-500 text-clydeslate-950 font-mono text-[11px] font-extrabold uppercase shadow">
-                <i class="fa-solid fa-film mr-1" aria-hidden="true"></i>Premiering Sat, Dec 12
+              <span class="px-3 py-1 rounded-full bg-red-600 text-white font-mono text-[11px] font-extrabold uppercase shadow">
+                <i class="fa-solid fa-circle-play mr-1" aria-hidden="true"></i>Official Video Out Now
               </span>
               <span class="px-2.5 py-1 rounded-full bg-clydeslate-850 border border-white/10 text-clydemist-300 font-mono text-[11px]">
                 E Minor &bull; 74 BPM &bull; 06:55
@@ -298,6 +314,25 @@
 
             <!-- Hero Action Bar -->
             <div class="flex flex-wrap items-center gap-3 pt-1">
+              <button
+                type="button"
+                onclick="openVideoModal('OZGVJVoE_qU', 'The Cross of Kilmuir (Flora\'s Return)')"
+                class="px-5 py-2.5 rounded-xl bg-red-600 hover:bg-red-500 text-white font-mono text-xs font-extrabold inline-flex items-center gap-2 shadow-xl transition-all hover:scale-105"
+              >
+                <i class="fa-solid fa-play" aria-hidden="true"></i>
+                <span>Watch Official Video</span>
+              </button>
+
+              <a
+                href="https://www.youtube.com/watch?v=OZGVJVoE_qU"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="px-4 py-2.5 rounded-xl bg-clydeslate-850 hover:bg-clydeslate-800 text-white border border-red-500/40 font-mono text-xs font-bold inline-flex items-center gap-2 transition-colors"
+              >
+                <i class="fa-brands fa-youtube text-red-500 text-sm" aria-hidden="true"></i>
+                <span>YouTube &#8599;</span>
+              </a>
+
               <a
                 href="#historical-chronicle"
                 class="px-5 py-2.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-clydeslate-950 font-mono text-xs font-extrabold inline-flex items-center gap-2 shadow-xl transition-all hover:scale-105"
@@ -371,9 +406,13 @@
                 >
                 <div class="absolute inset-0 bg-gradient-to-t from-clydeslate-950 via-clydeslate-950/20 to-transparent"></div>
                 <div class="absolute top-3 left-3 flex items-center gap-2">
-                  <span class="px-3 py-1 rounded-lg bg-amber-500 text-clydeslate-950 font-mono text-[11px] font-extrabold uppercase shadow-lg">
-                    <i class="fa-solid fa-film mr-1" aria-hidden="true"></i>Premiering Sat, Dec 12
-                  </span>
+                  <button
+                    type="button"
+                    onclick="event.stopPropagation(); openVideoModal('OZGVJVoE_qU', 'The Cross of Kilmuir (Flora\'s Return)')"
+                    class="px-3 py-1 rounded-lg bg-red-600 hover:bg-red-500 text-white font-mono text-[11px] font-extrabold uppercase shadow-lg transition-colors"
+                  >
+                    <i class="fa-solid fa-play mr-1" aria-hidden="true"></i>Watch Video
+                  </button>
                 </div>
                 <div class="absolute top-3 right-3">
                   <span class="px-2.5 py-1 rounded-lg bg-black/75 text-amber-300 font-mono text-[10px] font-bold">
@@ -695,12 +734,19 @@
               Scene-by-Scene Visual Architecture (06:55)
             </h2>
             <p class="font-serif text-sm sm:text-base text-clydemist-200 leading-relaxed">
-              Preview all eleven visual chapters from the 78-scene 35mm cinema music video (<strong class="text-amber-300">Premiering Saturday, December 12, 2026</strong>). Click any frame below to inspect it in high resolution.
+              Explore all eleven visual chapters from the 78-scene 35mm cinema music video (<strong class="text-amber-300">Out Now</strong>). Click any frame below to inspect it in high resolution.
             </p>
           </div>
-          <span class="px-3.5 py-2 rounded-xl bg-amber-500/15 border border-amber-400/40 text-amber-300 font-mono text-xs font-bold shrink-0">
-            <i class="fa-solid fa-film mr-1.5" aria-hidden="true"></i>78 Scenes &bull; 35mm Kodak Vision3 500T Look
-          </span>
+          <div class="flex flex-wrap items-center gap-2 shrink-0">
+            <button
+              type="button"
+              onclick="openVideoModal('OZGVJVoE_qU', 'The Cross of Kilmuir (Flora\'s Return)')"
+              class="px-4 py-2 rounded-xl bg-red-600 hover:bg-red-500 text-white font-mono text-xs font-extrabold inline-flex items-center gap-2 shadow transition-colors"
+            >
+              <i class="fa-solid fa-play text-[10px]" aria-hidden="true"></i>
+              <span>Watch Official Video</span>
+            </button>
+          </div>
         </div>
 
         <div id="story-chapters-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
@@ -710,38 +756,46 @@
     </section>
 
     <!-- =================================================================== -->
-    <!-- 7. VIDEO PREMIERE CARD, THE BARD'S STORY & COMPLETE LYRICS          -->
+    <!-- 7. OFFICIAL CINEMA VIDEO, THE BARD'S STORY & COMPLETE LYRICS        -->
     <!-- =================================================================== -->
     <section id="single-vault-card" class="py-16 sm:py-20 bg-clydeslate-950 scroll-mt-16">
       <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
 
-        <!-- Video Premiere Banner Card -->
-        <div class="rounded-3xl overflow-hidden bg-clydeslate-900 border-2 border-amber-400/50 shadow-2xl">
-          <div class="relative aspect-video w-full overflow-hidden bg-clydeslate-950">
+        <!-- Official Cinema Music Video Card -->
+        <div class="rounded-3xl overflow-hidden bg-clydeslate-900 border-2 retinal-border retinal-glow shadow-2xl">
+          <div class="relative aspect-video w-full overflow-hidden bg-clydeslate-950 group cursor-pointer" onclick="openVideoModal('OZGVJVoE_qU', 'The Cross of Kilmuir (Flora\'s Return)')">
             <img
               src="assets/art/the-cross-of-kilmuir-banner.webp"
               alt="On the rain-slicked oak quarterdeck of the armed sailing ship Lord Dunmore approaching dark basalt cliffs crowned by the Cross of Kilmuir in autumn 1779, resolute 57-year-old Flora MacDonald stands unbowed in a dark wool cloak beside a glowing brass storm lantern with her broken left forearm resting in a clean white linen sling, while an open iron-bound sea chest holding her 44-year folded white linen shroud sits beside stationary Border Collie Cuillin."
-              class="w-full h-full object-cover opacity-75"
+              class="w-full h-full object-cover opacity-80 group-hover:scale-105 transition-transform duration-500"
             >
-            <div class="absolute inset-0 bg-gradient-to-t from-clydeslate-950 via-clydeslate-950/60 to-black/45 flex flex-col items-center justify-center p-6 text-center space-y-4">
-              <span class="px-4 py-1.5 rounded-full bg-amber-400 text-clydeslate-950 font-mono text-xs sm:text-sm font-extrabold uppercase tracking-widest shadow-lg">
-                <i class="fa-solid fa-film mr-1.5" aria-hidden="true"></i>Official 35mm Cinema Music Video &bull; Premiering Saturday, Dec 12, 2026
+            <div class="absolute inset-0 bg-gradient-to-t from-clydeslate-950 via-clydeslate-950/50 to-black/40 flex flex-col items-center justify-center p-6 text-center space-y-4">
+              <span class="px-4 py-1.5 rounded-full bg-red-600 text-white font-mono text-xs sm:text-sm font-extrabold uppercase tracking-widest shadow-lg">
+                <i class="fa-solid fa-circle-play mr-1.5" aria-hidden="true"></i>Official 24fps Cinema Music Video &bull; Out Now
               </span>
               <h3 class="font-display text-2xl sm:text-4xl font-extrabold text-white max-w-2xl">
                 The Cross of Kilmuir (Flora&rsquo;s Return)
               </h3>
               <p class="font-serif text-xs sm:text-base text-slate-200 max-w-xl">
-                Mastered in 24fps North Atlantic Storm-Slate &amp; White-Linen Chiaroscuro (06:55) with solo Scottish female mezzo-soprano, smallpipes, Celtic harp, fiddle, cello, and acoustic guitar. Subscribe on YouTube or message the Bard to catch Saturday&rsquo;s premiere!
+                Mastered in 24fps North Atlantic Storm-Slate &amp; White-Linen Chiaroscuro (06:55) with solo Scottish female mezzo-soprano, smallpipes, Celtic harp, fiddle, cello, and acoustic guitar. Click below to watch in the full-screen cinema modal player or open directly on YouTube.
               </p>
-              <div class="flex flex-wrap items-center justify-center gap-3 pt-2">
+              <div class="flex flex-wrap items-center justify-center gap-3 pt-2" onclick="event.stopPropagation()">
+                <button
+                  type="button"
+                  onclick="openVideoModal('OZGVJVoE_qU', 'The Cross of Kilmuir (Flora\'s Return)')"
+                  class="px-5 py-2.5 rounded-xl bg-red-600 hover:bg-red-500 text-white font-mono text-xs font-extrabold inline-flex items-center gap-2 shadow-xl transition-all hover:scale-105"
+                >
+                  <i class="fa-solid fa-play" aria-hidden="true"></i>
+                  <span>Play Official Music Video</span>
+                </button>
                 <a
-                  href="https://www.youtube.com/@TheShadyRiverBard"
+                  href="https://www.youtube.com/watch?v=OZGVJVoE_qU"
                   target="_blank"
                   rel="noopener noreferrer"
-                  class="px-4 py-2.5 rounded-xl bg-red-600 hover:bg-red-500 text-white font-mono text-xs font-extrabold inline-flex items-center gap-2 shadow transition-colors"
+                  class="px-4 py-2.5 rounded-xl bg-clydeslate-950/90 hover:bg-clydeslate-900 text-white border border-white/25 font-mono text-xs font-bold inline-flex items-center gap-2 shadow transition-colors"
                 >
-                  <i class="fa-brands fa-youtube text-sm" aria-hidden="true"></i>
-                  <span>Follow @TheShadyRiverBard &#8599;</span>
+                  <i class="fa-brands fa-youtube text-red-500 text-sm" aria-hidden="true"></i>
+                  <span>Watch on YouTube &#8599;</span>
                 </a>
                 <button
                   type="button"
@@ -817,6 +871,58 @@
 
   </main>
 
+  <!-- ACCESSIBLE IN-PAGE VIDEO PLAYER MODAL -->
+  <div
+    id="video-modal"
+    onclick="if(event.target === this) closeVideoModal()"
+    class="fixed inset-0 z-50 hidden bg-black/85 backdrop-blur-sm flex items-center justify-center p-4"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modal-video-title"
+  >
+    <div class="relative w-full max-w-4xl rounded-2xl overflow-hidden bg-clydeslate-950 border-2 retinal-border shadow-2xl">
+      <div class="p-4 border-b border-white/10 flex items-center justify-between gap-4">
+        <h3 id="modal-video-title" class="font-display text-sm sm:text-base font-bold text-white truncate">
+          The Cross of Kilmuir (Flora&rsquo;s Return)
+        </h3>
+        <div class="flex items-center gap-2">
+          <a
+            id="modal-youtube-link"
+            href="https://www.youtube.com/watch?v=OZGVJVoE_qU"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="px-3.5 py-1.5 rounded-lg bg-red-600 hover:bg-red-500 text-white flex items-center gap-2 font-mono text-xs font-bold transition-all shadow-md"
+            title="Watch on YouTube (Cast to TV, Like, and Comment)"
+            aria-label="Watch on YouTube"
+          >
+            <i class="fa-brands fa-youtube text-white text-sm" aria-hidden="true"></i>
+            <span>Watch on YouTube</span>
+            <i class="fa-solid fa-arrow-up-right-from-square text-[10px] opacity-80" aria-hidden="true"></i>
+          </a>
+          <button
+            type="button"
+            onclick="closeVideoModal()"
+            class="px-3 py-1.5 rounded-lg bg-clydeslate-850 hover:bg-clydeslate-800 text-white font-mono text-xs font-bold"
+            aria-label="Close video player"
+          >
+            Close [Esc]
+          </button>
+        </div>
+      </div>
+      <div class="relative aspect-video w-full bg-black">
+        <iframe
+          id="modal-video-iframe"
+          class="w-full h-full"
+          src=""
+          title="The Cross of Kilmuir (Flora's Return) Official Music Video Player"
+          frameborder="0"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          allowfullscreen
+        ></iframe>
+      </div>
+    </div>
+  </div>
+
   <!-- LIGHTBOX MODAL FOR BOOK PLATES & CINEMA STILLS -->
   <div
     id="plate-lightbox"
@@ -865,7 +971,7 @@
   </footer>
 
   <script src="../../assets/js/a11y.js"></script>
-  <script src="../data/singles-data.js?v=20261209_11"></script>
+  <script src="../data/singles-data.js?v=20261212_11"></script>
   <script>
     (function() {
       const CHAPTERS = [{"num": "01", "id": "chapter-01", "nav_label": "01. Skye & Baliol (1773–74)", "folio_header": "CHAPTER I // BEYOND THE SUMMER RAIN OF 1746", "era_stamp": "September 1773 – August 1774 • Kingsburgh House (Skye) & Campbeltown Quay", "classification": "DOCUMENTED FACT", "classification_tone": "emerald", "title": "When Skye Could No Longer Feed Its Own Heroine (Age 52)", "drop_lead": "Born in 1722 at Milton on South Uist, Flora MacDonald (Fionnghal NicDhòmhnaill) became famous across Europe at age twenty-four in June 1746 for disguising fugitive Prince Charles Edward Stuart as her spinning-maid 'Betty Burke' and rowing him 'over the sea to Skye.'", "body_paragraphs": ["Yet fame paid no landlord's ledger. After imprisonment at Dunstaffnage Castle and before the Tower of London, Flora won release under the 1747 Act of Indemnity and married Allan MacDonald of Kingsburgh in November 1750, bearing seven children (five sons and two daughters).", "By the early 1770s, traditional Highland tacksmen and sub-tenants across Skye faced ruthless clan-chief rack-rents, failed harvests, cattle disease (murrain), and the 1772 Ayr Bank collapse. When Dr. Samuel Johnson and James Boswell stayed with Flora and Allan at Kingsburgh on September 12–13, 1773—sleeping in the very bedstead the Prince had used twenty-seven years earlier—Allan whispered frankly that they were preparing to leave Scotland for America.", "In August 1774, at age fifty-two, Flora kissed her youngest children goodbye in trusted Scottish care, boarded the emigrant ship Baliol at Campbeltown, Kintyre alongside Allan and their older children, and sailed west across the Atlantic carrying one neatly folded white linen sheet inside her oak travelling chest."], "primary_source_box": {"badge": "VERBATIM EYEWITNESS // JAMES BOSWELL AT KINGSBURGH (SEPT 13, 1773)", "quote": "\"She is a little woman, of a genteel appearance, and uncommonly mild and well-bred... To see Dr. Samuel Johnson salute Miss Flora MacDonald was a wonderful romantic scene to me.\"", "citation": "— James Boswell, The Journal of a Tour to the Hebrides (1773 / pub. 1785)"}, "lyric_echo": "We survived the red heather, then factors raised rent / Till our silver was gone and our cattle were spent / At fifty-two summers from Campbeltown quay / We boarded the Baliol for the Carolina sea", "plate_primary": "assets/stills/film-s13-campbeltown-quay-baliol.webp", "plate_primary_caption": "Plate I: August 1774 — 52-Year-Old Flora MacDonald & Allan Boarding the Emigrant Ship Baliol at Campbeltown Quay", "plate_secondary": "assets/stills/05-young-flora-1746.webp", "plate_secondary_caption": "Archival Portrait Study: Young Flora MacDonald at 24 (Summer 1746) — The Legend Before Twenty-Eight Winters Passed", "notes_title": "Dramatis Personae & Two-Era Visual Design", "notes": [{"tag": "TWO-ERA FLORA // AGE 24 → 52–57", "heading": "Fionnghal NicDhòmhnaill (1722–1790)", "text": "The film contrasts radiant 24-year-old Flora in 1746 rain with 52-to-57-year-old Flora crossing two oceans with unbroken spine and silver-threaded braid."}, {"tag": "HUSBAND & OFFICER // KINGSBURGH", "heading": "Allan MacDonald of Kingsburgh (d. 1792)", "text": "Pushed off Skye by rack-rents, captured at Moore's Creek Bridge, exchanged in Aug 1777, and held on active duty in Nova Scotia until 1784."}, {"tag": "PORCH CO-CREATION // SILENT WITNESS", "heading": "Bob McNair (@bobmcnair9234) & Cuillin", "text": "Sparked by Bob McNair's notes and Kilmuir photographs; stationary Border Collie Cuillin keeps quiet vigil from Skye to Cape Fear and back."}]}, {"num": "02", "id": "chapter-02", "nav_label": "02. Killiegrey, NC (1774–75)", "folio_header": "CHAPTER II // CAPE FEAR LONGLEAF PINES & KILLIEGREY", "era_stamp": "Autumn 1774 – Winter 1775 • Wilmington, Cross Creek & Cheek's Creek, North Carolina", "classification": "DOCUMENTED FACT", "classification_tone": "emerald", "title": "A Gaelic Colony in the Longleaf Pines of North Carolina", "drop_lead": "Stepping ashore at Wilmington, North Carolina in the autumn of 1774, Flora and Allan were greeted with bagpipes, banquets, and Highland balls up the Cape Fear River to Cross Creek (modern Fayetteville)—then home to 10,000–20,000 Gaelic-speaking Highlanders.", "body_paragraphs": ["Seeking fertile upland soil away from coastal fevers, Allan purchased a 550-acre plantation complete with a dwelling house, gristmill, and orchards along Cheek's Creek in Anson County (present-day Montgomery County, in the Uwharrie foothills), naming their new home Killiegrey (Killegray).", "For barely twelve months, Flora believed the long storm of her life had finally cleared—a fresh timber hearth under southern pines where their children might prosper free of Skye's crushing leases.", "Then in April 1775, musket fire echoed north at Lexington and Concord. Within weeks, armed neighborhood committees were riding down muddy pine lanes demanding signatures against the King."], "primary_source_box": {"badge": "FLORA MACDONALD'S OWN WORDS // MEMORIAL TO SIR JOHN MACPHERSON (1789)", "quote": "\"We arrived in North Carolina in the end of the year 1774... flatt'ring ourselves with the hopes of living quietly and comfortably in that plentiful Country; when alas! scarce had we got seated in our new purchase, when the whole Continent was thrown into Confusion.\"", "citation": "— Flora MacDonald's Memorial (1789)"}, "lyric_echo": "From the Cape Fear pine shadows to northern white foam / Keep the sheet for my burying, carry me home", "plate_primary": "assets/stills/film-s26-cape-fear-longleaf-pines.webp", "plate_primary_caption": "Plate II: Autumn 1774 — Tall Rain-Soaked Longleaf Pines Along North Carolina's Cape Fear & Cheek's Creek Backcountry", "plate_secondary": "assets/stills/film-s04-folding-white-linen.webp", "plate_secondary_caption": "35mm Cinema Frame: Folding the 1746 White Handwoven Linen Sheet Carefully Inside the Iron-Bound Oak Travelling Chest", "notes_title": "Three Realities of Cape Fear Highland Settlement", "notes": [{"tag": "CROSS CREEK // FAYETTEVILLE, NC", "heading": "Largest Gaelic Colony Outside Scotland", "text": "Between 1739 and 1775, over ten thousand displaced Highlanders settled up the Cape Fear River—where Gaelic sermons were preached well into the 1800s."}, {"tag": "550 ACRES ON CHEEK'S CREEK", "heading": "Killiegrey Plantation (1775)", "text": "Located in today's Montgomery County, NC, Killiegrey represented the last family savings Allan and Flora could scrape together after leaving Skye."}, {"tag": "TWELVE MONTHS OF PEACE", "heading": "Caught in Someone Else's Civil War", "text": "Arriving in late 1774 meant the MacDonalds had barely unpacked their trunks when the American Revolution tore North Carolina apart in spring 1775."}]}, {"num": "03", "id": "chapter-03", "nav_label": "03. The Highland Oath (1776)", "folio_header": "CHAPTER III // WHY CULLODEN FAMILIES WORE KING GEORGE'S COAT", "era_stamp": "January – February 1776 • Cross Creek Square (Fayetteville, North Carolina)", "classification": "HISTORICAL ANALYSIS", "classification_tone": "emerald", "title": "Bound by Iron & Scripture: Decoding the Great Highland Paradox", "drop_lead": "Scottish contributor Bob McNair asked the question that stops every thoughtful student of history cold: Why on earth did Highlanders—whose kin had bled against Hanoverian redcoats at Culloden thirty years earlier—fight as Loyalists for King George III in 1776?", "body_paragraphs": ["The answer was never fondness for London politicians. First stood the Unbreakable Highland Oath (mionnan): under the 1747 Indemnity pardons, and again before boarding emigrant ships for Crown land grants in North Carolina, Highlanders swore a solemn oath before Almighty God never again to raise steel against the Crown. In traditional Gaelic morality, breaking a sworn word meant mortal dishonor.", "Second came Crown land grants versus coastal Whig planters: royal governors had offered tax exemptions and guaranteed backcountry titles, while North Carolina's Revolutionary leadership was dominated by English-descended coastal planters who frequently distrusted Gaelic newcomers.", "Third was the fresh memory of Culloden's ashes: older men like Allan MacDonald had seen the full crushing weight of the British Empire firsthand in 1746 and feared rebellion would end once more in gallows and burned homesteads. In mid-February 1776, ~1,600 Highlanders rallied in Cross Creek square—where tradition recalls 53-year-old Flora addressing the clansmen in Gaelic before Allan and son Alexander marched toward the coast."], "primary_source_box": {"badge": "THE FOUR CONVERGING TRUTHS // ANSWERING BOB MCNAIR'S QUESTION", "quote": "1. Sacred Sworn Oath of Allegiance (mionnan) taken before God on Scripture & iron.\n2. Crown land-grant titles & tax exemptions vs. coastal planter distrust.\n3. Living memory of 1746 Culloden's imperial retribution.\n4. Royal Governor Josiah Martin's commissions & 200-acre bounties in the 84th Royal Highland Emigrants.", "citation": "— Cape Fear Highland Loyalist Historiography & Cross Creek Records (Feb 1776)"}, "lyric_echo": "Folks ask why our men wore King George's red coat / They had sworn on the Word when we stepped on that boat", "plate_primary": "assets/stills/film-s15-killiegrey-oath.webp", "plate_primary_caption": "Plate III: February 1776 — Candlelit Reckoning at Killiegrey Farmhouse Before Allan & Alexander March Toward Cross Creek", "plate_secondary": "assets/stills/film-s05-factor-rent-ledger.webp", "plate_secondary_caption": "35mm Cinema Frame: The Factor's Rent Ledger That Drove Ten Thousand Displaced Highlanders Across the Atlantic", "notes_title": "Understanding Highland Loyalist Conscience", "notes": [{"tag": "GAELIC COVENANT // MIONNAN", "heading": "A Sworn Word Could Never Be Broken", "text": "Having sworn allegiance on Scripture to keep their families alive after 1746 and to board ships in 1774, Highlanders treated perjury as spiritual ruin."}, {"tag": "BACKCOUNTRY VS. TIDEWATER", "heading": "Protecting a Second Hard-Won Home", "text": "Having just lost ancestral Skye leases to landlords, Cape Fear Gaels believed royal patents were the sole legal guarantee of their Carolina farms."}, {"tag": "CROSS CREEK MUSTER // FEB 1776", "heading": "1,600 Highlanders With Barely 500 Muskets", "text": "Outgunned from day one, more than two-thirds of the Loyalist column marched toward Wilmington armed only with broadswords and dirks."}]}, {"num": "04", "id": "chapter-04", "nav_label": "04. Moore's Creek (Feb 27)", "folio_header": "CHAPTER IV // THREE MINUTES ON THE TALLOW-GREASED BEAMS", "era_stamp": "5:00 AM, Tuesday, February 27, 1776 • Widow Moore's Creek Bridge (Currie, NC)", "classification": "DOCUMENTED BATTLE RECORD", "classification_tone": "emerald", "title": "Soft Soap, Beef Tallow, and \"King George and Broadswords!\"", "drop_lead": "When aged commander Brig. Gen. Donald MacDonald fell ill on the march toward Wilmington, fierce young Lt. Col. Donald MacLeod led the ~1,600 Highlanders—only ~500 carrying muskets—toward the dark cypress swamp crossing at Widow Moore's Creek.", "body_paragraphs": ["Waiting 18 miles north of Wilmington were ~1,000 North Carolina Patriots under Colonels Richard Caswell and Alexander Lillington. Overnight, Caswell pulled a devastating ruse: leaving campfires burning on the west bank as bait, he withdrew across the narrow wooden bridge, stripped off most of the pine flooring planks, coated the two bare bark-peeled log stringers with soft soap and rendered beef tallow, and trained earthwork muskets plus two artillery pieces ('Old Mother Covington and her daughter') straight down the bottleneck.", "One hour before dawn on February 27, 1776, mistaking the empty camp for a retreat, Capt. John Campbell and Lt. Col. MacLeod shouted the watchword—'King George and Broadswords!'—and charged onto the greased logs in pitch darkness.", "Men slipped instantly into the deep black swamp creek while grape-shot and volley fire tore down the bridge. Within three dreadful minutes, MacLeod fell pierced by over twenty balls, 30–50 Highlanders lay dead or drowning, and ~850 men—including Allan MacDonald and son Alexander—were captured within days and marched off to prisons in Halifax (NC), Virginia, Reading (PA), and Philadelphia."], "primary_source_box": {"badge": "MILITARY DISPATCH // BATTLE OF MOORE'S CREEK BRIDGE (FEB 27, 1776)", "quote": "Patriot militia stripped the pine planks, greased the bare log stringers with soft soap and beef tallow, and opened canister and musket fire at point-blank range. In three minutes the Loyalist Highland rising in North Carolina was shattered—accelerating the Halifax Resolves two months later.", "citation": "— North Carolina Revolutionary War Records & Moore's Creek National Battlefield Archive"}, "lyric_echo": "Before dawn at Moore's Creek rebels stripped every plank / Greased the stringers with tallow and fired from the bank / Three minutes of grape shot tore Killiegrey's dream / And they marched my dear Allan in chains from that stream", "plate_primary": "assets/stills/film-s17-moores-creek-bridge.webp", "plate_primary_caption": "Plate IV: 5:00 AM, February 27, 1776 — Pre-Dawn Mist Over the Dismantled Timber Bridge Across Widow Moore's Creek Swamp", "plate_secondary": "assets/stills/film-s18-tallow-stringers.webp", "plate_secondary_caption": "35mm Cinema Frame: Bare Bark-Peeled Pine Log Stringers Smeared Slick With Soft Soap & Beef Tallow", "notes_title": "Three Minutes That Changed Two Nations", "notes": [{"tag": "THE SWAMP TRAP // FEB 27, 1776", "heading": "Greased Logs & Swivel Cannon", "text": "Forced to edge single-file across soapy wet beams in pre-dawn fog, broadsword-armed Highlanders had zero chance against entrenched grapeshot."}, {"tag": "850 HIGHLANDERS CAPTURED", "heading": "Allan & Alexander Marched in Chains", "text": "Allan MacDonald and his son Alexander were marched north across four colonies into roughly eighteen months of captivity ending in Reading and Philadelphia."}, {"tag": "THE LEXINGTON OF THE SOUTH", "heading": "Crushing Royal Rule in North Carolina", "text": "The Patriot victory ended British control of North Carolina for years and directly propelled the Halifax Resolves calling for American independence."}]}, {"num": "05", "id": "chapter-05", "nav_label": "05. Killiegrey Alone (1776–78)", "folio_header": "CHAPTER V // CONFISCATION, RAIDERS & THE LINEN IN THE CHEST", "era_stamp": "Spring 1776 – Spring 1778 • Killiegrey & Ingram's Plantation, North Carolina", "classification": "DOCUMENTED + MYTH-BUSTER", "classification_tone": "amber", "title": "Interrogated, Plundered, and Unbroken for Two Winters Alone", "drop_lead": "While Allan and son Alexander spent ~18 months behind prison walls in Halifax (NC), Virginia, Reading, and Philadelphia—and son James fought in the British Legion—54-year-old Flora MacDonald stood alone in hostile backcountry alongside her married daughter Anne.", "body_paragraphs": ["Summoned on horseback before the North Carolina Committee of Safety to answer for her role at Cross Creek, Flora faced sharp interrogation with such cool, dignified composure—recorded even by unsympathetic contemporaries as 'spirited behaviour'—that the committee declined to jail her.", "Yet North Carolina's 1777 Confiscation Acts stripped Loyalists of everything they owned. Armed bands raided Killiegrey, carried off Flora's silver plate and livestock, ransacked her rooms, and drove her from her own threshold into cramped rented quarters while typhus and war privation swept the backcountry.", "Historical Myth-Buster: local 20th-century North Carolina folklore pointed to two small fieldstone graves near Killiegrey as Flora's 'typhus children,' yet documented Scottish parish and military rolls prove all seven of Flora and Allan's children survived infancy to adulthood (with two grown sons later lost at sea in 1781–1782). Through every raid, Flora guarded the folded white linen sheet from Kingsburgh inside her oak chest."], "primary_source_box": {"badge": "HISTORIAN MYTH-BUSTER // THE SEVEN CHILDREN & THE COMMITTEE OF SAFETY", "quote": "All seven children of Flora & Allan MacDonald (five sons and two daughters) reached adulthood—busting the later Carolina myth of childhood typhus graves at Killiegrey. Meanwhile, contemporary NC accounts confirmed Flora stood before the Committee of Safety without bending a knee.", "citation": "— North Carolina Committee of Safety Minutes & MacDonald Family Parish Rolls"}, "lyric_echo": "Armed horsemen rode up to our Killiegrey door / Took the silver and deed, left me naught on the floor / They summoned me in for a rebel decree / I stood in my shawl and I bent not a knee", "plate_primary": "assets/stills/film-s32-killiegrey-confiscation.webp", "plate_primary_caption": "Plate V: 1777 — Armed Raiders Stripping Family Silver & Deeds From Killiegrey Under the North Carolina Confiscation Acts", "plate_secondary": "assets/stills/film-s30-philadelphia-prison-wall.webp", "plate_secondary_caption": "35mm Cinema Frame: Allan MacDonald Held Behind Cold Stone Prison Walls in Reading & Philadelphia (1776–1777)", "notes_title": "Two Years of Quiet Defiance", "notes": [{"tag": "COMMITTEE OF SAFETY // 1776", "heading": "Unbowed Under Interrogation", "text": "The same quiet poise that baffled London interrogators in 1746 earned reluctant respect from North Carolina's Revolutionary committee thirty years later."}, {"tag": "1777 CONFISCATION ACTS", "heading": "Silver, Livestock & Deed Stripped", "text": "Loyalist estates were seized and auctioned off; Flora's family lost virtually every shilling invested in their 550-acre Carolina dream."}, {"tag": "THE UNTOUCHED RELIC", "heading": "White Linen Kept Through Every Raid", "text": "Even when forced out of Killiegrey into rented rooms, Flora never parted with the clean white linen sheet brought from Skye in 1774."}]}, {"num": "06", "id": "chapter-06", "nav_label": "06. Nova Scotia (1777–79)", "folio_header": "CHAPTER VI // PRISONER EXCHANGE, NEW YORK & FORT EDWARD SNOW", "era_stamp": "August 1777 – October 1779 • Reading/Philadelphia → New York → Fort Edward (Windsor, NS)", "classification": "DOCUMENTED FACT", "classification_tone": "emerald", "title": "Why Allan Was Free in Nova Scotia — Yet Forced to Stay Behind", "drop_lead": "A crucial historical nuance often garbled in casual summaries: Allan MacDonald was NOT still in prison when Flora sailed home in October 1779—he was right beside her in Nova Scotia, held back only by active military duty!", "body_paragraphs": ["After roughly eighteen months of captivity in North Carolina, Virginia, Reading, and Philadelphia—during which Allan petitioned the Continental Congress for parole to help his sick, dispossessed wife—Congress approved an official prisoner-of-war exchange in August 1777, releasing Allan and son Alexander to British-held New York City, where Allan joined active duty as Captain in the 84th Regiment of Foot (Royal Highland Emigrants, 2nd Battalion).", "Selling nearly her last remaining possessions for a flag-of-truce pass through Wilmington in early 1778, Flora sailed north into New York harbor and embraced Allan after more than two years apart. Ordered north with the 84th Regiment in autumn 1778, Allan and Flora wintered side-by-side at Fort Edward in Windsor, Nova Scotia—Canada's oldest surviving wooden military blockhouse—part of the historic exodus of 40,000–55,000 Loyalists into British North America.", "During that brutal sub-zero Nova Scotia winter, an overturned ice-sleigh injured Flora's wrist and shattered her remaining health. Because military law forbade active-duty Captain Allan from abandoning his garrison post while the war raged, he personally escorted Flora and daughter Anne onto the Lord Dunmore at Halifax in October 1779 so another Maritime winter would not kill her—staying on duty until the 84th disbanded in 1783–1784."], "primary_source_box": {"badge": "MILITARY & CONGRESSIONAL RECORD // EXCHANGE & FORT EDWARD (1777–1779)", "quote": "Exchanged by order of the Continental Congress in August 1777, Capt. Allan MacDonald (84th Royal Highland Emigrants) reunited with Flora in New York (1778) and wintered beside her at Fort Edward, Windsor, Nova Scotia—remaining on garrison duty after sending her home from Halifax in October 1779.", "citation": "— Journals of the Continental Congress (Aug 1777) & 84th Regiment Muster Rolls, Nova Scotia"}, "lyric_echo": "Kept my white linen shroud through the Nova Scotia snow / Till Allan whispered sail before winter lays you low", "plate_primary": "assets/stills/film-s36-fort-edward-nova-scotia.webp", "plate_primary_caption": "Plate VI: Winter 1778–1779 — Allan & Flora Outside the Snow-Banked Timber Blockhouse of Fort Edward in Windsor, Nova Scotia", "plate_secondary": "assets/stills/film-s20-allan-marched-chains.webp", "plate_secondary_caption": "35mm Cinema Frame: From Eighteen Months of Captivity After Moore's Creek to Prisoner Exchange & Garrison Duty", "notes_title": "Three Crucial Nova Scotia Facts", "notes": [{"tag": "AUG 1777 EXCHANGE", "heading": "Freed by Congressional Order", "text": "Allan's 18-month imprisonment ended in August 1777—nearly two full years before Flora sailed back across the Atlantic."}, {"tag": "FORT EDWARD // WINDSOR, NS", "heading": "Canada's Oldest Timber Blockhouse", "text": "Still standing on a hilltop overlooking the Avon River tides, Fort Edward sheltered Flora and Allan through the bitter winter of 1778–1779."}, {"tag": "UNITED EMPIRE LOYALIST TIDE", "heading": "40,000–55,000 Fled to Canada", "text": "Among tens of thousands of refugees reshaping Nova Scotia and New Brunswick, Flora became one of the rare Highlanders to sail all the way back to Skye."}]}, {"num": "07", "id": "chapter-07", "nav_label": "07. Lord Dunmore (Oct 1779)", "folio_header": "CHAPTER VII // CANNON SMOKE & A SHATTERED ARM ON THE ATLANTIC", "era_stamp": "October – December 1779 • North Atlantic Ocean Aboard the Armed Ship Lord Dunmore", "classification": "DOCUMENTED FACT", "classification_tone": "emerald", "title": "\"She Refused to Go Below\" — Age 57 in a Broadside Fight", "drop_lead": "In October 1779, 57-year-old Flora boarded the 24-gun British armed merchantman Lord Dunmore in Halifax Harbour alongside daughter Anne, bound east across the North Atlantic toward Britain.", "body_paragraphs": ["Days out into the grey ocean—now that France had entered the Revolutionary War alongside the American colonies—a fast French privateer warship overhauled the Lord Dunmore and ran out her cannon ports, hammering iron shot through the hull.", "While the captain ordered every woman passenger down into the dark bilge hold below the waterline, Flora MacDonald stood fast in her wool cloak and refused—declaring she would remain on deck in the open air to encourage the Scottish and British gun crews and tend sailors struck by splinters.", "In the violent heave of a broadside, Flora was hurled across the wet oak planking, snapping her left arm—leaving both arms injured after her Nova Scotia sleigh accident. As the Lord Dunmore beat off the privateer and limped into London in late 1779, Flora delivered one of the sharpest dry-wit verdicts in Scottish history: she had hazarded her life for both the House of Stuart and the House of Hanover, and gained little from either."], "primary_source_box": {"badge": "FLORA MACDONALD'S FAMOUS WRY VERDICT // LATE 1779", "quote": "\"I have hazarded my life both for the House of Stuart and the House of Hanover, and I do not see that I have been a great gainer by either.\"", "citation": "— Recorded by Contemporary Biographers Upon Flora's Return to London & Scotland (1779–1780)"}, "lyric_echo": "The captain cried get every woman below / I stood in my cloak and I answered him no / I risked my young neck for the Stuart's lost name / Risked my bones for King George, and they paid me the same", "plate_primary": "assets/stills/film-s51-cannon-broadsides.webp", "plate_primary_caption": "Plate VII: October 1779 — Thunderous Orange Cannon Broadsides Flashing Across the Rain-Swept North Atlantic Against the Lord Dunmore", "plate_secondary": "assets/stills/film-s53-flora-answered-no.webp", "plate_secondary_caption": "35mm Cinema Frame: 57-Year-Old Flora Standing Unbowed on the Splintered Quarterdeck Refusing to Hide Below", "notes_title": "Courage Unchanged Across Thirty-Three Years", "notes": [{"tag": "24-GUN ARMED MERCHANTMAN", "heading": "French Privateer Engagement (Oct 1779)", "text": "With France at war with Britain since 1778, North Atlantic crossings from Halifax were gauntlet runs through privateer hunting grounds."}, {"tag": "BROKEN ARM ON DECK", "heading": "Tending the Wounded Amid Smoke & Spray", "text": "Already nursing a wrist hurt in Nova Scotia's ice, Flora broke her other arm when a broadside slammed the Lord Dunmore—yet stayed steadfast."}, {"tag": "HOME TO SKYE // 1780", "heading": "Reunited With Youngest Daughter Fanny", "text": "Returning north to Skye in 1780, Flora embraced daughter Frances ('Fanny'), left in Scottish care at age eight in 1774, and healed with Anne at Dunvegan."}]}, {"num": "08", "id": "chapter-08", "nav_label": "08. Cross of Kilmuir (1790)", "folio_header": "CHAPTER VIII // TWO SONS LOST, THE WHITE SHROUD & THE GRANITE CROSS", "era_stamp": "1781 – 1784 – March 5, 1790 – 1880 – Present • Peinduin & Kilmuir Churchyard, Isle of Skye", "classification": "VERIFIED ARCHIVE", "classification_tone": "emerald", "title": "Forty-Four Years of White Linen & The Ringed Cross Above the Minch", "drop_lead": "Even safe on Skye, the Atlantic demanded one more bitter toll: in 1781–1782 Flora learned that two of her five sons—Lt. Alexander MacDonald (who had endured Moore's Creek and prison with Allan) and Royal Marines Capt. Ranald MacDonald (aboard the captured 104-gun flagship Ville de Paris)—had both been lost at sea.", "body_paragraphs": ["When peace came and the 84th Regiment disbanded in 1784, Allan sailed home from Nova Scotia to Skye. Though Whitehall's Loyalist Claims Commission brushed off most of their ruined Carolina estate, their youngest son Lt. Col. John MacDonald—serving as an East India Company military engineer in Sumatra and Bengal—generously supported his aging parents in comfort through six quiet final winters together (five of their seven children outliving Flora).", "On March 5, 1790, Flora died peacefully at Peinduin at age sixty-seven. Fulfilling her forty-four-year vow, her family wrapped her body in the clean white linen sheet she had carried from Kingsburgh to Carolina, through Nova Scotia snow, and across the cannon-swept deck of the Lord Dunmore. Over three thousand mourners walked behind her coffin across the March heather to Kilmuir Cemetery.", "After souvenir hunters chipped away Lt. Col. John's original marble slab and an 1873 Hebridean hurricane snapped the 1871 monument, architect Alexander Ross erected the towering 28-foot Aberdeen grey granite ringed Celtic Cross in 1880. As Bob McNair rightly emphasized, the ringed Celtic Cross—born on Iona in early Gaelic Christianity (6th–9th centuries)—is neither sectarian nor exclusively Roman Catholic: it unites all Gaeldom above a devout Scottish Presbyterian heroine remembered forever with honour."], "primary_source_box": {"badge": "DR. SAMUEL JOHNSON'S EPITAPH // CARVED AT KILMUIR CEMETERY", "quote": "\"Her name will be mentioned in history, and if courage and fidelity be virtues, mentioned with honour.\"", "citation": "— Dr. Samuel Johnson, A Journey to the Western Islands of Scotland (1775) — Inscribed on the Cross of Kilmuir"}, "lyric_echo": "When my last breath is drawn in the March-bitten heather / Wrap me deep in the sheet that I kept through all weather / Where a ringed Christian cross of grey granite will stand / Older than factions that divide up this land", "plate_primary": "assets/stills/film-s63-kilmuir-granite-cross.webp", "plate_primary_caption": "Plate VIII: The 28-Foot Aberdeen Grey Granite Ringed Celtic Cross of Kilmuir Overlooking the Wild Minch on Trotternish, Isle of Skye", "plate_secondary": "assets/stills/02-maritime-oil-impasto.webp", "plate_secondary_caption": "Archival Maritime Oil-Impasto Study: 57-Year-Old Flora Returning Home Past the Cross of Kilmuir With Her Linen Chest & Cuillin", "notes_title": "The Monument's Three-Part History", "notes": [{"tag": "MARCH 5, 1790 // 3,000+ MOURNERS", "heading": "Wrapped in the 44-Year Linen Shroud", "text": "Allan outlived Flora by two and a half years (d. Sept 1792), resting beside her on the Trotternish headland above the Hebridean sea."}, {"tag": "1871 HURRICANE → 1880 GRANITE", "heading": "Indestructible Aberdeen Grey Granite", "text": "After an 1873 gale snapped the first 28-foot cross, architect Alexander Ross raised the monumental granite cross standing unshaken today."}, {"tag": "EARLY IONA CHRISTIAN HERITAGE", "heading": "Older Than Every Sectarian Divide", "text": "Ringed Celtic crosses predate the Reformation by ~900 years—honoring a Presbyterian heroine who saved a Catholic prince and kept her word."}]}];
