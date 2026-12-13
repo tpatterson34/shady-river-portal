@@ -60,6 +60,7 @@
       deckTheory: document.getElementById('deck-theory'),
       deckSummary: document.getElementById('deck-summary'),
       deckLyrics: document.getElementById('deck-lyrics'),
+      deckPracticeBtn: document.getElementById('deck-practice-btn'),
       copyLyricsBtn: document.getElementById('copy-lyrics-btn'),
       toast: document.getElementById('toast-msg'),
 
@@ -257,6 +258,11 @@
     if (el.deckTagline) el.deckTagline.textContent = `"${track.tagline}"`;
     if (el.deckTheory) el.deckTheory.textContent = track.theory;
     if (el.deckSummary) el.deckSummary.textContent = track.summary;
+    if (el.deckPracticeBtn && track.id) {
+      el.deckPracticeBtn.href = `../practice.html?album=the-glitch-in-the-machine&song=${encodeURIComponent(track.id)}`;
+      el.deckPracticeBtn.title = `Practice "${track.title}" with 4 isolated stems, synced chords & lyrics`;
+      el.deckPracticeBtn.setAttribute('aria-label', `Practice ${track.title} in 4-Stem Practice Studio`);
+    }
 
     if (el.deckLyrics) {
       // Format lyrics: preserve stanza breaks
@@ -315,7 +321,10 @@
             </p>
           </div>
         </div>
-        <div class="flex items-center gap-3 pl-3 font-mono text-xs text-slate-400 group-hover:text-slate-200">
+        <div class="flex items-center gap-2 pl-3 font-mono text-xs text-slate-400 group-hover:text-slate-200 shrink-0">
+          <a href="../practice.html?album=the-glitch-in-the-machine&song=${encodeURIComponent(track.id)}" onclick="event.stopPropagation();" target="_blank" rel="noopener noreferrer" class="px-2 py-1 rounded-md bg-emerald-950/80 hover:bg-emerald-900/90 border border-emerald-500/40 text-emerald-400 hover:text-emerald-200 text-[10px] font-bold transition-colors flex items-center gap-1" title="Practice ${track.title} with 4 stems &amp; chords">
+            <span>Practice</span>
+          </a>
           <span>${track.formatted_duration}</span>
           <div class="w-7 h-7 rounded-full flex items-center justify-center bg-[#1e2638]/50 group-hover:bg-[#06b6d4] group-hover:text-black transition-all">
             <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>

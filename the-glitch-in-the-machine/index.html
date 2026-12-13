@@ -86,8 +86,13 @@
         </span>
       </div>
 
-      <!-- Accessibility Toolbar -->
-      <div class="flex items-center gap-2">
+      <!-- Practice Studio & Accessibility Toolbar -->
+      <div class="flex items-center gap-2.5">
+        <a href="../practice.html?album=the-glitch-in-the-machine&song=neon-glow" target="_blank" rel="noopener noreferrer" class="px-3 py-1.5 rounded-lg bg-emerald-500/15 hover:bg-emerald-500/25 border border-emerald-500/40 text-emerald-300 hover:text-emerald-200 font-mono text-xs font-bold flex items-center gap-1.5 transition-colors" title="Open 4-Stem Practice Studio for The Glitch in the Machine">
+          <svg class="w-3.5 h-3.5 fill-none stroke-current" viewBox="0 0 24 24" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6V4m0 2a2 2 0 100 4m0-4a2 2 0 110 4m-6 8a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4m6 6v10m6-2a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4"/></svg>
+          <span class="hidden sm:inline">Practice Studio</span>
+          <span class="sm:hidden">Practice</span>
+        </a>
         <div class="flex items-center border border-[#1e2638] rounded-lg p-1 bg-[#07080d] text-xs font-mono">
           <button id="a11y-contrast" title="Toggle High Contrast" class="px-2 py-1 hover:bg-[#1e2638] text-slate-300 rounded transition-colors" aria-label="High Contrast">
             Contrast
@@ -186,6 +191,10 @@
             <a href="#jukebox" class="px-6 py-3 rounded-xl bg-cyan-500 hover:bg-cyan-400 text-black font-mono font-bold text-sm transition-all shadow-lg shadow-cyan-500/20 flex items-center gap-2">
               <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
               Stream Complete Album
+            </a>
+            <a href="../practice.html?album=the-glitch-in-the-machine&song=neon-glow" target="_blank" rel="noopener noreferrer" class="px-6 py-3 rounded-xl bg-emerald-950/80 hover:bg-emerald-900/90 border border-emerald-500/50 text-emerald-300 hover:text-emerald-200 font-mono font-bold text-sm transition-all shadow-lg shadow-emerald-500/10 flex items-center gap-2">
+              <svg class="w-4 h-4 fill-none stroke-current" viewBox="0 0 24 24" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6V4m0 2a2 2 0 100 4m0-4a2 2 0 110 4m-6 8a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4m6 6v10m6-2a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4"/></svg>
+              Practice Studio (Stems &amp; Chords)
             </a>
             <a href="#exhibits" class="px-6 py-3 rounded-xl bg-[#0d111a] hover:bg-[#141a27] border border-[#1e2638] hover:border-cyan-500/50 text-slate-200 font-mono text-sm transition-colors flex items-center gap-2">
               <svg class="w-4 h-4 text-cyan-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
@@ -325,14 +334,20 @@
                   Zero Prompts Policy
                 </span>
               </div>
-              <button type="button" id="deck-bard-note-btn" class="bard-note-btn" aria-label="Drop a note to the bard about this song" title="Drop a note to the bard">
-              <i class="fa-solid fa-envelope bard-note-icon"></i>
-              <span class="bard-note-tooltip">Drop a note to the bard</span>
-            </button>
-            <button id="copy-lyrics-btn" class="px-3 py-1.5 rounded-lg bg-[#141a27] hover:bg-[#1e2638] border border-[#1e2638] text-cyan-300 hover:text-cyan-200 text-xs font-mono flex items-center gap-1.5 transition-colors">
-                <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg>
-                <span>Copy Lyrics</span>
-              </button>
+              <div class="flex items-center gap-2 flex-wrap justify-end">
+                <a id="deck-practice-btn" href="../practice.html?album=the-glitch-in-the-machine&song=neon-glow" target="_blank" rel="noopener noreferrer" class="px-3 py-1.5 rounded-lg bg-emerald-950/80 hover:bg-emerald-900/90 border border-emerald-500/50 text-emerald-300 hover:text-emerald-200 text-xs font-mono font-bold flex items-center gap-1.5 transition-colors" title="Practice this track with 4 isolated stems, synced chords &amp; lyrics">
+                  <svg class="w-3.5 h-3.5 fill-none stroke-current" viewBox="0 0 24 24" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6V4m0 2a2 2 0 100 4m0-4a2 2 0 110 4m-6 8a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4m6 6v10m6-2a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4"/></svg>
+                  <span>Practice Stems &nearr;</span>
+                </a>
+                <button type="button" id="deck-bard-note-btn" class="bard-note-btn" aria-label="Drop a note to the bard about this song" title="Drop a note to the bard">
+                  <i class="fa-solid fa-envelope bard-note-icon"></i>
+                  <span class="bard-note-tooltip">Drop a note to the bard</span>
+                </button>
+                <button id="copy-lyrics-btn" class="px-3 py-1.5 rounded-lg bg-[#141a27] hover:bg-[#1e2638] border border-[#1e2638] text-cyan-300 hover:text-cyan-200 text-xs font-mono flex items-center gap-1.5 transition-colors">
+                  <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg>
+                  <span>Copy Lyrics</span>
+                </button>
+              </div>
             </div>
 
             <div id="deck-lyrics" class="font-serif text-sm sm:text-base text-slate-200 max-h-[380px] overflow-y-auto custom-scrollbar pr-3">
@@ -637,7 +652,7 @@
   </div>
 
   <!-- Scripts -->
-  <script src="assets/js/app.js?v=20261202A"></script>
+  <script src="assets/js/app.js?v=20261213_29"></script>
   <script src="../assets/js/bard-notes.js?v=20260920b"></script>
 </body>
 </html>

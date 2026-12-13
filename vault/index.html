@@ -946,6 +946,23 @@
       'chaff-from-the-wheat': { slug: 'chaff-from-the-wheat', albumId: 'chafe-from-the-wheat', albumNumber: 28, trackTitle: 'Chaff from the Wheat' },
       'we-are-the-wheat': { slug: 'we-are-the-wheat', albumId: 'chafe-from-the-wheat', albumNumber: 28, trackTitle: 'We Are the Wheat' },
 
+      // Album 29: The Glitch in the Machine
+      'neon-glow': { slug: 'neon-glow', albumId: 'the-glitch-in-the-machine', albumNumber: 29, trackTitle: 'Neon Glow' },
+      'the-feed': { slug: 'the-feed', albumId: 'the-glitch-in-the-machine', albumNumber: 29, trackTitle: 'The Feed' },
+      'curated-cage': { slug: 'curated-cage', albumId: 'the-glitch-in-the-machine', albumNumber: 29, trackTitle: 'Curated Cage' },
+      'commodity-soul': { slug: 'commodity-soul', albumId: 'the-glitch-in-the-machine', albumNumber: 29, trackTitle: 'Commodity Soul' },
+      'short-circuit': { slug: 'short-circuit', albumId: 'the-glitch-in-the-machine', albumNumber: 29, trackTitle: 'Short Circuit' },
+      'goldfish-mind': { slug: 'goldfish-mind', albumId: 'the-glitch-in-the-machine', albumNumber: 29, trackTitle: 'Goldfish Mind' },
+      'fomo-phantom': { slug: 'fomo-phantom', albumId: 'the-glitch-in-the-machine', albumNumber: 29, trackTitle: 'FOMO Phantom' },
+      'static-sleep': { slug: 'static-sleep', albumId: 'the-glitch-in-the-machine', albumNumber: 29, trackTitle: 'Static Sleep' },
+      'soulless-code': { slug: 'soulless-code', albumId: 'the-glitch-in-the-machine', albumNumber: 29, trackTitle: 'Soulless Code' },
+      'digital-mirage': { slug: 'digital-mirage', albumId: 'the-glitch-in-the-machine', albumNumber: 29, trackTitle: 'Digital Mirage' },
+      'us-versus-them': { slug: 'us-versus-them', albumId: 'the-glitch-in-the-machine', albumNumber: 29, trackTitle: 'Us Versus Them' },
+      'unplugged-hymn': { slug: 'unplugged-hymn', albumId: 'the-glitch-in-the-machine', albumNumber: 29, trackTitle: 'Unplugged Hymn' },
+      'whispers-of-the-wild': { slug: 'whispers-of-the-wild', albumId: 'the-glitch-in-the-machine', albumNumber: 29, trackTitle: 'Whispers of the Wild' },
+      'flesh-and-blood': { slug: 'flesh-and-blood', albumId: 'the-glitch-in-the-machine', albumNumber: 29, trackTitle: 'Flesh and Blood' },
+      'reclaim-my-mind': { slug: 'reclaim-my-mind', albumId: 'the-glitch-in-the-machine', albumNumber: 29, trackTitle: 'Reclaim My Mind' },
+
       // Album 01: Quiet Harvest
       'the-blues-under-my-nails': { slug: 'the-blues-under-my-nails', albumId: 'quiet-harvest', albumNumber: 1, trackTitle: 'The Blues Under My Nails' },
       'blues-for-john': { slug: 'blues-for-john', albumId: 'quiet-harvest', albumNumber: 1, trackTitle: 'Blues for John' },
@@ -1040,6 +1057,8 @@
         songSlug = 'the-unseen-architects';
       } else if (albumItem.id === 'american-rubble' || albumItem.number === 18) {
         songSlug = 'prologue-the-static';
+      } else if (albumItem.id === 'the-glitch-in-the-machine' || albumItem.number === 29) {
+        songSlug = 'neon-glow';
       } else {
         const firstPkg = Object.values(PRACTICE_PACKAGES_BY_SLUG).find(pkg => 
           pkg.albumId === albumItem.id || pkg.albumNumber === albumItem.number || normalizePracticeTitle(pkg.albumId) === normalizePracticeTitle(albumItem.id)
@@ -1061,7 +1080,7 @@
 
         // Dynamically load any extra practice packages if available
         try {
-          const pRes = await fetch('../data/practice-packages.json?v=20261125_18');
+          const pRes = await fetch('../data/practice-packages.json?v=20261213_29');
           if (pRes.ok) {
             const pData = await pRes.json();
             pData.forEach(p => {
