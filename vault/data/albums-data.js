@@ -1891,7 +1891,7 @@ window.DISCOGRAPHY_DATA = {
         "https://theshadyriverbard.substack.com/p/the-liner-notes-the-digital-dustbowl",
         "https://theshadyriverbard.substack.com/p/the-liner-notes-universal-extreme",
         "https://theshadyriverbard.substack.com/p/the-liner-notes-your-grandfathers",
-        null,
+        "https://theshadyriverbard.substack.com/p/031",
         null
       ],
       "deconstruction_url": "https://theshadyriverbard.substack.com/s/deconstructed",
@@ -1916,7 +1916,7 @@ window.DISCOGRAPHY_DATA = {
         "bfevKaagTwI",
         "6NH0lNU4gCQ",
         "DvWdkG_oQw8",
-        "https://music.youtube.com/watch?v=24ZkYOiaHT8&list=OLAK5uy_nYNUpq3Jnxfw0WoeGWwHe2D0EaakXXr-k",
+        "_9cX1SNmlec",
         "https://music.youtube.com/watch?v=8lUsLD-A0_g&list=OLAK5uy_nYNUpq3Jnxfw0WoeGWwHe2D0EaakXXr-k"
       ]
     }
