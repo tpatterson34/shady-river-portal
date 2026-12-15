@@ -2622,6 +2622,157 @@
             "[Spoken Outro]\nFour thousand miles out, and four thousand miles home...\nJust six feet of Skye earth above the wild Minch, where courage and fidelity are remembered with honour."
       ],
       "copyright_notice": "© 2026 The Shady River Bard / Shady River Homestead LLC. All rights reserved."
+},
+
+    // =========================================================================
+    // SINGLE 12: THE RAZOR AND THE PSALM (THE CHRISTMAS TRUCE)
+    // Permalink: https://theshadyriverbard.com/singles/the-razor-and-the-psalm/
+    // =========================================================================
+    {
+      "id": "the-razor-and-the-psalm",
+      "slug": "the-razor-and-the-psalm",
+      "permalink": "https://theshadyriverbard.com/singles/the-razor-and-the-psalm/",
+      "relative_url": "the-razor-and-the-psalm/",
+      "number": 12,
+      "number_padded": "12",
+      "badge": "STANDALONE SINGLE 12 // DEC 25, 1914 – JAN 3, 1915 • 6TH GORDON HIGHLANDERS, FLEURBAIX",
+      "card_badge": "Single #12 • Premiering Christmas Day",
+      "key_tempo_badge": "Key of E Minor // 86 BPM Stoic Scottish Highland War-Pipe Ballad",
+      "key": "E Minor",
+      "bpm": 86,
+      "duration": "06:49",
+      "release_year": 2026,
+      "release_date_display": "Premiering Christmas Day — December 25, 2026",
+      "release_status": "Official Music Video Premiering Christmas Day, Dec 25, 2026",
+      "hasHistoryBook": true,
+      "historyBookTitle": "The Razor and the Psalm (The Christmas Truce) Interactive Historical Chronicle (1914–1915)",
+      "title": "The Razor and the Psalm (The Christmas Truce)",
+      "title_accent_split": [
+            "The Razor and the",
+            "Psalm"
+      ],
+      "subtitle": "Ten Days at Fleurbaix (Dec 25, 1914 – Jan 3, 1915): The 6th Gordon Highlanders, No Man's Land Barbers, Bilingual Psalm 23, and Sixty Final Quiet Minutes",
+      "location": "Keith & Buckie (Banffshire) • Aberdeen • Fleurbaix & Sailly-sur-la-Lys, French Flanders",
+      "genre": "Stoic Scottish Highland Folk-Rock & War-Pipe Historical Ballad (Weathered Scottish Male Baritone, Great Highland Bagpipes, Muted Military Snare, Bowed Cello, Scottish Fiddle & Acoustic Guitar)",
+      "thesis": "Left to the Banffshire ploughmen and the pre-war German barbers shivering fifty yards apart in the Flanders clay, nobody would have pulled a trigger again—until two captains stood in the frozen cabbages with misaligned pocket watches, shook hands on sixty last quiet minutes, and let the pipes of war call them back to an empire's schedule.",
+      "thesis_attribution": "— Historical Thesis • 6th Battalion, Gordon Highlanders (Dec 25, 1914 – Jan 3, 1915, Fleurbaix, France)",
+      "dedication": "Inspired and shaped by longtime Scottish supporter and historian Bob McNair—who shared both the regimental accounts of the 1914 Scottish Christmas Truce and the Highland insight on the war-pipes ('if it has to be, it has to be') at the heart of the chorus.",
+      "telemetry": [
+            {
+                  "label": "Truce Duration",
+                  "value": "10 Days (Dec 25–Jan 3)",
+                  "color_cls": "text-amber-400"
+            },
+            {
+                  "label": "Buried Side by Side",
+                  "value": "~100 Fallen Soldiers",
+                  "color_cls": "text-rose-400"
+            },
+            {
+                  "label": "Watch Difference",
+                  "value": "~2 Hours (Berlin/GMT)",
+                  "color_cls": "text-retinal-400"
+            },
+            {
+                  "label": "Final Agreed Peace",
+                  "value": "60 Quiet Minutes",
+                  "color_cls": "text-emerald-400"
+            }
+      ],
+      "hero_art_caption_label": "Dec 26–31, 1914 • No Man's Land Outside Fleurbaix, French Flanders",
+      "hero_art_caption_title": "A 6th Gordon Highlander Shaved by a Pre-War German Barber Beside Witness Dog Bran",
+      "media": {
+            "youtubeVideoUrl": "",
+            "comingSoonBadge": "Premiering Dec 25",
+            "comingSoonLabel": "Official 24fps Cinema Music Video Premiering Christmas Day, December 25, 2026",
+            "spotifyUrl": "[INSERT_SPOTIFY_URL_OR_LEAVE_PENDING]",
+            "appleMusicUrl": "[INSERT_APPLE_MUSIC_URL_OR_LEAVE_PENDING]",
+            "amazonMusicUrl": "[INSERT_AMAZON_MUSIC_URL_OR_LEAVE_PENDING]"
+      },
+      "art_banner": "assets/art/the-razor-and-the-psalm-banner.webp",
+      "art_square": "assets/art/the-razor-and-the-psalm-cover.webp",
+      "art_alt": "In a frosted December 1914 Flanders cabbage patch, a 6th Gordon Highlander sits calmly on an upturned wooden ammunition crate with white shaving lather on his jaw as a pre-war German barber in field-grey holds an open steel straight razor gently to his cheek, watched over by Border Collie Bran beside a glowing iron trench lantern and a distant Highland piper.",
+      "pillar_badges": [
+            "Premiering Christmas Day (Dec 25)",
+            "6th Gordon Highlanders (1914–1915)",
+            "Bilingual Psalm 23",
+            "No Man's Land Barbers",
+            "Highland War-Pipes"
+      ],
+      "tags": [
+            "ChristmasTruce1914",
+            "GordonHighlanders",
+            "Fleurbaix1914",
+            "RevJohnEsslemontAdams",
+            "CaptainJamesDawson",
+            "GreatHighlandBagpipes",
+            "FlowersOfTheForest",
+            "TheBlackBear",
+            "BobMcNair"
+      ],
+      "quote": "Oh the pipes were never made for peace, they are instruments of war\nThey raise the hair along your neck for what still waits before\nWith a razor at an open throat and a bonnet card for a cigar\nTen winter days we held the line beneath a quiet star\nNot raging at the lad in grey, just resigned and cold to see\nWhen the Highland drones begin to hum, what has to be must be",
+      "bards_story": [
+            "Almost everyone knows the commercialized postcard version of the 1914 Christmas Truce—a quick kickabout with a tin can or football in the frost before the guns started up again on Boxing Day. When longtime Scottish supporter Bob McNair sent me a set of regimental accounts from December 1914, I went digging into the battalion diaries of the 6th Gordon Highlanders near Fleurbaix in French Flanders—and uncovered a ten-day micro-history far stranger, deeper, and more human than any holiday myth.",
+            "The men of the 6th Gordons were Territorial ploughboys, farmhands, crofters, and fishermen from rural Banffshire and West Aberdeenshire—Keith, Buckie, Banff, Dufftown, and Huntly. After a costly attack on December 18 left roughly one hundred British and German dead unburied in a flooded cabbage patch barely fifty yards wide, 49-year-old Aberdeen volunteer chaplain Rev. John Esslemont Adams climbed unarmed out of the trenches on Christmas morning to arrange a joint burial ceasefire. At 4:00 PM in winter dusk, both armies stood bareheaded across a dividing ditch while Rev. Adams read Psalm 23 in English and a young German divinity student answered in German ('Der Herr ist mein Hirte'), ending with a bonnet prayer card traded for a German major's cigar.",
+            "While fighting resumed elsewhere by Boxing Day dusk, the 6th Gordons' peace held for ten full days. Discovering pre-war barbers among the opposing German riflemen, Highlanders sat on upturned crates in No Man's Land and tilted their bare throats back to open steel straight razors. On New Year's Day, the Scots walked out again with brown envelopes of developed photographs they had snapped of the German soldiers on Christmas afternoon—before a reluctant German officer met Captain James Dawson on January 3, 1915, discovered their Berlin and Greenwich pocket watches sat nearly two hours apart, and shook hands on sixty final quiet minutes.",
+            "After hearing an early major-key draft on December 10, 2026, Bob McNair gave me the exact insight that unlocked the soul of the finished E Minor song: the Great Highland bagpipes were never parlor instruments—they are instruments of war, raising the hair along the back of your neck not with anger, but with a cold, stoic resignation to walk toward whatever waits when the hour runs out ('if it has to be, it has to be')."
+      ],
+      "musical_direction": {
+            "summary": "Stoic Scottish Highland Folk-Rock & War-Pipe Historical Ballad in E Minor at 86 BPM (06:49).",
+            "details": "Stripped of all major-key Irish session triggers in favor of Great Highland war-pipes (low drone + haunting chanter), muted Scottish military snare, fingerpicked and palm-muted guitars, deep bowed cello, and mournful Scottish fiddle—threading the funeral lament 'The Flowers o' the Forest' alongside the roaring barracks march-off 'The Black Bear' through a hushed pocket-watch ticking outro."
+      },
+      "pillars_section": {
+            "badge": "Interactive Framework I // 3-Pillar Historical Matrix",
+            "title": "The Psalm, The Straight Razor & Sixty Final Quiet Minutes",
+            "intro": "Every verse of 'The Razor and the Psalm (The Christmas Truce)' follows the verified ten-day truce of Scotland's 6th Battalion, Gordon Highlanders near Fleurbaix (Dec 25, 1914 – Jan 3, 1915)."
+      },
+      "pillars": [
+            {
+                  "number": "I",
+                  "code": "PILLAR I // CHRISTMAS DAY BURIAL (DEC 25, 1914)",
+                  "title": "Rev. Esslemont Adams & Bilingual Psalm 23",
+                  "stat_highlight": "~100 Dead Buried",
+                  "stat_sub": "49yo Aberdeen Chaplain • 4:00 PM Ditch Service • Prayer Card for German Major's Cigar",
+                  "icon": "fa-solid fa-book-bible",
+                  "summary": "Following a costly Dec 18 attack that left roughly 100 British and German soldiers unburied in a flooded cabbage patch fifty yards wide, Rev. John Esslemont Adams climbed out unarmed on Christmas morning to arrange a joint burial.",
+                  "analysis": "At 4:00 PM in winter dusk, tartan and field-grey lined opposite banks of a ditch while Adams read Psalm 23 in English and a German divinity student answered in German ('Der Herr ist mein Hirte').",
+                  "lyric_echo": "At four o'clock our padre read, The Lord shall shepherd me / Der Herr ist mein Hirte came a student's German plea"
+            },
+            {
+                  "number": "II",
+                  "code": "PILLAR II // TEN UNBROKEN DAYS (DEC 26 – JAN 1)",
+                  "title": "Open Straight Razors & New Year's Day Photographs",
+                  "stat_highlight": "10 Winter Days",
+                  "stat_sub": "Pre-War German Barbers in No Man's Land • Developed Prints Handed Over Jan 1, 1915",
+                  "icon": "fa-solid fa-handshake",
+                  "summary": "While most sectors returned to gunfire by Boxing Day dusk, the 6th Gordons' peace held unbroken for ten days—long enough for Highlanders to sit on ammo crates for open straight-razor shaves from German barbers.",
+                  "analysis": "On New Year's morning, Scottish soldiers walked back out with brown envelopes of developed Christmas photographs so the German troops opposite could keep proof of that brief human hour.",
+                  "lyric_echo": "White lather on his weathered jaw, bare throat tilted high / Clean-shaven by an enemy beneath a winter sky"
+            },
+            {
+                  "number": "III",
+                  "code": "PILLAR III // JANUARY 3 & THE WAR-PIPES",
+                  "title": "Two Misaligned Pocket Watches & What Has to Be",
+                  "stat_highlight": "60 Quiet Minutes",
+                  "stat_sub": "Capt. James Dawson ('D' Coy) • Berlin vs. GMT Watches • Bob McNair's War-Pipes Insight",
+                  "icon": "fa-solid fa-clock",
+                  "summary": "When High Command ordered hostilities resumed on January 3, 1915, Captain James Dawson and a reluctant German officer found their Berlin and London pocket watches set two hours apart—and shook hands on one last hour.",
+                  "analysis": "When the high warning shot cracked into the clouds, the Highland drones rose not in rage, but in the neck-hair-raising stoicism Bob McNair described: 'If it has to be, it has to be.'",
+                  "lyric_echo": "Not raging at the lad in grey, just resigned and cold to see / When the Highland drones begin to hum, what has to be must be"
+            }
+      ],
+      "clean_lyrics_stanzas": [
+            "[Verse 1]\nYoung ploughmen out of Keith and fishers off the Buckie shore\nStood knee-deep in the Flanders clay outside Fleurbaix at war\nJust fifty yards of frozen mud to dark grey German wire\nWhere a hundred fallen brothers lay since the eighteenth under fire\nNo stretcher team could reach them through the drowned green cabbage rows\nTill Esslemont at forty-nine stepped unarmed through the snows",
+            "[Verse 2]\nOur preacher out of Aberdeen held up an empty palm\nAnd tartan kilts and coats of grey stepped down into the calm\nSide by side we laid a hundred brothers in the clay\nWhile a lone pipe wept The Flowers o' the Forest far away\nAt four o'clock our padre read, The Lord shall shepherd me\nDer Herr ist mein Hirte came a student's German plea",
+            "[Chorus]\nOh the pipes were never made for peace, they are instruments of war\nThey raise the hair along your neck for what still waits before\nWith a razor at an open throat and a bonnet card for a cigar\nTen winter days we held the line beneath a quiet star\nNot raging at the lad in grey, just resigned and cold to see\nWhen the Highland drones begin to hum, what has to be must be",
+            "[Verse 3]\nMost trenches down the Western Front went back to lead and smoke\nBefore the dusk of Boxing Day, yet ours remained unbroke\nTurned out among their riflemen stood barbers trained by trade\nSo a Gordon sat upon a crate beneath an open blade\nWhite lather on his weathered jaw, bare throat tilted high\nClean-shaven by an enemy beneath a winter sky",
+            "[Verse 4]\nOn New Year's morn we met again with envelopes in hand\nTo pass out printed photographs we took across the land\nFor one brief hour the lads laughed bright as marching off the square\nHalf ready to kick up the mud and step the old Black Bear\nWe tucked those faces in our wool against each beating chest\nProof nobody down in that ditch wished death upon the rest",
+            "[Chorus]\nOh the pipes were never made for peace, they are instruments of war\nThey raise the hair along your neck for what still waits before\nWith a razor at an open throat and a bonnet card for a cigar\nTen winter days we held the line beneath a quiet star\nNot raging at the lad in grey, just resigned and cold to see\nWhen the Highland drones begin to hum, what has to be must be",
+            "[Bridge]\nFar back in warm chateaux the generals signed the stern decree\nNo crown can rule when soldiers see who stands across the lee\nOne tune to dance us back to camp, one lament for the dead\nAnd a slow chill climbing up the spine for the iron road ahead",
+            "[Verse 5]\nOn the third of January out walked their officer in rime\nTo warn our Captain Dawson that high command had called the time\nThey drew two brass pocket watches out, two hours out of line\nBerlin and London could not even share one clock's design\nSo they shook hands on sixty quiet minutes left to bide\nSaluted in the cabbage rows and walked back to their side",
+            "[Outro]\nSixty slow minutes ticking down across the frozen clay\nWith Christmas pictures pressed inside the tartan and the grey\nThen one high warning rifle shot cracked out into the cloud\nAnd the piper set the chanter to his shoulder cold and proud\nKeep your head down, boys\nIf it has to be, it has to be"
+      ],
+      "copyright_notice": "© 2026 The Shady River Bard / Shady River Homestead LLC. All rights reserved."
 }
   ];
 
