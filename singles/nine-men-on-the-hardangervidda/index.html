@@ -1,0 +1,1784 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nine Men on the Hardangervidda &mdash; Interactive Historical Chronicle (1942&ndash;1943) | The Shady River Bard</title>
+  <meta name="description" content="Explore the true winter survival and heavy-water sabotage epic of Operation Grouse and Operation Gunnerside (Oct 1942 – Mar 1943, Telemark, Norway): four starving Rjukan youths eating reindeer moss at -30°C, scaling the 600-foot Måna gorge, pausing for watchman Gustav Johansen's spectacles, and skiing 250 miles to Sweden. Official music video coming soon.">
+  <meta name="author" content="The Shady River Bard">
+  <link rel="canonical" href="https://theshadyriverbard.com/singles/nine-men-on-the-hardangervidda/">
+  <link rel="icon" type="image/x-icon" href="../../favicon.ico">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="music.song">
+  <meta property="og:title" content="Nine Men on the Hardangervidda — Interactive Historical Chronicle | The Shady River Bard">
+  <meta property="og:description" content="Four months eating reindeer moss at -30°C, 600 feet of vertical ice above the Måna River, zero shots fired, and 250 miles on skis to freedom. Official music video coming soon.">
+  <meta property="og:image" content="https://theshadyriverbard.com/singles/assets/art/nine-men-on-the-hardangervidda-banner.webp">
+  <meta property="og:url" content="https://theshadyriverbard.com/singles/nine-men-on-the-hardangervidda/">
+  <meta property="og:site_name" content="The Shady River Bard">
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Nine Men on the Hardangervidda — Historical Chronicle | The Shady River Bard">
+  <meta name="twitter:description" content="Operation Grouse & Operation Gunnerside (Telemark, Norway 1942–1943): 4 months on reindeer moss, 600-foot ice gorge, zero shots fired. Coming soon.">
+  <meta name="twitter:image" content="https://theshadyriverbard.com/singles/assets/art/nine-men-on-the-hardangervidda-banner.webp">
+
+  <link rel="preload" as="image" href="assets/art/nine-men-on-the-hardangervidda-cover.webp" type="image/webp" fetchpriority="high">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Lora:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome & Global A11y / Bard Notes -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="../../assets/css/a11y.css">
+  <link rel="stylesheet" href="../../assets/css/bard-notes.css?v=20260920b">
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            display: ['Cinzel', 'Georgia', 'serif'],
+            serif: ['Lora', 'Georgia', 'serif'],
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+            mono: ['JetBrains Mono', 'monospace'],
+          },
+          colors: {
+            clydeslate: {
+              950: '#06090e',
+              900: '#0b1017',
+              850: '#101722',
+              800: '#16202e',
+              700: '#213044',
+            },
+            retinal: {
+              950: '#1c1204',
+              900: '#332006',
+              700: '#925c0f',
+              500: '#d97706',
+              400: '#f59e0b',
+              300: '#fbbf24',
+              200: '#fde68a',
+            },
+            peat: {
+              600: '#7f1d1d',
+              500: '#b91c1c',
+              400: '#dc2626',
+            },
+            clydemist: {
+              100: '#f1f5f9',
+              200: '#e2e8f0',
+              300: '#cbd5e1',
+              400: '#94a3b8',
+            }
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    body {
+      background-color: #06090e;
+      color: #e2e8f0;
+      font-family: 'Inter', system-ui, sans-serif;
+    }
+    .glass-slate {
+      background: rgba(11, 16, 23, 0.88);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+    }
+    .retinal-border {
+      border-color: rgba(245, 179, 53, 0.35);
+    }
+    .retinal-glow {
+      box-shadow: 0 0 42px rgba(245, 179, 53, 0.14);
+    }
+    .chronicle-dropcap::first-letter {
+      font-family: 'Cinzel', Georgia, serif;
+      float: left;
+      font-size: 3.1rem;
+      line-height: 0.86;
+      padding-right: 0.6rem;
+      padding-top: 0.25rem;
+      color: #f5b335;
+      font-weight: 800;
+    }
+    .rail-item.active {
+      background: rgba(245, 179, 53, 0.16);
+      border-color: rgba(245, 179, 53, 0.7);
+      color: #fde6a8;
+    }
+    .spread-shell {
+      background: radial-gradient(circle at top, rgba(245, 179, 53, 0.10), rgba(6, 9, 14, 0.98) 65%);
+      border: 1px solid rgba(245, 179, 53, 0.32);
+    }
+    .spread-book {
+      background: linear-gradient(90deg, #101722 0%, #151e2c 47%, #070b11 50%, #151e2c 53%, #101722 100%);
+      border: 2px solid rgba(245, 179, 53, 0.42);
+      position: relative;
+      box-shadow: 0 24px 60px rgba(0,0,0,0.75);
+    }
+    .spread-page {
+      transition: background-color 0.2s ease;
+    }
+    .spread-page-clickable {
+      cursor: pointer;
+    }
+    .spread-page-clickable:hover {
+      background-color: rgba(245, 179, 53, 0.045);
+    }
+    .spread-page-clickable .turn-hint {
+      opacity: 0.65;
+      transition: opacity 0.2s ease, transform 0.2s ease;
+    }
+    .spread-page-clickable:hover .turn-hint {
+      opacity: 1;
+      color: #fbd06d;
+    }
+    @keyframes spreadReveal {
+      0% { opacity: 0.25; transform: translateY(6px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+    .spread-animate {
+      animation: spreadReveal 0.28s ease-out;
+    }
+  </style>
+</head>
+<body class="bg-clydeslate-950 text-clydemist-100 font-sans antialiased selection:bg-retinal-500 selection:text-clydeslate-950 flex flex-col min-h-screen">
+
+  <a href="#main-content" class="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-50 focus:px-4 focus:py-2 focus:bg-retinal-400 focus:text-clydeslate-950 focus:font-bold focus:rounded-lg shadow-xl">
+    Skip to main content
+  </a>
+
+  <!-- TOP NAVIGATION BREADCRUMB BAR -->
+  <aside class="bg-clydeslate-900 border-b border-white/10 px-4 py-2 text-xs font-mono" aria-label="Portal Navigation">
+    <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
+      <div class="flex flex-wrap items-center gap-2 text-clydemist-400">
+        <a href="../../" class="text-clydemist-300 hover:text-retinal-400 transition-colors flex items-center gap-1.5">
+          <i class="fa-solid fa-house text-[10px]" aria-hidden="true"></i>
+          <span>The Shady River</span>
+        </a>
+        <span class="text-white/20">/</span>
+        <a href="../" class="text-retinal-400 hover:text-retinal-300 transition-colors font-semibold flex items-center gap-1.5">
+          <i class="fa-solid fa-record-vinyl text-[10px]" aria-hidden="true"></i>
+          <span>All Singles (13)</span>
+        </a>
+        <span class="text-white/20">/</span>
+        <span class="text-white font-semibold truncate max-w-[240px] sm:max-w-none">Nine Men on the Hardangervidda</span>
+      </div>
+      <div class="flex items-center gap-3">
+        <button type="button" onclick="window.openA11yModal && window.openA11yModal()" class="flex items-center gap-1.5 px-2.5 py-1 rounded bg-clydeslate-850 hover:bg-clydeslate-800 border border-white/10 text-clydemist-200 hover:text-white transition-colors">
+          <i class="fa-solid fa-universal-access text-retinal-400" aria-hidden="true"></i>
+          <span>WCAG Display</span>
+        </button>
+      </div>
+    </div>
+  </aside>
+
+  <!-- COMING SOON PREMIERE RIBBON -->
+  <div class="bg-gradient-to-r from-slate-900 via-clydeslate-900 to-amber-950/90 border-b border-amber-400/45 px-4 py-2.5 text-center">
+    <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-center gap-2 sm:gap-4 font-mono text-xs">
+      <span class="px-2.5 py-0.5 rounded-full bg-amber-400 text-clydeslate-950 font-extrabold uppercase tracking-wider shadow">
+        <i class="fa-solid fa-film mr-1" aria-hidden="true"></i>Official Video: Coming Soon
+      </span>
+      <span class="text-amber-100 font-semibold">
+        International Singles Vol. 1 &bull; Explore the True 1942&ndash;1943 Operation Grouse &amp; Gunnerside Chronicle &amp; Cinema Preview Below
+      </span>
+      <a href="#historical-chronicle" class="px-3 py-1 rounded-lg bg-clydeslate-950/90 hover:bg-clydeslate-900 text-amber-300 border border-amber-400/50 font-bold transition-colors">
+        Read Chronicle &darr;
+      </a>
+    </div>
+  </div>
+
+  <!-- STICKY HEADER -->
+  <header class="sticky top-0 z-40 glass-slate border-b border-white/10" role="banner">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
+      <a href="../" class="flex items-center gap-3 group focus:outline-none focus-visible:ring-2 focus-visible:ring-retinal-400 rounded-xl p-1">
+        <div class="w-10 h-10 rounded-xl bg-clydeslate-900 border border-retinal-400/50 flex items-center justify-center p-1 shadow-md group-hover:scale-105 transition-all shrink-0">
+          <img src="../../assets/images/logo-mark.webp" alt="The Shady River Bard" class="w-full h-full object-contain rounded-lg">
+        </div>
+        <div class="flex flex-col">
+          <span class="font-display text-xs tracking-widest text-retinal-400 font-bold uppercase">The Shady River Bard &bull; Singles Vault</span>
+          <span class="text-sm font-semibold text-white tracking-tight truncate max-w-[200px] sm:max-w-none">Nine Men on the Hardangervidda</span>
+        </div>
+      </a>
+
+      <nav class="hidden lg:flex items-center gap-3.5 text-xs font-mono" aria-label="Single Sections">
+        <a href="#hero-overview" class="text-clydemist-300 hover:text-retinal-400 transition-colors">I. Overview</a>
+        <a href="#historical-chronicle" class="px-3 py-1.5 rounded-lg bg-amber-500/20 border border-amber-400/50 text-amber-300 hover:bg-amber-500/30 font-bold transition-colors inline-flex items-center gap-1.5">
+          <i class="fa-solid fa-landmark text-[11px]" aria-hidden="true"></i>
+          <span>II. Chronicle (6 Ch.)</span>
+        </a>
+        <a href="#commando-roll" class="text-clydemist-300 hover:text-retinal-400 transition-colors">III. Roster (12)</a>
+        <a href="#fact-ledger" class="text-clydemist-300 hover:text-retinal-400 transition-colors">IV. Fact Audit</a>
+        <a href="#chronicle-arc" class="text-clydemist-300 hover:text-retinal-400 transition-colors">V. 10 Film Ch.</a>
+        <a href="#complete-lyrics" class="px-3 py-1.5 rounded-lg bg-retinal-500/15 border border-retinal-400/40 text-retinal-300 hover:bg-retinal-500/25 font-bold transition-colors">
+          VI. Lyrics
+        </a>
+      </nav>
+
+      <div class="flex items-center gap-2">
+        <button
+          type="button"
+          onclick="window.openBardNoteModal && window.openBardNoteModal(this.dataset.song, 'Singles Vault', 13)"
+          data-song="Nine Men on the Hardangervidda"
+          class="hidden sm:inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-amber-500/15 hover:bg-amber-500 text-amber-300 hover:text-clydeslate-950 border border-amber-400/50 font-mono text-xs font-bold transition-all shadow-md"
+        >
+          <i class="fa-regular fa-envelope text-xs" aria-hidden="true"></i>
+          <span>Message the Bard</span>
+        </button>
+        <a href="#historical-chronicle" class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-lg bg-amber-500 hover:bg-amber-400 text-clydeslate-950 font-mono text-xs font-extrabold transition-all shadow-md">
+          <i class="fa-solid fa-scroll text-xs" aria-hidden="true"></i>
+          <span>Read Dossier</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" tabindex="-1" class="flex-grow focus:outline-none">
+
+    <!-- =================================================================== -->
+    <!-- 1. HERO SECTION                                                     -->
+    <!-- =================================================================== -->
+    <section id="hero-overview" class="relative py-12 sm:py-18 lg:py-20 overflow-hidden border-b border-white/10">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 space-y-10">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+
+          <!-- Left Column (7 cols) -->
+          <div class="lg:col-span-7 space-y-6">
+            <div class="flex flex-wrap items-center gap-2">
+              <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-retinal-950/90 border border-retinal-400/50 text-retinal-300 font-mono text-[11px] font-bold uppercase tracking-widest shadow-sm">
+                <i class="fa-solid fa-snowflake text-sky-400" aria-hidden="true"></i>
+                <span>STANDALONE SINGLE 13 // OCT 1942 &ndash; MAR 1943 &bull; TELEMARK, NORWAY</span>
+              </span>
+              <span class="px-3 py-1 rounded-full bg-amber-400 text-clydeslate-950 font-mono text-[11px] font-extrabold uppercase shadow">
+                <i class="fa-solid fa-clock mr-1" aria-hidden="true"></i>Coming Soon
+              </span>
+              <span class="px-2.5 py-1 rounded-full bg-clydeslate-850 border border-white/10 text-clydemist-300 font-mono text-[11px]">
+                E Minor (Dorian) &bull; 88 BPM &bull; 05:49
+              </span>
+            </div>
+
+            <div class="space-y-3">
+              <h1 class="font-display text-3xl sm:text-5xl lg:text-6xl font-extrabold text-white tracking-tight leading-[1.1]">
+                Nine Men on the <span class="text-retinal-400">Hardangervidda</span>
+              </h1>
+              <p class="font-serif text-base sm:text-xl text-clydemist-200 italic leading-relaxed">
+                Operation Grouse &amp; Gunnerside (Oct 1942 &ndash; Mar 1943, Rjukan, Norway): Four Months Eating Reindeer Moss at &minus;30&deg;C, Six Hundred Feet of Vertical Ice, Watchman Gustav Johansen&rsquo;s Spectacles, and Zero Shots Fired.
+              </p>
+            </div>
+
+            <!-- Historical Thesis -->
+            <blockquote class="p-4 sm:p-5 rounded-2xl bg-clydeslate-900/90 border-l-4 border-retinal-400 border border-white/10 space-y-2 shadow-lg">
+              <p class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed italic">
+                &ldquo;Before nine Norwegian ski commandos could slip inside Vemork and drain half a ton of Nazi heavy water into the Måna River without firing a single fatal shot, four starving sons of Rjukan spent four minus-thirty-degree Arctic months scraping bitter reindeer moss off frozen granite&mdash;and paused with their charges coiled to find an elderly night watchman&rsquo;s lost eyeglasses.&rdquo;
+              </p>
+              <footer class="font-mono text-[11px] text-retinal-400 font-bold">
+                &mdash; Historical Thesis &bull; Operation Grouse / Swallow &amp; Operation Gunnerside &bull; Hardangervidda &amp; Vemork, Telemark, Norway
+              </footer>
+            </blockquote>
+
+            <!-- Action Buttons -->
+            <div class="flex flex-wrap items-center gap-3 pt-1">
+              <a
+                href="#historical-chronicle"
+                class="px-5 py-2.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-clydeslate-950 font-mono text-xs font-extrabold inline-flex items-center gap-2 shadow-lg transition-all"
+              >
+                <i class="fa-solid fa-landmark" aria-hidden="true"></i>
+                <span>Read 6-Chapter Chronicle</span>
+              </a>
+
+              <a
+                href="#commando-roll"
+                class="px-4 py-2.5 rounded-xl bg-clydeslate-850 hover:bg-clydeslate-800 text-amber-300 border border-amber-400/45 font-mono text-xs font-bold inline-flex items-center gap-2 transition-colors"
+              >
+                <i class="fa-solid fa-users" aria-hidden="true"></i>
+                <span>Meet All 12 Heroes</span>
+              </a>
+
+              <a
+                href="#complete-lyrics"
+                class="px-4 py-2.5 rounded-xl bg-clydeslate-850 hover:bg-clydeslate-800 text-retinal-300 border border-retinal-400/40 font-mono text-xs font-bold inline-flex items-center gap-2 transition-colors"
+              >
+                <i class="fa-solid fa-align-left" aria-hidden="true"></i>
+                <span>Read Complete Lyrics</span>
+              </a>
+
+              <button
+                type="button"
+                onclick="window.openBardNoteModal && window.openBardNoteModal(this.dataset.song, 'Singles Vault', 13)"
+                data-song="Nine Men on the Hardangervidda"
+                class="px-4 py-2.5 rounded-xl bg-amber-500/15 hover:bg-amber-500 text-amber-300 hover:text-clydeslate-950 border border-amber-400/50 font-mono text-xs font-bold inline-flex items-center gap-2 transition-all shadow focus:outline-none focus:ring-2 focus:ring-amber-400"
+                aria-label="Message the Bard about Nine Men on the Hardangervidda"
+                title="Send an email note directly to the Bard about this song"
+              >
+                <i class="fa-regular fa-envelope" aria-hidden="true"></i>
+                <span>Message the Bard</span>
+              </button>
+            </div>
+
+            <!-- 4-Card Hero Telemetry Pills -->
+            <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 pt-4 border-t border-white/10 font-mono text-xs">
+              <div class="p-3 rounded-xl bg-clydeslate-850/90 border border-white/10">
+                <span class="text-clydemist-400 block text-[10px] uppercase">Arctic Winter Exile</span>
+                <span class="text-base sm:text-lg font-bold text-amber-400">4 Months (&minus;30&deg;C)</span>
+              </div>
+              <div class="p-3 rounded-xl bg-clydeslate-850/90 border border-white/10">
+                <span class="text-clydemist-400 block text-[10px] uppercase">M&aring;na Gorge Wall</span>
+                <span class="text-base sm:text-lg font-bold text-sky-400">600 ft (200m) Ice</span>
+              </div>
+              <div class="p-3 rounded-xl bg-clydeslate-850/90 border border-white/10">
+                <span class="text-clydemist-400 block text-[10px] uppercase">Heavy Water Lost</span>
+                <span class="text-base sm:text-lg font-bold text-retinal-400">~500 kg &bull; 0 Shots</span>
+              </div>
+              <div class="p-3 rounded-xl bg-clydeslate-850/90 border border-white/10">
+                <span class="text-clydemist-400 block text-[10px] uppercase">Ski Escape</span>
+                <span class="text-base sm:text-lg font-bold text-emerald-400">250 Mi to Sweden</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: Multi-Still Interactive Showcase (5 cols) -->
+          <div class="lg:col-span-5 space-y-3">
+            <div class="relative rounded-2xl overflow-hidden bg-clydeslate-850 border-2 retinal-border retinal-glow shadow-2xl cursor-pointer group" onclick="openCurrentHeroLightbox()">
+              <div class="relative aspect-video sm:aspect-square overflow-hidden bg-black">
+                <img
+                  id="hero-showcase-img"
+                  src="assets/art/nine-men-on-the-hardangervidda-cover.webp"
+                  alt="Along the snow-corniced granite cliff rim of the 600-foot Måna River gorge in February 1943, nine Norwegian ski commandos in white snow-parkas and wooden hickory skis crouch beside Norwegian Elkhound Trygve above Vemork's glowing copper-amber hydroelectric powerhouse windows."
+                  class="w-full h-full object-cover transition-all duration-500 group-hover:scale-105"
+                  width="1000"
+                  height="1000"
+                  fetchpriority="high"
+                >
+                <div class="absolute inset-0 bg-gradient-to-t from-clydeslate-950 via-clydeslate-950/20 to-transparent"></div>
+                <div class="absolute top-3 left-3 flex items-center gap-2">
+                  <span class="px-3 py-1 rounded-lg bg-amber-500 text-clydeslate-950 font-mono text-[11px] font-extrabold uppercase shadow-lg">
+                    <i class="fa-solid fa-film mr-1" aria-hidden="true"></i>Coming Soon
+                  </span>
+                </div>
+                <div class="absolute top-3 right-3">
+                  <span class="px-2.5 py-1 rounded-lg bg-black/75 text-amber-300 font-mono text-[10px] font-bold">
+                    <i class="fa-solid fa-magnifying-glass-plus mr-1" aria-hidden="true"></i>Zoom
+                  </span>
+                </div>
+                <div class="absolute bottom-0 inset-x-0 p-5 flex items-end justify-between gap-4">
+                  <div>
+                    <span id="hero-showcase-label" class="text-[10px] font-mono uppercase tracking-widest text-retinal-400 font-bold block">Night of Feb 27&ndash;28, 1943 &bull; Rim of the 600-Foot M&aring;na River Gorge</span>
+                    <p id="hero-showcase-caption" class="font-display text-sm sm:text-base font-bold text-white">Nine White-Parka Ski Commandos &amp; Silent Witness Trygve Crouch Above Vemork&rsquo;s Glowing Copper-Amber Powerhouse Windows</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Thumbnail Switcher for Hero Stills -->
+            <div id="hero-stills-strip" class="grid grid-cols-5 gap-2">
+              <!-- Populated by JS -->
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Silent Witness & Relics Strip -->
+        <div class="p-4 sm:p-5 rounded-2xl bg-clydeslate-850/90 border border-white/10 flex flex-col lg:flex-row lg:items-center justify-between gap-4">
+          <div class="space-y-1">
+            <div class="flex items-center gap-2 font-mono text-[11px] uppercase tracking-wider text-retinal-400 font-bold">
+              <i class="fa-solid fa-paw text-sky-400" aria-hidden="true"></i>
+              <span>Visual Motif: Sub-Zero Silver-Nitrate &amp; Copper Fuse &bull; Silent Witness Trygve</span>
+            </div>
+            <p class="font-serif text-xs sm:text-sm text-clydemist-300">
+              Beside the snow-banked granite trail cairn and copper storm lantern on the Hardangervidda sits <strong class="text-retinal-300">Trygve</strong>, our frost-dusted dark silver-grey <strong class="text-white">Norwegian Elkhound (<em>Norsk Elghund</em>)</strong> keeping silent vigil from October parachutes to the Swedish border sunrise.
+            </p>
+          </div>
+          <div class="flex flex-wrap items-center gap-2 font-mono text-[11px] shrink-0">
+            <span class="px-3 py-1 rounded-lg bg-clydeslate-950 border border-retinal-400/30 text-retinal-300">Scraped Reindeer Moss</span>
+            <span class="px-3 py-1 rounded-lg bg-clydeslate-950 border border-retinal-400/30 text-retinal-300">Bare-Handed B2 Morse Key</span>
+            <span class="px-3 py-1 rounded-lg bg-clydeslate-950 border border-retinal-400/30 text-retinal-300">Johansen&rsquo;s Spectacles</span>
+            <span class="px-3 py-1 rounded-lg bg-clydeslate-950 border border-retinal-400/30 text-retinal-300">British Thompson Calling Card</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- 2. PC-FIRST INTERACTIVE ARCHIVAL CHRONICLE (6 CHAPTERS)             -->
+    <!-- =================================================================== -->
+    <div id="history-book" class="scroll-mt-16"></div>
+    <section id="historical-chronicle" class="py-16 sm:py-22 border-b border-white/10 bg-clydeslate-900/90 scroll-mt-16">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
+
+        <!-- Section Header & Reader Mode Switcher -->
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6">
+          <div class="space-y-3 max-w-3xl">
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-amber-500/20 border border-amber-400/50 text-amber-300 font-mono text-[11px] font-bold uppercase tracking-wider">
+              <i class="fa-solid fa-landmark text-amber-400" aria-hidden="true"></i>
+              <span>Interactive Historical Chronicle // 6 Verified Chapters (Oct 1942 &ndash; Mar 1943)</span>
+            </div>
+            <h2 class="font-display text-2xl sm:text-4xl lg:text-5xl font-extrabold text-white tracking-tight">
+              Grouse in the Blizzard &amp; The Raid on Vemork
+            </h2>
+            <p class="font-serif text-sm sm:text-base text-clydemist-200 leading-relaxed">
+              Designed for effortless desktop reading: scroll naturally through all six documented chapters with the sticky chapter index on the left&mdash;or switch to <strong class="text-amber-300">Click-a-Page Spread View</strong> where clicking anywhere on the left or right page turns the spread.
+            </p>
+          </div>
+
+          <!-- Reading Mode Toggle -->
+          <div class="flex flex-wrap items-center gap-2 font-mono text-xs shrink-0">
+            <button
+              type="button"
+              id="btn-mode-chronicle"
+              onclick="setReaderMode('chronicle')"
+              class="px-4 py-2.5 rounded-xl bg-amber-500 text-clydeslate-950 font-extrabold inline-flex items-center gap-2 shadow transition-all"
+            >
+              <i class="fa-solid fa-scroll" aria-hidden="true"></i>
+              <span>Scrolling Exhibition (PC Default)</span>
+            </button>
+            <button
+              type="button"
+              id="btn-mode-spread"
+              onclick="setReaderMode('spread')"
+              class="px-4 py-2.5 rounded-xl bg-clydeslate-850 hover:bg-clydeslate-800 text-clydemist-200 border border-white/15 font-semibold inline-flex items-center gap-2 transition-all"
+            >
+              <i class="fa-solid fa-book-open" aria-hidden="true"></i>
+              <span>Click-a-Page Spread View</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- MODE A (DEFAULT): PC-FIRST SCROLLING EXHIBITION WITH STICKY CHAPTER RAIL -->
+        <div id="chronicle-scroll-mode" class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+
+          <!-- Sticky Left Chapter Index Rail -->
+          <aside class="lg:col-span-3 lg:sticky lg:top-24 space-y-4" aria-label="Chronicle Chapters">
+            <div class="p-4 rounded-2xl bg-clydeslate-950/90 border border-retinal-400/30 shadow-xl space-y-3">
+              <div class="flex items-center justify-between font-mono text-[10px] uppercase tracking-widest text-retinal-400 font-bold border-b border-white/10 pb-2">
+                <span>Chapter Index</span>
+                <span id="chronicle-progress-pct">1 / 6</span>
+              </div>
+              <div class="w-full h-1.5 rounded-full bg-clydeslate-800 overflow-hidden">
+                <div id="chronicle-progress-bar" class="h-full bg-amber-400 transition-all duration-300" style="width: 16.6%;"></div>
+              </div>
+              <nav id="chronicle-rail-nav" class="flex lg:flex-col gap-1.5 overflow-x-auto lg:overflow-x-visible pb-1 lg:pb-0 font-mono text-xs">
+                <!-- Populated by JS -->
+              </nav>
+            </div>
+
+            <!-- Norwegian & Acoustic Glossary Quick Card -->
+            <div class="hidden lg:block p-4 rounded-2xl bg-clydeslate-850/90 border border-white/10 space-y-2.5 text-xs">
+              <div class="font-mono text-[10px] uppercase tracking-wider text-amber-400 font-bold">
+                <i class="fa-solid fa-compass mr-1" aria-hidden="true"></i>Telemark &amp; Nordic Glossary
+              </div>
+              <p class="font-serif text-clydemist-200 leading-relaxed">
+                <strong class="text-white">Hardangervidda</strong> &mdash; Europe&rsquo;s largest high-mountain plateau, barren snow and granite above Telemark.
+              </p>
+              <p class="font-serif text-clydemist-300 leading-relaxed">
+                <strong class="text-white">Reinlav &amp; Tungtvann</strong> &mdash; Reindeer moss lichen scraped off rocks to survive, and heavy water (D<sub>2</sub>O) produced at Vemork.
+              </p>
+              <p class="font-serif text-clydemist-300 leading-relaxed">
+                <strong class="text-white">Hardingfele &amp; Seljefl&oslash;yte</strong> &mdash; Sympathetic-string Norwegian Hardanger fiddle and breathy willow overtone flute driving the ballad.
+              </p>
+              <div class="pt-2 border-t border-white/10 font-mono text-[10px] text-clydemist-400">
+                Collection: <span class="text-retinal-300 font-bold">International Singles Vol. 1</span>
+              </div>
+            </div>
+          </aside>
+
+          <!-- Main Scrolling Editorial Canvas -->
+          <div id="chronicle-chapters-stream" class="lg:col-span-9 space-y-10">
+            <!-- Populated by JS -->
+          </div>
+        </div>
+
+        <!-- MODE B (OPTIONAL): CLICK-A-PAGE SPREAD VIEW -->
+        <div id="chronicle-spread-mode" class="hidden spread-shell rounded-3xl p-4 sm:p-6 lg:p-8 space-y-5">
+          <div id="spread-chapter-tabs" class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-1.5 font-mono text-[11px]">
+            <!-- Populated by JS -->
+          </div>
+
+          <div class="flex flex-wrap items-center justify-between gap-3 px-4 py-2.5 rounded-xl bg-clydeslate-950/90 border border-white/10 font-mono text-xs">
+            <span class="text-clydemist-300">
+              <i class="fa-solid fa-computer-mouse text-amber-400 mr-1.5" aria-hidden="true"></i>
+              <strong class="text-white">Tip:</strong> Click anywhere on the <strong class="text-amber-300">Left Page</strong> to go back, or the <strong class="text-amber-300">Right Page</strong> to advance (or use <kbd class="px-1.5 py-0.5 rounded bg-clydeslate-800 border border-white/20">&larr;</kbd> <kbd class="px-1.5 py-0.5 rounded bg-clydeslate-800 border border-white/20">&rarr;</kbd>).
+            </span>
+            <span id="spread-counter-label" class="text-amber-300 font-bold shrink-0">Chapter 1 of 6</span>
+          </div>
+
+          <div id="spread-book-frame" class="spread-book rounded-2xl overflow-hidden mx-auto max-w-6xl">
+            <div id="spread-content-grid" class="grid grid-cols-1 lg:grid-cols-12 min-h-[620px]">
+              <!-- Populated by JS -->
+            </div>
+          </div>
+
+          <div class="flex items-center justify-center gap-3 pt-1">
+            <div id="spread-dots" class="flex items-center gap-2"></div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- 3. INTERACTIVE COMMANDO & INSIDER ROSTER (12 HEROES)                -->
+    <!-- =================================================================== -->
+    <section id="commando-roll" class="py-16 sm:py-20 border-b border-white/10 bg-clydeslate-950 scroll-mt-16">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+          <div class="space-y-3 max-w-2xl">
+            <span class="px-3 py-1 rounded-full bg-amber-950/90 border border-amber-400/40 text-amber-300 font-mono text-[11px] font-bold uppercase tracking-wider">
+              Verified Order of Battle // Kompani Linge &amp; Rjukan Valley (1942&ndash;1943)
+            </span>
+            <h2 class="font-display text-2xl sm:text-4xl font-bold text-white">
+              The Ten Commandos &amp; Two Rjukan Insiders
+            </h2>
+            <p class="font-serif text-sm sm:text-base text-clydemist-200 leading-relaxed">
+              Four men of Operation Grouse/Swallow, six skiers of Operation Gunnerside (nine entering the gorge while Haugland guarded the plateau radio), resident agent Einar Skinnarland, and night watchman Gustav Johansen. Every single commando survived World War II.
+            </p>
+          </div>
+          <div class="flex flex-wrap items-center gap-2 font-mono text-xs shrink-0" role="group" aria-label="Filter commando roster">
+            <button type="button" onclick="filterCommandoRoll('all')" id="roll-filter-all" class="px-3.5 py-2 rounded-xl bg-amber-500 text-clydeslate-950 font-extrabold transition-all">All Twelve (12)</button>
+            <button type="button" onclick="filterCommandoRoll('grouse')" id="roll-filter-grouse" class="px-3.5 py-2 rounded-xl bg-clydeslate-850 text-clydemist-200 border border-white/15 hover:bg-clydeslate-800 font-bold transition-all">Grouse (4)</button>
+            <button type="button" onclick="filterCommandoRoll('gunnerside')" id="roll-filter-gunnerside" class="px-3.5 py-2 rounded-xl bg-clydeslate-850 text-clydemist-200 border border-white/15 hover:bg-clydeslate-800 font-bold transition-all">Gunnerside (6)</button>
+            <button type="button" onclick="filterCommandoRoll('insiders')" id="roll-filter-insiders" class="px-3.5 py-2 rounded-xl bg-clydeslate-850 text-clydemist-200 border border-white/15 hover:bg-clydeslate-800 font-bold transition-all">Rjukan (2)</button>
+          </div>
+        </div>
+
+        <div id="commando-roll-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+          <!-- Populated by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- 4. HISTORIAN'S NUANCE & FACT-CHECK LEDGER                           -->
+    <!-- =================================================================== -->
+    <section id="fact-ledger" class="py-16 sm:py-20 border-b border-white/10 bg-clydeslate-900/75 scroll-mt-16">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+          <div class="space-y-3 max-w-2xl">
+            <span class="px-3 py-1 rounded-full bg-emerald-950/90 border border-emerald-400/40 text-emerald-300 font-mono text-[11px] font-bold uppercase tracking-wider">
+              Historian&rsquo;s Nuance &amp; Fact-Check Ledger // Archival Precision
+            </span>
+            <h2 class="font-display text-2xl sm:text-4xl font-bold text-white">
+              Units, Relics &amp; Why Ten Commandos Became Nine
+            </h2>
+            <p class="font-serif text-sm sm:text-base text-clydemist-200 leading-relaxed">
+              Clarifying the most frequent historical mix-ups about the Vemork heavy-water raid&mdash;from the 200-meter gorge depth to separating Johansen&rsquo;s spectacles from the deliberate British submachine gun.
+            </p>
+          </div>
+          <div class="flex flex-wrap items-center gap-2 font-mono text-xs shrink-0" role="group" aria-label="Filter fact ledger">
+            <button type="button" onclick="filterFactLedger('all')" id="ledger-filter-all" class="px-3.5 py-2 rounded-xl bg-amber-500 text-clydeslate-950 font-extrabold transition-all">All (6)</button>
+            <button type="button" onclick="filterFactLedger('ops')" id="ledger-filter-ops" class="px-3.5 py-2 rounded-xl bg-clydeslate-850 text-emerald-300 border border-emerald-500/35 hover:bg-clydeslate-800 font-bold transition-all">Operations (3)</button>
+            <button type="button" onclick="filterFactLedger('relics')" id="ledger-filter-relics" class="px-3.5 py-2 rounded-xl bg-clydeslate-850 text-amber-300 border border-amber-500/35 hover:bg-clydeslate-800 font-bold transition-all">Relics &amp; Craft (3)</button>
+          </div>
+        </div>
+
+        <div id="fact-ledger-grid" class="grid grid-cols-1 md:grid-cols-2 gap-4">
+          <!-- Populated by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- 5. 3-PILLAR HISTORICAL MATRIX                                       -->
+    <!-- =================================================================== -->
+    <section id="ledger-matrix" class="py-16 sm:py-20 border-b border-white/10 bg-clydeslate-950 scroll-mt-16">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
+        <div class="max-w-3xl space-y-3">
+          <span class="px-3 py-1 rounded-full bg-retinal-950 border border-retinal-400/40 text-retinal-300 font-mono text-[11px] font-bold uppercase tracking-wider">
+            Interactive Framework I // 3-Pillar Historical Matrix
+          </span>
+          <h2 class="font-display text-2xl sm:text-4xl font-bold text-white">
+            Arctic Survival, Moral Restraint &amp; 250 Miles to Freedom
+          </h2>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+          <article class="p-6 sm:p-7 rounded-2xl bg-clydeslate-850/95 border retinal-border flex flex-col justify-between gap-5 shadow-xl">
+            <div class="space-y-4">
+              <div class="flex items-center justify-between gap-2">
+                <span class="px-2.5 py-1 rounded bg-retinal-950 border border-retinal-400/40 text-retinal-300 font-mono text-[10px] font-bold uppercase tracking-wider">
+                  PILLAR I // SVENSBU SURVIVAL
+                </span>
+                <i class="fa-solid fa-snowflake text-sky-400 text-lg" aria-hidden="true"></i>
+              </div>
+              <div>
+                <div class="text-2xl sm:text-3xl font-display font-extrabold text-retinal-400">4 Months</div>
+                <div class="text-[11px] font-mono text-clydemist-400 mt-0.5">&minus;30&deg;C Blizzards &bull; Scraped Reindeer Moss &bull; Bare-Handed Morse</div>
+              </div>
+              <h3 class="font-display text-lg sm:text-xl font-bold text-white leading-snug">Holding the Plateau After Freshman Fell</h3>
+              <p class="font-serif text-xs sm:text-sm text-slate-200 leading-relaxed">When British gliders crashed in November 1942 and the Gestapo hunted the plateau, four young men from Rjukan refused to quit the mountain—living on boiled lichen and a single Christmas reindeer inside snow-buried Svensbu hut.</p>
+              <p class="font-sans text-xs text-clydemist-300 leading-relaxed">Night after night, Knut Haugland slept with wet-cell batteries inside his sleeping bag and tapped bare-handed Morse code so London would never lose sight of Vemork.</p>
+            </div>
+            <blockquote class="p-3.5 rounded-xl bg-clydeslate-950/90 border-l-2 border-retinal-400 font-serif text-xs italic text-retinal-200">
+              &ldquo;They scraped the bitter reindeer moss off granite under crusted snow / While Haugland tapped his freezing key to keep the London wire aglow!&rdquo;
+            </blockquote>
+          </article>
+
+          <article class="p-6 sm:p-7 rounded-2xl bg-clydeslate-850/95 border retinal-border flex flex-col justify-between gap-5 shadow-xl">
+            <div class="space-y-4">
+              <div class="flex items-center justify-between gap-2">
+                <span class="px-2.5 py-1 rounded bg-retinal-950 border border-retinal-400/40 text-retinal-300 font-mono text-[10px] font-bold uppercase tracking-wider">
+                  PILLAR II // THE CELLAR PAUSE
+                </span>
+                <i class="fa-solid fa-glasses text-retinal-400 text-lg" aria-hidden="true"></i>
+              </div>
+              <div>
+                <div class="text-2xl sm:text-3xl font-display font-extrabold text-retinal-400">30 Seconds</div>
+                <div class="text-[11px] font-mono text-clydemist-400 mt-0.5">600-ft Ice Gorge &bull; 18 Heavy-Water Cells &bull; Watchman&rsquo;s Spectacles</div>
+              </div>
+              <h3 class="font-display text-lg sm:text-xl font-bold text-white leading-snug">Stopping an Atomic Bomb Without Losing Humanity</h3>
+              <p class="font-serif text-xs sm:text-sm text-slate-200 leading-relaxed">Bypassing minefields by climbing the vertical 600-foot Måna River gorge, Rønneberg&rsquo;s demolition squad crawled through an iron cable duct and laced Nobel 808 charges around all 18 electrolysis cells.</p>
+              <p class="font-sans text-xs text-clydemist-300 leading-relaxed">Even with German sentries yards away, Rønneberg paused before lighting the 30-second fuses to search the cellar floor and return 62-year-old watchman Gustav Johansen&rsquo;s misplaced eyeglasses.</p>
+            </div>
+            <blockquote class="p-3.5 rounded-xl bg-clydeslate-950/90 border-l-2 border-retinal-400 font-serif text-xs italic text-retinal-200">
+              &ldquo;With charges coiled around the tanks, they paused to find the old man&rsquo;s glass! / Trimmed down the fuse to thirty ticks and pushed him safely up the pass!&rdquo;
+            </blockquote>
+          </article>
+
+          <article class="p-6 sm:p-7 rounded-2xl bg-clydeslate-850/95 border retinal-border flex flex-col justify-between gap-5 shadow-xl">
+            <div class="space-y-4">
+              <div class="flex items-center justify-between gap-2">
+                <span class="px-2.5 py-1 rounded bg-retinal-950 border border-retinal-400/40 text-retinal-300 font-mono text-[10px] font-bold uppercase tracking-wider">
+                  PILLAR III // ZERO SHOTS &amp; ESCAPE
+                </span>
+                <i class="fa-solid fa-person-skiing-nordic text-emerald-400 text-lg" aria-hidden="true"></i>
+              </div>
+              <div>
+                <div class="text-2xl sm:text-3xl font-display font-extrabold text-retinal-400">250 Miles</div>
+                <div class="text-[11px] font-mono text-clydemist-400 mt-0.5">~500 kg D2O Destroyed &bull; British Gun Left Behind &bull; All 10 Survived</div>
+              </div>
+              <h3 class="font-display text-lg sm:text-xl font-bold text-white leading-snug">Shielding Rjukan &amp; Out-Skiing 3,000 Soldiers</h3>
+              <p class="font-serif text-xs sm:text-sm text-slate-200 leading-relaxed">Roaring hydro turbines masked the blast as half a ton of heavy water drained harmlessly into the river with zero shots fired. Leaving a British Thompson submachine gun in the snow protected Rjukan families from Gestapo reprisals.</p>
+              <p class="font-sans text-xs text-clydemist-300 leading-relaxed">While 3,000 German troops swept the white plateau, five commandos skied 250 miles in full British uniform into neutral Sweden&mdash;and all ten men survived the war.</p>
+            </div>
+            <blockquote class="p-3.5 rounded-xl bg-clydeslate-950/90 border-l-2 border-retinal-400 font-serif text-xs italic text-retinal-200">
+              &ldquo;They left a British gun behind to spare Rjukan from the pain! / While five men skied two hundred fifty miles to Sweden and their rest!&rdquo;
+            </blockquote>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- 6. 10 VISUAL STORY CHAPTERS & 24FPS CINEMA PREVIEW GALLERY          -->
+    <!-- =================================================================== -->
+    <section id="chronicle-arc" class="py-16 sm:py-20 border-b border-white/10 bg-clydeslate-900/60 scroll-mt-16">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+          <div class="space-y-3 max-w-3xl">
+            <span class="px-3 py-1 rounded-full bg-retinal-950 border border-retinal-400/40 text-retinal-300 font-mono text-[11px] font-bold uppercase tracking-wider">
+              Interactive Framework II // 10 Story Chapters &amp; 24fps Cinema Stills
+            </span>
+            <h2 class="font-display text-2xl sm:text-4xl font-bold text-white">
+              Scene-by-Scene Visual Architecture (05:49)
+            </h2>
+            <p class="font-serif text-sm sm:text-base text-clydemist-200 leading-relaxed">
+              Preview all ten visual chapters from the 65-scene 24fps cinema music video (<strong class="text-amber-300">Coming Soon</strong>). Click any frame below to inspect it in high resolution.
+            </p>
+          </div>
+          <div class="flex flex-wrap items-center gap-2 shrink-0">
+            <span class="px-4 py-2 rounded-xl bg-amber-500/15 border border-amber-400/45 text-amber-300 font-mono text-xs font-extrabold inline-flex items-center gap-2">
+              <i class="fa-solid fa-film text-[11px]" aria-hidden="true"></i>
+              <span>Official Music Video &bull; Coming Soon</span>
+            </span>
+          </div>
+        </div>
+
+        <div id="story-chapters-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+          <!-- Populated by JS -->
+        </div>
+
+        <!-- 3-Plate Visual Development Study Strip -->
+        <div class="pt-6 border-t border-white/10 space-y-4">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <h3 class="font-display text-lg sm:text-xl font-bold text-white">
+              Visual Development Archive &mdash; 3 Concept Studies
+            </h3>
+            <span class="font-mono text-[11px] text-clydemist-400">Locked Production Palette: Sub-Zero Silver-Nitrate &amp; 2200K Copper Fuse</span>
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+          <article class="rounded-2xl overflow-hidden bg-clydeslate-900 border border-white/10 hover:border-retinal-400/50 transition-colors shadow-lg group">
+            <div class="relative aspect-video bg-black overflow-hidden cursor-pointer" onclick="openPlateLightbox('assets/stills/03-style-silver-nitrate-copper.webp', 'Sub-Zero Silver-Nitrate &amp; Copper Fuse — LOCKED FILM STYLE // CONCEPT 2')">
+              <img src="assets/stills/03-style-silver-nitrate-copper.webp" alt="Sub-Zero Silver-Nitrate &amp; Copper Fuse" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy">
+              <span class="absolute top-2 left-2 px-2 py-0.5 rounded bg-clydeslate-950/90 border border-amber-400/40 text-amber-300 font-mono text-[9px] font-bold uppercase">LOCKED FILM STYLE // CONCEPT 2</span>
+            </div>
+            <div class="p-4 space-y-1.5">
+              <h4 class="font-display text-sm font-bold text-white">Sub-Zero Silver-Nitrate &amp; Copper Fuse</h4>
+              <p class="font-serif text-xs text-clydemist-300 leading-relaxed">Selected 24fps bleach-bypass Nordic winter noir: 85% desaturated bone-white snow and obsidian granite pierced solely by 2200K molten copper-amber lantern, window, and fuse light.</p>
+            </div>
+          </article>
+          <article class="rounded-2xl overflow-hidden bg-clydeslate-900 border border-white/10 hover:border-retinal-400/50 transition-colors shadow-lg group">
+            <div class="relative aspect-video bg-black overflow-hidden cursor-pointer" onclick="openPlateLightbox('assets/stills/02-style-arctic-moonlight.webp', 'Arctic Moonlight Anamorphic — ARCHIVAL STUDY // CONCEPT 1')">
+              <img src="assets/stills/02-style-arctic-moonlight.webp" alt="Arctic Moonlight Anamorphic" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy">
+              <span class="absolute top-2 left-2 px-2 py-0.5 rounded bg-clydeslate-950/90 border border-amber-400/40 text-amber-300 font-mono text-[9px] font-bold uppercase">ARCHIVAL STUDY // CONCEPT 1</span>
+            </div>
+            <div class="p-4 space-y-1.5">
+              <h4 class="font-display text-sm font-bold text-white">Arctic Moonlight Anamorphic</h4>
+              <p class="font-serif text-xs text-clydemist-300 leading-relaxed">Deep glacial cobalt-blue moonlight visual study exploring the sheer nocturnal scale of the 600-foot Måna River canyon.</p>
+            </div>
+          </article>
+          <article class="rounded-2xl overflow-hidden bg-clydeslate-900 border border-white/10 hover:border-retinal-400/50 transition-colors shadow-lg group">
+            <div class="relative aspect-video bg-black overflow-hidden cursor-pointer" onclick="openPlateLightbox('assets/stills/04-style-nordic-woodblock.webp', 'Nordic Woodblock &amp; Gouache — ARCHIVAL STUDY // CONCEPT 3')">
+              <img src="assets/stills/04-style-nordic-woodblock.webp" alt="Nordic Woodblock &amp; Gouache" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy">
+              <span class="absolute top-2 left-2 px-2 py-0.5 rounded bg-clydeslate-950/90 border border-amber-400/40 text-amber-300 font-mono text-[9px] font-bold uppercase">ARCHIVAL STUDY // CONCEPT 3</span>
+            </div>
+            <div class="p-4 space-y-1.5">
+              <h4 class="font-display text-sm font-bold text-white">Nordic Woodblock &amp; Gouache</h4>
+              <p class="font-serif text-xs text-clydemist-300 leading-relaxed">Hand-carved Scandinavian folktale print study contrasting bone-white mountain drifts against copper ink highlights.</p>
+            </div>
+          </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- 7. COMING SOON SHOWCASE CARD, BARD'S STORY & COMPLETE LYRICS        -->
+    <!-- =================================================================== -->
+    <section id="single-vault-card" class="py-16 sm:py-20 bg-clydeslate-950 scroll-mt-16">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
+
+        <!-- Coming Soon Cinema Showcase Card -->
+        <div class="rounded-3xl overflow-hidden bg-clydeslate-900 border-2 retinal-border retinal-glow shadow-2xl">
+          <div class="relative aspect-video w-full overflow-hidden bg-clydeslate-950 group cursor-pointer" onclick="openPlateLightbox('assets/art/nine-men-on-the-hardangervidda-banner.webp', 'Nine Men on the Hardangervidda — Official 24fps Cinema Music Video (Coming Soon)')">
+            <img
+              src="assets/art/nine-men-on-the-hardangervidda-banner.webp"
+              alt="Nine Men on the Hardangervidda Official Cinema Preview: Nine white-parka ski commandos on the 600-foot Måna River gorge rim above Vemork beside Norwegian Elkhound Trygve"
+              class="w-full h-full object-cover opacity-80 group-hover:scale-105 transition-transform duration-500"
+            >
+            <div class="absolute inset-0 bg-gradient-to-t from-clydeslate-950 via-clydeslate-950/55 to-black/45 flex flex-col items-center justify-center p-6 text-center space-y-4">
+              <span class="px-4 py-1.5 rounded-full bg-amber-400 text-clydeslate-950 font-mono text-xs sm:text-sm font-extrabold uppercase tracking-widest shadow-lg">
+                <i class="fa-solid fa-film mr-1.5" aria-hidden="true"></i>Official 24fps Cinema Music Video &bull; Coming Soon
+              </span>
+              <h3 class="font-display text-2xl sm:text-4xl font-extrabold text-white max-w-2xl">
+                Nine Men on the Hardangervidda
+              </h3>
+              <p class="font-serif text-xs sm:text-base text-slate-200 max-w-xl">
+                Mastered in Sub-Zero Silver-Nitrate &amp; Copper Fuse Nordic Winter Noir (05:49, E Minor Dorian, 88 BPM) with Hardanger fiddle, willow overtone flute, tagelharpa, frame drum, Scandinavian baritone, and crystalline Nordic soprano. Coming soon to <strong class="text-amber-300">@TheShadyRiverBard</strong>.
+              </p>
+              <div class="flex flex-wrap items-center justify-center gap-3 pt-2" onclick="event.stopPropagation()">
+                <a
+                  href="https://www.youtube.com/@TheShadyRiverBard"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="px-5 py-2.5 rounded-xl bg-red-600 hover:bg-red-500 text-white font-mono text-xs font-extrabold inline-flex items-center gap-2 shadow-xl transition-all hover:scale-105"
+                >
+                  <i class="fa-brands fa-youtube text-sm" aria-hidden="true"></i>
+                  <span>Subscribe on YouTube for Release &#8599;</span>
+                </a>
+                <button
+                  type="button"
+                  onclick="window.openBardNoteModal && window.openBardNoteModal(this.dataset.song, 'Singles Vault', 13)"
+                  data-song="Nine Men on the Hardangervidda"
+                  class="px-4 py-2.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-clydeslate-950 font-mono text-xs font-extrabold inline-flex items-center gap-2 shadow transition-colors"
+                >
+                  <i class="fa-regular fa-envelope" aria-hidden="true"></i>
+                  <span>Message the Bard</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- The Bard's Story Essay -->
+        <div class="p-6 sm:p-8 rounded-3xl bg-clydeslate-900/95 border retinal-border space-y-4 shadow-xl">
+          <div class="flex items-center gap-2 font-mono text-xs text-retinal-400 uppercase tracking-wider">
+            <i class="fa-solid fa-feather" aria-hidden="true"></i>
+            <span class="font-bold text-white">The Bard&rsquo;s Story &bull; &ldquo;Grouse in the Blizzard&rdquo;</span>
+          </div>
+          <div class="space-y-4">
+            <p class="font-serif text-sm sm:text-base text-slate-200 leading-relaxed">Before nine Norwegian commandos could slip inside the Nazi-guarded Vemork hydroelectric plant on the night of February 27&ndash;28, 1943 and destroy the heavy water needed for a German atomic reactor, four young men from Rjukan&mdash;<strong class="text-white">Jens-Anton Poulsson, Arne Kjelstrup, Knut Haugland, and Claus Helberg</strong>&mdash;had to survive four brutal Arctic winter months stranded on the treeless Hardangervidda plateau.</p>
+            <p class="font-serif text-sm sm:text-base text-slate-200 leading-relaxed">Cut off after British glider troops crashed in a November storm and hunted in minus-thirty-degree blizzards, they stayed alive inside a snow-buried mountain hut called Svensbu by scraping bitter reindeer moss off frozen granite until a single Christmas Eve reindeer saved them from starvation, while Haugland warmed frozen wet-cell batteries inside sleeping bags to keep their bare-handed Morse radio link to London alive.</p>
+            <p class="font-serif text-sm sm:text-base text-slate-200 leading-relaxed">Joined in February by twenty-three-year-old <strong class="text-white">Joachim R&oslash;nneberg</strong> and five Gunnerside skiers, nine men scaled the sheer six-hundred-foot icy gorge of the M&aring;na River that German guards deemed unclimbable, paused with their charges set to help elderly Norwegian night watchman <strong class="text-white">Gustav Johansen</strong> find his misplaced eyeglasses, drained half a ton of heavy water into the river beneath the roar of the turbines without firing a single fatal shot, left a British submachine gun behind to spare local villagers from reprisal, and skied two hundred and fifty miles across the mountains into neutral Sweden.</p>
+          </div>
+          <div class="pt-4 border-t border-white/10 font-serif text-xs sm:text-sm text-retinal-300 italic">
+            Dedicated to the ten Norwegian commandos of Operation Grouse/Swallow and Operation Gunnerside, to resident Rjukan agent Einar Skinnarland, and to night watchman Gustav Johansen&mdash;ordinary Norwegians who proved you can stop an empire&rsquo;s darkest weapon without ever forfeiting your humanity.
+          </div>
+        </div>
+
+        <!-- Complete Verified Lyrics Vault -->
+        <div id="complete-lyrics" class="p-6 sm:p-8 lg:p-10 rounded-3xl bg-clydeslate-900/95 border-2 retinal-border space-y-6 shadow-2xl scroll-mt-24">
+          <div class="flex flex-wrap items-center justify-between gap-4 border-b border-white/10 pb-5">
+            <div>
+              <span class="font-mono text-[11px] uppercase tracking-wider text-retinal-400 font-bold block">Verified Publishing Text</span>
+              <h2 class="font-display text-2xl sm:text-3xl font-bold text-white">Complete Lyrics &mdash; Nine Men on the Hardangervidda</h2>
+            </div>
+            <div class="flex flex-wrap items-center gap-2">
+              <button
+                type="button"
+                onclick="copyDedicatedLyrics()"
+                id="btn-copy-dedicated-lyrics"
+                class="px-4 py-2 rounded-xl bg-retinal-500 hover:bg-retinal-400 text-clydeslate-950 font-mono text-xs font-bold inline-flex items-center gap-2 shadow transition-all"
+              >
+                <i class="fa-regular fa-copy" aria-hidden="true"></i>
+                <span id="label-copy-dedicated">Copy Complete Lyrics</span>
+              </button>
+              <button
+                type="button"
+                onclick="window.openBardNoteModal && window.openBardNoteModal(this.dataset.song, 'Singles Vault', 13)"
+                data-song="Nine Men on the Hardangervidda"
+                class="px-4 py-2 rounded-xl bg-amber-500/15 hover:bg-amber-500 text-amber-300 hover:text-clydeslate-950 border border-amber-400/50 font-mono text-xs font-bold inline-flex items-center gap-2 shadow transition-all focus:outline-none focus:ring-2 focus:ring-amber-400"
+                aria-label="Message the Bard about Nine Men on the Hardangervidda"
+                title="Send an email note directly to the Bard about this song"
+              >
+                <i class="fa-regular fa-envelope" aria-hidden="true"></i>
+                <span>Message the Bard</span>
+              </button>
+            </div>
+          </div>
+
+          <div id="lyrics-stanzas-grid" class="grid grid-cols-1 md:grid-cols-2 gap-4">
+            <div class="p-5 rounded-2xl bg-clydeslate-900/90 border border-white/10 space-y-1.5"><span class="text-retinal-400 font-mono text-xs font-bold uppercase tracking-wider block mb-2">[Spoken Intro]</span><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">Six hundred feet of vertical ice above a frozen river gorge.</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">Thirty degrees below zero on the Hardangervidda.</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">And four starving Norwegians scraping reindeer moss off the granite, so the world would never see a Nazi sun.</div></div>
+            <div class="p-5 rounded-2xl bg-clydeslate-900/90 border border-white/10 space-y-1.5"><span class="text-retinal-400 font-mono text-xs font-bold uppercase tracking-wider block mb-2">[Verse 1]</span><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">Four sons of Rjukan dropped in white</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">When the autumn gliders fell</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">Stranded inside the Svensbu hut</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">In a thirty-below winter hell!</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">They scraped the bitter reindeer moss</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">Off granite under crusted snow</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">While Haugland tapped his freezing key</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">To keep the London wire aglow!</div></div>
+            <div class="p-5 rounded-2xl bg-clydeslate-900/90 border border-white/10 space-y-1.5"><span class="text-retinal-400 font-mono text-xs font-bold uppercase tracking-wider block mb-2">[Verse 2]</span><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">One bull reindeer on Christmas Eve</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">Kept four hollow men alive</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">Till Rønneberg came through the gale</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">With plastic charges and his five!</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">Ten brothers met inside the storm</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">Left Haugland by the radio wire</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">While nine men waxed their wooden skis</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">To kill an empire&#x27;s wicked fire!</div></div>
+            <div class="p-5 rounded-2xl bg-clydeslate-900/90 border border-white/10 space-y-1.5"><span class="text-retinal-400 font-mono text-xs font-bold uppercase tracking-wider block mb-2">[Pre-Chorus]</span><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">High above the mined suspension bridge</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">Where German searchlights swept the snow</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">Nine white parkas gripped the icy cliff</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">Where no living guard would go!</div></div>
+            <div class="p-5 rounded-2xl bg-clydeslate-900/90 border border-white/10 space-y-1.5"><span class="text-retinal-400 font-mono text-xs font-bold uppercase tracking-wider block mb-2">[Chorus]</span><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">Nine men in the blizzard, ghosts against the white!</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">Hardangervidda!</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">Six hundred feet down the gorge at dead of night!</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">Four months eating moss on a frozen mountain floor</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">To drown the heavy water beneath the turbine roar!</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">Not a shot was fired! Not a word was said!</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">Zero shots in the snow!</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">Nine men in the blizzard, where no guard would tread!</div></div>
+            <div class="p-5 rounded-2xl bg-clydeslate-900/90 border border-white/10 space-y-1.5"><span class="text-retinal-400 font-mono text-xs font-bold uppercase tracking-wider block mb-2">[Verse 3]</span><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">Through narrow iron cable ducts</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">Where eighteen steel cylinders hum</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">Old Johansen searched his cellar desk</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">With trembling fingers cold and numb</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">With charges coiled around the tanks</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">They paused to find the old man&#x27;s glass!</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">Trimmed down the fuse to thirty ticks</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">And pushed him safely up the pass!</div></div>
+            <div class="p-5 rounded-2xl bg-clydeslate-900/90 border border-white/10 space-y-1.5"><span class="text-retinal-400 font-mono text-xs font-bold uppercase tracking-wider block mb-2">[Chorus]</span><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">Nine men in the blizzard, ghosts against the white!</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">Hardangervidda!</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">Six hundred feet down the gorge at dead of night!</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">Four months eating moss on a frozen mountain floor</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">To drown the heavy water beneath the turbine roar!</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">Not a shot was fired! Not a word was said!</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">Zero shots in the snow!</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">Nine men in the blizzard, where no guard would tread!</div></div>
+            <div class="p-5 rounded-2xl bg-clydeslate-900/90 border border-white/10 space-y-1.5"><span class="text-retinal-400 font-mono text-xs font-bold uppercase tracking-wider block mb-2">[Bridge]</span><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">One muffled thump beneath the floor!</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">Half a ton ran down the drain!</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">They left a British gun behind</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">To spare Rjukan from the pain!</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">Three thousand soldiers hunted ghosts</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">Across the blinding winter crest</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">While five men skied two hundred fifty miles</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">To Sweden and their rest!</div></div>
+            <div class="p-5 rounded-2xl bg-clydeslate-900/90 border border-white/10 space-y-1.5"><span class="text-retinal-400 font-mono text-xs font-bold uppercase tracking-wider block mb-2">[Chorus]</span><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">Nine men in the blizzard, ghosts against the white!</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">Hardangervidda!</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">Six hundred feet down the gorge at dead of night!</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">Four months eating moss on a frozen mountain floor</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">To drown the heavy water beneath the turbine roar!</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">Not a shot was fired! Not a word was said!</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">Zero shots in the snow!</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">Nine men in the blizzard, where no guard would tread!</div></div>
+            <div class="p-5 rounded-2xl bg-clydeslate-900/90 border border-white/10 space-y-1.5"><span class="text-retinal-400 font-mono text-xs font-bold uppercase tracking-wider block mb-2">[Outro]</span><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">Nine men in the blizzard</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">Hardangervidda</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">Ghosts against the white</div></div>
+            <div class="p-5 rounded-2xl bg-clydeslate-900/90 border border-white/10 space-y-1.5"><span class="text-retinal-400 font-mono text-xs font-bold uppercase tracking-wider block mb-2">[Spoken Outro]</span><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">February twenty-eighth, nineteen forty-three.</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">Half a ton of heavy water drained into the Måna River without a single fatal shot.</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">They paused with the charges set to find an old watchman&#x27;s glasses.</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">And skied two hundred and fifty miles across the mountains into freedom.</div></div>
+          </div>
+
+          <div class="pt-4 border-t border-white/10 flex flex-wrap items-center justify-between gap-3 font-mono text-xs text-clydemist-400">
+            <span>&copy; 2026 The Shady River Bard / Shady River Homestead LLC. All rights reserved.</span>
+            <a href="../" class="text-retinal-400 hover:underline">&larr; Return to The Singles Vault (All 13 Singles)</a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- HIGH-RES PLATE LIGHTBOX MODAL -->
+  <div
+    id="plate-lightbox"
+    onclick="if(event.target === this) closePlateLightbox()"
+    class="fixed inset-0 z-50 hidden bg-black/90 backdrop-blur-md flex items-center justify-center p-4"
+    role="dialog"
+    aria-modal="true"
+    aria-label="High-Resolution Historical Plate Viewer"
+  >
+    <div class="relative max-w-5xl w-full space-y-3">
+      <div class="flex items-center justify-between gap-4">
+        <p id="lightbox-caption" class="font-mono text-xs sm:text-sm text-amber-200 font-semibold"></p>
+        <button
+          type="button"
+          onclick="closePlateLightbox()"
+          class="px-3.5 py-1.5 rounded-lg bg-clydeslate-850 hover:bg-clydeslate-800 border border-white/20 text-white font-mono text-xs font-bold shrink-0"
+        >
+          Close [Esc]
+        </button>
+      </div>
+      <div class="rounded-2xl overflow-hidden border-2 retinal-border bg-black shadow-2xl">
+        <img id="lightbox-img" src="" alt="" class="w-full max-h-[82vh] object-contain mx-auto">
+      </div>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="border-t border-white/10 bg-clydeslate-900/95 py-10 px-4">
+    <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4 font-mono text-xs text-clydemist-400">
+      <div class="flex items-center gap-3">
+        <img src="../../assets/images/logo-mark.webp" alt="The Shady River Bard" class="w-8 h-8 rounded-lg border border-retinal-400/40">
+        <span>The Shady River Bard &bull; Singles Vault #13 &bull; International Singles Vol. 1 &bull; Coming Soon</span>
+      </div>
+      <div class="flex flex-wrap items-center gap-4">
+        <a href="../" class="hover:text-retinal-400 transition-colors">Singles Vault (13)</a>
+        <a href="../../vault/" class="hover:text-retinal-400 transition-colors">Album Vault</a>
+        <a href="../../practice.html" class="hover:text-retinal-400 transition-colors">Practice Studio</a>
+        <a href="../../" class="hover:text-retinal-400 transition-colors">Home</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- SCRIPTS -->
+  <script src="../../assets/js/a11y.js"></script>
+  <script src="../data/singles-data.js?v=20261216_13"></script>
+  <script>
+    (function() {
+      const HERO_STILLS = [
+  {
+    "src": "assets/art/nine-men-on-the-hardangervidda-cover.webp",
+    "full": "assets/stills/00-gorge-rim-tableau.webp",
+    "label": "Night of Feb 27–28, 1943 • Rim of the 600-Foot Måna River Gorge",
+    "caption": "Nine White-Parka Ski Commandos & Silent Witness Trygve Crouch Above Vemork's Glowing Copper-Amber Powerhouse Windows",
+    "thumb_label": "Gorge Rim"
+  },
+  {
+    "src": "assets/stills/01-reindeer-moss-scout.webp",
+    "full": "assets/stills/01-reindeer-moss-scout.webp",
+    "label": "December 1942 • Outside Snow-Buried Svensbu Hut (-30°C)",
+    "caption": "Starving Grouse Scout Scrapes Bitter Reindeer Moss Off Frozen Granite Beside Norwegian Elkhound Trygve",
+    "thumb_label": "Reindeer Moss"
+  },
+  {
+    "src": "assets/stills/film-s14-haugland-morse-key.webp",
+    "full": "assets/stills/film-s14-haugland-morse-key.webp",
+    "label": "Winter 1942–1943 • Svensbu Wireless Link to London",
+    "caption": "Sgt. Knut Haugland Taps Bare-Handed Morse Updates to SOE on Freezing Wet-Cell Batteries",
+    "thumb_label": "Morse Key"
+  },
+  {
+    "src": "assets/stills/film-s35-johansen-spectacles.webp",
+    "full": "assets/stills/film-s35-johansen-spectacles.webp",
+    "label": "Midnight, Feb 28, 1943 • Vemork Heavy-Water Cellar",
+    "caption": "With Nobel 808 Charges Coiled Around 18 Cells, Rønneberg Pauses to Return Elderly Watchman Gustav Johansen's Spectacles",
+    "thumb_label": "Old Man's Glass"
+  },
+  {
+    "src": "assets/stills/film-s49-five-skiers-sweden.webp",
+    "full": "assets/stills/film-s49-five-skiers-sweden.webp",
+    "label": "March 1943 • 250 Miles Across the Winter Mountains",
+    "caption": "While 3,000 German Troops Sweep Empty Drifts, Five Raiders Ski 250 Miles in British Uniform to Neutral Sweden",
+    "thumb_label": "250 Mi Escape"
+  }
+];
+      const CHAPTERS = [
+  {
+    "id": "ch-1",
+    "num": "01",
+    "nav_label": "1. Autumn Drop (Oct 1942)",
+    "folio_header": "CHAPTER I // OCTOBER 18 – NOVEMBER 20, 1942",
+    "title": "Four Sons of Rjukan Drop Into the White Empty",
+    "classification": "Documented SOE & Linge Record",
+    "classification_tone": "emerald",
+    "drop_lead": "High above the narrow industrial valley of Rjukan in Telemark, Norway, the 1911 Neo-Romanesque Vemork hydroelectric plant was the only commercial facility on Earth producing heavy water (deuterium oxide, tungtvann) in bulk—the moderator sought by Nazi Germany's atomic weapons program under Werner Heisenberg.",
+    "body_paragraphs": [
+      "On the moonlit night of October 18–19, 1942, four young local men from Rjukan recruited into Norwegian Independent Company 1 (Kompani Linge)—2nd Lt. Jens-Anton Poulsson (24), Sgt. Arne Kjelstrup (29), Sgt. Knut Haugland (25), and Sgt. Claus Helberg (23)—parachuted onto Europe's highest treeless alpine plateau, the Hardangervidda, as Operation Grouse. Hauling 100-pound rucksacks and radio batteries across two weeks of bog-ice and waist-deep drifts, they linked up with resident insider agent Einar Skinnarland.",
+      "Their mission was supposed to last only days: guide British Royal Engineers arriving in gliders (Operation Freshman). Instead, on November 19–20, 1942, blinding icing conditions snapped tow-ropes and sent both British Horsa gliders and a Halifax bomber crashing into Norwegian mountains. Forty-one British airmen and sappers died in the crashes or were executed by the Gestapo under Hitler's illegal Commando Order—alerting German commanders to Vemork, who ringed the plant with mines, floodlights, and garrisons and launched a winter manhunt across the plateau."
+    ],
+    "primary_source_box": {
+      "badge": "LYRIC ECHO // VERSE 1",
+      "quote": "Four sons of Rjukan dropped in white\nWhen the autumn gliders fell\nStranded inside the Svensbu hut\nIn a thirty-below winter hell!"
+    },
+    "plate_primary": "assets/stills/film-s08-four-parachutes.webp",
+    "plate_primary_caption": "Operation Grouse: Four Parachutes Drifting Over the Barren October Hardangervidda Plateau",
+    "plate_secondary": "assets/stills/film-s01-mana-gorge-ice.webp",
+    "plate_secondary_caption": "Six Hundred Feet of Vertical Ice Above the Frozen Måna River Gorge Below Vemork",
+    "notes_title": "Primary Operation Grouse Context",
+    "notes": [
+      {
+        "tag": "LOCAL SONS OF TELEMARK",
+        "heading": "Why Rjukan Natives Were Chosen",
+        "text": "Poulsson, Haugland, Helberg, and Kjelstrup grew up beneath Vemork's shadow and knew every winter cairn, gully, and stone hunting shelter across the eastern Hardangervidda."
+      },
+      {
+        "tag": "OPERATION FRESHMAN TRAGEDY",
+        "heading": "November 19–20, 1942",
+        "text": "After the British glider disaster left maps pointing straight to Vemork, German General Nikolaus von Falkenhorst fortified the approaches and hunted the four stranded Norwegians across the snow."
+      }
+    ]
+  },
+  {
+    "id": "ch-2",
+    "num": "02",
+    "nav_label": "2. Svensbu & Reindeer Moss",
+    "folio_header": "CHAPTER II // DECEMBER 1942 – JANUARY 1943",
+    "title": "Svensbu Stone Hut, Bitter Reindeer Moss & Bare-Handed Morse",
+    "classification": "Documented Survival Record",
+    "classification_tone": "emerald",
+    "drop_lead": "Renamed Operation Swallow by London, the four young Norwegians refused to abandon the mountain. Retreating into Svensbu—a tiny, wind-scoured mountain hunting cabin buried nearly to its eaves in drift snow—they endured four brutal Arctic winter months in -25°C to -30°C blizzards.",
+    "body_paragraphs": [
+      "Violent North Sea gales blocked Allied supply drops for weeks. Burning 5,000+ calories a day just to shiver and ski, the four starving men crawled outside into sub-zero winds, dug beneath the ice crust, and scraped bitter grey-green reindeer moss (Cladonia rangiferina lichen, Norwegian reinlav) off frozen granite boulders—boiling it into a slimy mucilage just to put bulk in their shrinking stomachs.",
+      "Just before starvation took them, Jens-Anton Poulsson spotted a wild herd through blowing snow on December 23, 1942 and felled a single bull reindeer. Nothing was wasted: they ate the meat, boiled the blood and bone marrow, and prized the partially digested green moss inside the reindeer's stomach for its scurvy-preventing vitamins. Meanwhile, wireless wizard Knut Haugland slept with wet-cell batteries inside his sleeping bag so they would not freeze solid, tapping Morse updates to London bare-handed each night so his signature radio 'fist' never sounded clumsy or coerced."
+    ],
+    "primary_source_box": {
+      "badge": "LYRIC ECHO // VERSE 1 & VERSE 2",
+      "quote": "They scraped the bitter reindeer moss\nOff granite under crusted snow\nWhile Haugland tapped his freezing key\nTo keep the London wire aglow!\nOne bull reindeer on Christmas Eve\nKept four hollow men alive"
+    },
+    "plate_primary": "assets/stills/film-s04-scraping-reindeer-moss.webp",
+    "plate_primary_caption": "Frost-Bitten Fingers Scraping Bitter Grey-Green Reindeer Moss Off Frozen Granite",
+    "plate_secondary": "assets/stills/film-s12-svensbu-hut-frost.webp",
+    "plate_secondary_caption": "Stranded Inside Snow-Buried Svensbu Hut Through Four Arctic Months at -30°C",
+    "notes_title": "Arctic Survival Telemetry",
+    "notes": [
+      {
+        "tag": "DECEMBER 23 MIRACLE",
+        "heading": "The Christmas Reindeer & Vitamin Moss",
+        "text": "The single bull reindeer Poulsson shot just before Christmas saved all four men from imminent starvation and scurvy on the treeless alpine waste."
+      },
+      {
+        "tag": "BARE-HANDED TELEGRAPHY",
+        "heading": "Knut Haugland's Radio 'Fist'",
+        "text": "SOE monitors in Britain authenticated agents by the unique rhythm of their Morse keystrokes—forcing Haugland to transmit bare-handed in sub-zero cold. After the war he sailed on the 1947 Kon-Tiki expedition."
+      }
+    ]
+  },
+  {
+    "id": "ch-3",
+    "num": "03",
+    "nav_label": "3. Gunnerside Arrives",
+    "folio_header": "CHAPTER III // FEBRUARY 16 – 23, 1943",
+    "title": "Six White Ghosts in the Gale: How Ten Commandos Became Nine Raiders",
+    "classification": "Documented Operational Record",
+    "classification_tone": "emerald",
+    "drop_lead": "Knowing heavy bombers would miss Vemork's thick concrete decks—or rupture liquid ammonia tanks and poison Norwegian families down in Rjukan—SOE dispatched an all-Norwegian precision demolition team: Operation Gunnerside.",
+    "body_paragraphs": [
+      "Led by 23-year-old 2nd Lt. Joachim Rønneberg alongside Knut Haukelid (31), Fredrik Kayser (24), Kasper Idland (24), Birger Strømsheim (31), and Hans Storhaug (27), the six Gunnerside skiers parachuted onto the plateau during a howling blizzard on February 16–17, 1943. Pinned down for five days inside a storm-battered shack at Skryken, they skied out on February 23—when Claus Helberg spotted solitary ski tracks in the whiteout and reunited the two teams.",
+      "Together the combined force numbered ten Norwegian commandos on the plateau (supported inside Rjukan valley by informant Einar Skinnarland). For the night assault of February 27–28, wireless operator Knut Haugland stayed up on the plateau guarding their sole long-range B2 radio link to London, while nine men waxed their wooden hickory skis and skied toward the Måna gorge."
+    ],
+    "primary_source_box": {
+      "badge": "LYRIC ECHO // VERSE 2",
+      "quote": "Till Rønneberg came through the gale\nWith plastic charges and his five!\nTen brothers met inside the storm\nLeft Haugland by the radio wire\nWhile nine men waxed their wooden skis\nTo kill an empire's wicked fire!"
+    },
+    "plate_primary": "assets/stills/film-s18-ten-brothers-reunite.webp",
+    "plate_primary_caption": "February 23, 1943: Operation Swallow & Operation Gunnerside Reunite in the Whiteout",
+    "plate_secondary": "assets/stills/film-s16-christmas-reindeer.webp",
+    "plate_secondary_caption": "The Lone Bull Reindeer in Winter Mist That Kept Four Hollow Scouts Alive Until Gunnerside Arrived",
+    "notes_title": "Solving the 'Ten vs. Nine' Question",
+    "notes": [
+      {
+        "tag": "4 + 6 = 10 ON THE VIDDA",
+        "heading": "Why Nine Men Entered the Gorge",
+        "text": "Sgt. Knut Haugland remained at the high plateau radio post to report mission outcome to London, while four Demolition men (Rønneberg, Kayser, Idland, Strømsheim) and five Covering men (Haukelid, Poulsson, Kjelstrup, Helberg, Storhaug) made the descent."
+      },
+      {
+        "tag": "PRECISION OVER BOMBERS",
+        "heading": "Protecting Rjukan's Civilians",
+        "text": "Norwegian engineer Prof. Leif Tronstad insisted on precision ground sabotage rather than aerial bombing—a judgment tragically vindicated when a later Nov 1943 bombing raid killed 21 Norwegian civilians."
+      }
+    ]
+  },
+  {
+    "id": "ch-4",
+    "num": "04",
+    "nav_label": "4. The 600-Foot Gorge",
+    "folio_header": "CHAPTER IV // NIGHT OF FEBRUARY 27–28, 1943 (8:00 – 11:30 PM)",
+    "title": "The 'Unclimbable' 600-Foot (200-Meter) Måna River Gorge",
+    "classification": "Documented Operational Record",
+    "classification_tone": "emerald",
+    "drop_lead": "German commanders had mined the mountainside above Vemork's giant iron penstocks and stationed floodlights and machine-gun sentries at both ends of the single 250-foot suspension bridge spanning the canyon. One approach was left unmined and unpatrolled: the sheer 600-foot (200-meter) vertical ice-and-granite gorge wall beneath the plant, judged physically impossible to climb in winter night.",
+    "body_paragraphs": [
+      "Master scout Claus Helberg had discovered a razor-thin crease of ice-choked scrub birch and frozen rock ledges down the opposite cliff face. Stashing their white snow-smocks and wooden hickory skis in the dark pines below the road—revealing British Army battle-dress uniforms underneath—all nine commandos lowered themselves 600 feet down into the roaring canyon bottom carrying 70-pound packs of Nobel 808 plastic explosive.",
+      "Picking their way across the half-frozen Måna River where February thaw water surged inches over sagging ice shelves, the nine men hauled themselves hand-over-hand straight up the vertical 600-foot icy rock wall directly onto the narrow single-track railway shelf leading into Vemork's courtyard at 11:30 PM—thirty minutes before the midnight German guard change."
+    ],
+    "primary_source_box": {
+      "badge": "LYRIC ECHO // PRE-CHORUS & CHORUS",
+      "quote": "High above the mined suspension bridge\nWhere German searchlights swept the snow\nNine white parkas gripped the icy cliff\nWhere no living guard would go!\nNine men in the blizzard, ghosts against the white!"
+    },
+    "plate_primary": "assets/stills/film-s22-nine-white-parkas-cliff.webp",
+    "plate_primary_caption": "Hand-Over-Hand Up the Vertical 600-Foot (200m) Icy Granite Wall Beneath Vemork",
+    "plate_secondary": "assets/stills/film-s21-mined-suspension-bridge.webp",
+    "plate_secondary_caption": "German Searchlights Sweeping the Mined 250-Foot Suspension Bridge High Above the Gorge",
+    "notes_title": "Terrain & Unit Precision",
+    "notes": [
+      {
+        "tag": "CRITICAL UNIT CHECK",
+        "heading": "200 Meters = ~600+ Feet",
+        "text": "Norwegian archives record the Måna canyon beneath Vemork as 200 meters deep (~600–650 feet)—occasionally mis-transcribed in English summaries as '200 feet.' The song honors the true 600-foot vertical ascent."
+      },
+      {
+        "tag": "ALLIED UNIFORMS UNDER PARKAS",
+        "heading": "Wearing British Battle-Dress",
+        "text": "Every raider wore full British Army uniform beneath his white windproof snow anorak to establish uniformed combatant status and protect Rjukan civilians from collective reprisal."
+      }
+    ]
+  },
+  {
+    "id": "ch-5",
+    "num": "05",
+    "nav_label": "5. Johansen's Spectacles",
+    "folio_header": "CHAPTER V // MIDNIGHT – 12:45 AM, FEBRUARY 28, 1943",
+    "title": "The Cable Duct, Old Johansen's Lost Spectacles & The 30-Second Fuse",
+    "classification": "Documented Eyewitness Fact",
+    "classification_tone": "emerald",
+    "drop_lead": "While Knut Haukelid's five-man Covering Party clipped the iron gate padlock with heavy bolt-cutters and took silent watch outside the German barracks hut, Joachim Rønneberg and Fredrik Kayser squeezed single-file through a narrow overhead iron cable duct mapped from blueprints smuggled by Prof. Leif Tronstad—dropping straight into the humming heavy-water cellar.",
+    "body_paragraphs": [
+      "Inside stood lone elderly Norwegian civilian night watchman Gustav Johansen. Held calmly at pistol point by fellow Norwegians while Rønneberg and Kayser laced molded Nobel 808 explosive necklaces around every single one of the 18 stainless-steel high-concentration electrolysis cells, the shaken caretaker pleaded that he had set down and lost his eyeglasses—virtually irreplaceable in wartime occupied Norway. With armed German sentries yards away above them, Rønneberg paused before lighting the fuses, searched the basement until they found Gustav Johansen's spectacles, and placed them safely into the old man's hands before guiding him up the stairs.",
+      "To guarantee no returning sentry could rip out the burning cords, Rønneberg coolly sliced the two-minute fuses down to thirty seconds, lit both primary and backup igniters, and sprinted into the snow. Barely yards outside the gate, a deep muffled thump shuddered through the concrete floor—shattering all 18 stainless cells and draining nearly 500 kilograms (half a ton) of heavy water down the floor drain into the Måna River. Masked by the deafening roar of Vemork's overhead hydroelectric turbines, a German guard swept his flashlight over empty snow for seconds and went back inside. Not a single shot was fired."
+    ],
+    "primary_source_box": {
+      "badge": "LYRIC ECHO // VERSE 3",
+      "quote": "Old Johansen searched his cellar desk\nWith trembling fingers cold and numb\nWith charges coiled around the tanks\nThey paused to find the old man's glass!\nTrimmed down the fuse to thirty ticks\nAnd pushed him safely up the pass!"
+    },
+    "plate_primary": "assets/stills/film-s35-johansen-spectacles.webp",
+    "plate_primary_caption": "Pausing Beside Coiled Charges to Hand Elderly Watchman Gustav Johansen His Spectacles",
+    "plate_secondary": "assets/stills/film-s36-thirty-second-fuse.webp",
+    "plate_secondary_caption": "Trimming the Two-Minute Safety Fuse Down to Thirty Seconds Before the Muffled Blast",
+    "notes_title": "Humanity Inside the Cellar",
+    "notes": [
+      {
+        "tag": "ZERO FATAL SHOTS",
+        "heading": "Half a Ton Down the Drain Under Turbine Roar",
+        "text": "The blast destroyed all 18 high-concentration cells and nearly 500 kg of D2O while causing zero casualties—Norwegian or German—and leaving the massive turbines intact."
+      },
+      {
+        "tag": "IRREPLACEABLE WARTIME GLASSES",
+        "heading": "Gustav Johansen's Spectacles",
+        "text": "Stopping a top-secret mission aimed at halting a Nazi atomic bomb to make sure a 62-year-old countryman would not lose his eyesight remains one of the finest moments of moral decency in WWII."
+      }
+    ]
+  },
+  {
+    "id": "ch-6",
+    "num": "06",
+    "nav_label": "6. 250 Miles to Sweden",
+    "folio_header": "CHAPTER VI // FEBRUARY 28 – MARCH 1943",
+    "title": "The Deliberate British Submachine Gun & The 250-Mile Ski to Sweden",
+    "classification": "Documented Post-Raid Record",
+    "classification_tone": "emerald",
+    "drop_lead": "Before scrambling back down the 600-foot Måna canyon and climbing 3,000 vertical feet back onto the Hardangervidda before daybreak, Rønneberg's commandos left one calculated artifact behind in the snow: a British-issue Thompson submachine gun.",
+    "body_paragraphs": [
+      "Their motive was pure moral chivalry. By leaving unmistakable proof that uniformed Allied commandos from Britain—not local Rjukan factory workers—had carried out the sabotage, they stripped Reichskommissar Josef Terboven and General von Falkenhorst of their pretext to execute civilian hostages down in Rjukan.",
+      "As 2,800 to 3,000 Wehrmacht alpine troops, aircraft, and ski patrols swept the plateau in fury, the team dispersed cleanly. Joachim Rønneberg, Fredrik Kayser, Kasper Idland, Birger Strømsheim, and Hans Storhaug strapped on their wooden skis in full British uniform and completed an astonishing 250-mile (400-kilometer), two-week winter march across mountain crests into neutral Sweden. Knut Haukelid and Arne Kjelstrup stayed behind in Telemark (with Haukelid returning on Feb 20, 1944 to sink the ferry SF Hydro on Lake Tinnsjø). Miraculously, all ten men of Grouse and Gunnerside survived World War II—with Rønneberg living quietly in Ålesund until age 99 (2018)."
+    ],
+    "primary_source_box": {
+      "badge": "LYRIC ECHO // BRIDGE & SPOKEN OUTRO",
+      "quote": "They left a British gun behind\nTo spare Rjukan from the pain!\nThree thousand soldiers hunted ghosts\nAcross the blinding winter crest\nWhile five men skied two hundred fifty miles\nTo Sweden and their rest!"
+    },
+    "plate_primary": "assets/stills/film-s45-british-thompson-snow.webp",
+    "plate_primary_caption": "The Deliberate British Thompson Submachine Gun Left Behind to Shield Rjukan Civilians",
+    "plate_secondary": "assets/stills/film-s55-swedish-border-cairn.webp",
+    "plate_secondary_caption": "Crossing the Snow-Banked Swedish Border Cairn After Skiing 250 Miles in British Uniform",
+    "notes_title": "Aftermath & Legacy",
+    "notes": [
+      {
+        "tag": "ALL TEN SURVIVED WWII",
+        "heading": "Zero Raider Losses Across Grouse & Gunnerside",
+        "text": "Every single one of the ten Norwegian commandos on the Hardangervidda survived the Second World War—and the raid is hailed by historians as the most successful act of sabotage of WWII."
+      },
+      {
+        "tag": "SF HYDRO (FEB 20, 1944)",
+        "heading": "Knut Haukelid's Final Blow on Lake Tinnsjø",
+        "text": "When Germany attempted to ship remaining salvaged heavy-water drums back to the Reich a year later, Knut Haukelid sank the railway ferry SF Hydro in 1,400 feet of water, ending the threat forever."
+      }
+    ]
+  }
+];
+      const COMMANDO_ROLL = [
+  {
+    "group": "grouse",
+    "dates": "Age 24 • Rjukan • Grouse Leader",
+    "outcome": "Covering Party (9)",
+    "tone": "emerald",
+    "name": "2nd Lt. Jens-Anton Poulsson",
+    "summary": "Raised beneath Vemork's shadow. Led the four-man Operation Grouse drop in Oct 1942, felled the life-saving Christmas reindeer on Dec 23 at Svensbu hut, and served in the Covering Party at Vemork."
+  },
+  {
+    "group": "grouse",
+    "dates": "Age 25 • Rjukan • Wireless Operator",
+    "outcome": "Plateau Radio Link (10th)",
+    "tone": "amber",
+    "name": "Sgt. Knut Haugland",
+    "summary": "Warmed dying radio batteries inside sleeping bags and tapped bare-handed Morse to London through -30°C storms. Guarded the B2 wireless on the plateau during the raid; later sailed on Kon-Tiki (1947)."
+  },
+  {
+    "group": "grouse",
+    "dates": "Age 23 • Rjukan • Master Scout",
+    "outcome": "Covering Party (9)",
+    "tone": "emerald",
+    "name": "Sgt. Claus Helberg",
+    "summary": "Telemark mountain guide who spotted Gunnerside's ski tracks in the February whiteout and scouted the hidden ice crease down and up the 'unclimbable' 600-foot Måna River gorge."
+  },
+  {
+    "group": "grouse",
+    "dates": "Age 29 • Rjukan • 2nd-in-Command",
+    "outcome": "Covering Party (9)",
+    "tone": "emerald",
+    "name": "Sgt. Arne Kjelstrup",
+    "summary": "Steady Rjukan plumber and outdoorsman who endured four starving months on boiled reindeer moss at Svensbu, covered the Vemork gate, and stayed in Telemark to train the Home Front."
+  },
+  {
+    "group": "gunnerside",
+    "dates": "Age 23 • Ålesund • Strike Leader",
+    "outcome": "Demolition Party (9)",
+    "tone": "emerald",
+    "name": "2nd Lt. Joachim Rønneberg",
+    "summary": "Led Gunnerside through the February blizzard, crawled the overhead cable duct into Vemork's cellar, paused to return Gustav Johansen's spectacles, cut the fuse to 30 seconds, and led the 250-mile ski to Sweden. Lived to 99 (2018)."
+  },
+  {
+    "group": "gunnerside",
+    "dates": "Age 31 • 2nd-in-Command",
+    "outcome": "Covering Party Lead (9)",
+    "tone": "emerald",
+    "name": "2nd Lt. Knut Haukelid",
+    "summary": "Commanded the five-man Covering Party outside the German barracks hut at Vemork. Remained in Telemark after the raid and returned on Feb 20, 1944 to sink the heavy-water ferry SF Hydro on Lake Tinnsjø."
+  },
+  {
+    "group": "gunnerside",
+    "dates": "Age 24 • Bergen • Demolition",
+    "outcome": "Demolition Party (9)",
+    "tone": "emerald",
+    "name": "Sgt. Fredrik Kayser",
+    "summary": "Crawled the narrow overhead iron cable tunnel right behind Rønneberg into the electrolysis basement, helped lace plastic charges around all 18 heavy-water cells, and skied 250 miles to Sweden."
+  },
+  {
+    "group": "gunnerside",
+    "dates": "Age 24 • Demolition",
+    "outcome": "Demolition Party (9)",
+    "tone": "emerald",
+    "name": "Sgt. Kasper Idland",
+    "summary": "Smashed open the inner cellar window with Strømsheim to reinforce Rønneberg and Kayser inside the heavy-water room, and completed the grueling two-week winter ski march into Sweden."
+  },
+  {
+    "group": "gunnerside",
+    "dates": "Age 31 • Demolition",
+    "outcome": "Demolition Party (9)",
+    "tone": "emerald",
+    "name": "Sgt. Birger Strømsheim",
+    "summary": "Entered the basement heavy-water room alongside Idland to secure the charges on the 18 stainless cells without a shot fired, then skied 250 miles across the mountains to neutral Sweden."
+  },
+  {
+    "group": "gunnerside",
+    "dates": "Age 27 • Covering Party",
+    "outcome": "Covering Party (9)",
+    "tone": "emerald",
+    "name": "Sgt. Hans Storhaug",
+    "summary": "Held silent watch in the blizzard courtyard facing the German guard barracks while the charges were set, then joined Rønneberg's five-man ski escape across Norway to Sweden."
+  },
+  {
+    "group": "insiders",
+    "dates": "Rjukan • Resident SOE Agent",
+    "outcome": "Valley Intelligence",
+    "tone": "amber",
+    "name": "Einar Skinnarland",
+    "summary": "Courageous local Rjukan insider trained in Britain who stayed down in the valley tracking German garrison strength, guard shifts, and plant production—linking Grouse and Gunnerside to real-time intelligence."
+  },
+  {
+    "group": "insiders",
+    "dates": "Age 62 • Vemork Plant Caretaker",
+    "outcome": "Spectacles Returned",
+    "tone": "rose",
+    "name": "Gustav Johansen",
+    "summary": "Elderly Norwegian night watchman on duty in the heavy-water basement at midnight on Feb 28, 1943. Rønneberg paused the sabotage before lighting the 30-second fuses to find and return his misplaced eyeglasses."
+  }
+];
+      const FACT_LEDGER = [
+  {
+    "category": "ops",
+    "badge": "Critical Unit Verification",
+    "element": "600 Feet (200 Meters) — Not '200 Feet' — on the Måna River Gorge",
+    "notes": "Norwegian historical texts record the sheer Måna River canyon beneath Vemork as 200 meters deep—which equals ~600 to 650 feet. English summaries occasionally mis-transcribe '200 m' as '200 feet.' Our Spoken Intro and Chorus lock strictly to 'Six hundred feet of vertical ice.'"
+  },
+  {
+    "category": "ops",
+    "badge": "Order of Battle Precision",
+    "element": "Why 4 (Grouse) + 6 (Gunnerside) = 10 Commandos Became Nine Men in the Gorge",
+    "notes": "Ten Norwegian commandos stood on the Hardangervidda together (supported in Rjukan by resident agent Einar Skinnarland). Sgt. Knut Haugland stayed up on the plateau guarding the vital B2 radio link to London while nine skiers descended into the gorge (4 Demolition + 5 Covering)."
+  },
+  {
+    "category": "ops",
+    "badge": "Verified Operational Outcome",
+    "element": "Zero Shots Fired, Half a Ton Destroyed & All 10 Raiders Survived WWII",
+    "notes": "Roaring hydroelectric turbines overhead drowned out the muffled cellar blast, destroying all 18 electrolysis cells and draining ~500 kg of heavy water without a single shot fired or life lost. Every one of the ten men of Grouse and Gunnerside survived World War II."
+  },
+  {
+    "category": "relics",
+    "badge": "Two Distinct Relics Preserved",
+    "element": "Old Watchman Johansen's Eyeglasses vs. The Deliberate British Thompson",
+    "notes": "Popular retellings often blur two separate acts of decency: inside the cellar, Rønneberg paused before lighting the 30-second fuses to find elderly caretaker Gustav Johansen's lost spectacles; outside in the snow, the team deliberately left a British Thompson submachine gun so the Gestapo would recognize Allied military commandos and spare Rjukan civilians."
+  },
+  {
+    "category": "relics",
+    "badge": "Strategic Moral Choice",
+    "element": "Why Precision Ski Sabotage Was Chosen Over Heavy Bombers",
+    "notes": "Norsk Hydro engineer Prof. Leif Tronstad warned that aerial bombs would likely miss the reinforced cellar while risking liquid ammonia tanks above Rjukan. Sadly, a later November 1943 USAAF daylight bombing raid confirmed his fears—killing 21 Norwegian civilians while leaving the electrolysis cells largely intact."
+  },
+  {
+    "category": "relics",
+    "badge": "1942–1943 Visual Authenticity",
+    "element": "Varnished Hickory Skis, Bamboo Poles & 1911 Neo-Romanesque Vemork",
+    "notes": "Every frame rejects modern neon gear and cooling towers: strictly 1940s white cotton snow-anoraks over khaki wool battle-dress, varnished wooden hickory skis, bamboo poles with leather-and-cane snow baskets, and Vemork's massive 1911 grey granite-masonry powerhouse with tall arched amber windows and steep iron penstocks."
+  }
+];
+      const STORY_CHAPTERS = [
+  {
+    "time": "00:00 – 00:30",
+    "scenes": "S01 – S05",
+    "title": "I. Spoken Cold Open: Six Hundred Feet of Vertical Ice",
+    "still": "assets/stills/film-s02-trygve-cairn.webp",
+    "note": "Nocturnal descent down the icy Måna gorge abyss to silent witness Norwegian Elkhound Trygve beside a granite trail cairn, frost-bitten fingers scraping reindeer moss, and a glowing B2 radio vacuum tube."
+  },
+  {
+    "time": "00:30 – 00:56",
+    "scenes": "S06 – S10",
+    "title": "II. Dorian Hardanger Fiddle Drop & October Parachutes",
+    "still": "assets/stills/film-s08-four-parachutes.webp",
+    "note": "Double-stop Norwegian Hardanger fiddle and stomping reindeer-hide frame drum erupt over four white parachutes drifting onto the October plateau and ski tracks converging at Svensbu."
+  },
+  {
+    "time": "00:56 – 01:22",
+    "scenes": "S11 – S15",
+    "title": "III. Stranded at Svensbu Hut & Freezing Morse Key (Verse 1)",
+    "still": "assets/stills/film-s14-haugland-morse-key.webp",
+    "note": "Four sons of Rjukan bury their chutes in snow, boil bitter lichen in a snow-buried stone cabin at -30°C, and watch Knut Haugland tap bare-handed Morse to London."
+  },
+  {
+    "time": "01:22 – 01:47",
+    "scenes": "S16 – S19",
+    "title": "IV. Christmas Reindeer & Gunnerside Reunion (Verse 2)",
+    "still": "assets/stills/film-s18-ten-brothers-reunite.webp",
+    "note": "A lone bull reindeer emerges in Christmas mist before Joachim Rønneberg and five Gunnerside skiers reunite with Swallow in a whiteout—leaving Haugland at the wireless while nine men wax wooden skis."
+  },
+  {
+    "time": "01:47 – 02:02",
+    "scenes": "S20 – S23",
+    "title": "V. Bypassing the Mined Bridge (Pre-Chorus)",
+    "still": "assets/stills/film-s22-nine-white-parkas-cliff.webp",
+    "note": "German searchlights sweep the mined 250-foot suspension bridge while nine white parkas grip the vertical ice-and-granite cliff and pull themselves onto Vemork's snowy railway ledge."
+  },
+  {
+    "time": "02:02 – 02:42",
+    "scenes": "S24 – S31",
+    "title": "VI. Nine Men in the Blizzard (Chorus 1 & Fiddle Hook)",
+    "still": "assets/stills/film-s24-blizzard-gorge-rim.webp",
+    "note": "Gorge-rim tableau above Vemork's glowing copper windows, crossing sagging Måna River ice, roaring hydro turbines overhead, and holstered pistols beside iron bolt-cutters."
+  },
+  {
+    "time": "02:42 – 03:08",
+    "scenes": "S32 – S36",
+    "title": "VII. Old Johansen's Spectacles & The 30-Second Fuse (Verse 3)",
+    "still": "assets/stills/film-s35-johansen-spectacles.webp",
+    "note": "Waist-height gate padlock clipped clean, eighteen humming steel cylinders laced with Nobel 808, pausing to place Gustav Johansen's spectacles in his hands, and slicing the fuse to thirty ticks."
+  },
+  {
+    "time": "03:08 – 03:41",
+    "scenes": "S37 – S43",
+    "title": "VIII. Sprinting Into the Blizzard & Draining Half a Ton (Chorus 2)",
+    "still": "assets/stills/film-s40-heavy-water-drain.webp",
+    "note": "Commandos sprint out into the blowing snow as shattered steel cells drain 500 kg of heavy water, a sentry's flashlight hears nothing above the turbines, and nine shadows climb 3,000 feet back to the Vidda."
+  },
+  {
+    "time": "03:41 – 04:11",
+    "scenes": "S44 – S49",
+    "title": "IX. The British Gun, 3,000 Hunters & Hardanger Solo (Bridge)",
+    "still": "assets/stills/film-s46-three-thousand-manhunt.webp",
+    "note": "A deliberate British Thompson lies in the snow to protect Rjukan civilians while 3,000 Wehrmacht soldiers sweep empty drifts and five skiers glide across high alpine crests toward Sweden."
+  },
+  {
+    "time": "04:11 – 05:49",
+    "scenes": "S50 – S65",
+    "title": "X. Ghosts Against the White & Copper Sunrise (Final Chorus & Outro)",
+    "still": "assets/stills/film-s64-trygve-copper-sunrise.webp",
+    "note": "Rjukan valley awakens unharmed, five skiers cross the Swedish border pine cairn after 250 miles, Gustav Johansen's spectacles rest safely on his logbook, and Trygve sits at the granite cairn in copper dawn."
+  }
+];
+
+      let currentHeroIdx = 0;
+      let currentSpreadIdx = 0;
+      let currentReaderMode = 'chronicle';
+
+      function escapeHtml(str) {
+        return String(str || '')
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;')
+          .replace(/'/g, '&#39;');
+      }
+
+      function tonePillClass(tone) {
+        if (tone === 'amber') return 'bg-amber-950/90 border-amber-400/45 text-amber-300';
+        if (tone === 'rose') return 'bg-rose-950/90 border-rose-400/45 text-rose-300';
+        return 'bg-emerald-950/90 border-emerald-500/45 text-emerald-300';
+      }
+
+      function renderHeroStills() {
+        const strip = document.getElementById('hero-stills-strip');
+        if (!strip) return;
+        strip.innerHTML = HERO_STILLS.map((st, idx) => `
+          <button
+            type="button"
+            onclick="selectHeroStill(${idx})"
+            class="rounded-xl overflow-hidden border-2 transition-all text-left ${idx === currentHeroIdx ? 'border-amber-400 ring-2 ring-amber-400/35' : 'border-white/15 opacity-75 hover:opacity-100 hover:border-retinal-400/50'} bg-black"
+            title="${escapeHtml(st.caption)}"
+          >
+            <div class="aspect-video overflow-hidden">
+              <img src="${escapeHtml(st.src)}" alt="${escapeHtml(st.thumb_label)}" class="w-full h-full object-cover">
+            </div>
+            <div class="px-1.5 py-1 bg-clydeslate-950 font-mono text-[9px] text-center truncate ${idx === currentHeroIdx ? 'text-amber-300 font-bold' : 'text-clydemist-400'}">${escapeHtml(st.thumb_label)}</div>
+          </button>
+        `).join('');
+      }
+
+      window.selectHeroStill = function(idx) {
+        if (idx < 0 || idx >= HERO_STILLS.length) return;
+        currentHeroIdx = idx;
+        const st = HERO_STILLS[idx];
+        const img = document.getElementById('hero-showcase-img');
+        const lbl = document.getElementById('hero-showcase-label');
+        const cap = document.getElementById('hero-showcase-caption');
+        if (img) { img.src = st.src; img.alt = st.caption; }
+        if (lbl) lbl.textContent = st.label;
+        if (cap) cap.textContent = st.caption;
+        renderHeroStills();
+      };
+
+      window.openCurrentHeroLightbox = function() {
+        const st = HERO_STILLS[currentHeroIdx] || HERO_STILLS[0];
+        openPlateLightbox(st.full || st.src, st.label + ' — ' + st.caption);
+      };
+
+      function renderScrollingChronicle() {
+        const rail = document.getElementById('chronicle-rail-nav');
+        const stream = document.getElementById('chronicle-chapters-stream');
+        if (!rail || !stream) return;
+
+        rail.innerHTML = CHAPTERS.map((ch, idx) => `
+          <a
+            href="#${ch.id}"
+            data-rail-idx="${idx}"
+            class="rail-item ${idx === 0 ? 'active' : ''} shrink-0 lg:shrink px-3 py-2 rounded-xl border border-white/10 bg-clydeslate-900/70 hover:bg-clydeslate-850 text-clydemist-300 hover:text-white transition-all flex items-center justify-between gap-2"
+          >
+            <span class="truncate">${escapeHtml(ch.nav_label)}</span>
+            <span class="text-[10px] text-amber-400/80 font-bold">${ch.num}</span>
+          </a>
+        `).join('');
+
+        stream.innerHTML = CHAPTERS.map((ch, idx) => `
+          <article id="${ch.id}" data-chapter-idx="${idx}" class="scroll-mt-24 rounded-3xl bg-clydeslate-950/95 border border-retinal-400/30 p-6 sm:p-8 lg:p-10 shadow-2xl space-y-6">
+            <div class="flex flex-wrap items-center justify-between gap-3 border-b border-white/10 pb-4">
+              <span class="font-mono text-xs text-amber-400 font-bold uppercase tracking-wider">${escapeHtml(ch.folio_header)}</span>
+              <span class="px-2.5 py-0.5 rounded-full border ${tonePillClass(ch.classification_tone)} font-mono text-[10px] font-bold uppercase">${escapeHtml(ch.classification)}</span>
+            </div>
+
+            <h3 class="font-display text-2xl sm:text-3xl font-extrabold text-white leading-tight">${escapeHtml(ch.title)}</h3>
+
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-4">
+              <div class="md:col-span-7 rounded-2xl overflow-hidden bg-black border-2 border-retinal-400/40 cursor-pointer group" onclick="openPlateLightbox('${escapeHtml(ch.plate_primary)}', '${escapeHtml(ch.plate_primary_caption)}')">
+                <div class="relative aspect-video overflow-hidden">
+                  <img src="${escapeHtml(ch.plate_primary)}" alt="${escapeHtml(ch.plate_primary_caption)}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy">
+                  <span class="absolute top-2.5 right-2.5 px-2.5 py-0.5 rounded bg-black/80 text-amber-300 font-mono text-[10px] font-bold">
+                    <i class="fa-solid fa-magnifying-glass-plus mr-1"></i>Enlarge
+                  </span>
+                </div>
+                <div class="p-3 bg-clydeslate-900 font-mono text-[11px] text-amber-200">${escapeHtml(ch.plate_primary_caption)}</div>
+              </div>
+              <div class="md:col-span-5 rounded-2xl overflow-hidden bg-black border border-white/15 cursor-pointer group flex flex-col justify-between" onclick="openPlateLightbox('${escapeHtml(ch.plate_secondary)}', '${escapeHtml(ch.plate_secondary_caption)}')">
+                <div class="relative aspect-video overflow-hidden">
+                  <img src="${escapeHtml(ch.plate_secondary)}" alt="${escapeHtml(ch.plate_secondary_caption)}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy">
+                </div>
+                <div class="p-3 bg-clydeslate-900 font-mono text-[11px] text-clydemist-300 flex-grow">${escapeHtml(ch.plate_secondary_caption)}</div>
+              </div>
+            </div>
+
+            <div class="space-y-4">
+              <p class="chronicle-dropcap font-serif text-base sm:text-lg text-amber-50 leading-relaxed">${escapeHtml(ch.drop_lead)}</p>
+              ${(ch.body_paragraphs || []).map(p => `<p class="font-serif text-sm sm:text-base text-slate-200 leading-relaxed">${escapeHtml(p)}</p>`).join('')}
+            </div>
+
+            <div class="p-4 sm:p-5 rounded-2xl bg-amber-950/30 border-l-4 border-amber-400 border border-amber-400/30 space-y-1.5">
+              <span class="font-mono text-[10px] text-amber-300 font-bold uppercase tracking-wider block">${escapeHtml(ch.primary_source_box.badge)}</span>
+              <p class="font-serif text-sm text-slate-100 italic whitespace-pre-line leading-relaxed">${escapeHtml(ch.primary_source_box.quote)}</p>
+            </div>
+
+            <div class="pt-2 space-y-3">
+              <div class="font-mono text-xs text-retinal-400 font-bold uppercase tracking-wider">${escapeHtml(ch.notes_title)}</div>
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-3.5">
+                ${(ch.notes || []).map(n => `
+                  <div class="p-4 rounded-xl bg-clydeslate-900/95 border border-retinal-400/25 space-y-1">
+                    <span class="font-mono text-[10px] text-amber-400 font-bold uppercase block">${escapeHtml(n.tag)}</span>
+                    <h4 class="font-display text-sm sm:text-base font-bold text-white">${escapeHtml(n.heading)}</h4>
+                    <p class="font-sans text-xs text-clydemist-200 leading-relaxed">${escapeHtml(n.text)}</p>
+                  </div>
+                `).join('')}
+              </div>
+            </div>
+          </article>
+        `).join('');
+
+        if ('IntersectionObserver' in window) {
+          const railLinks = Array.from(document.querySelectorAll('#chronicle-rail-nav .rail-item'));
+          const pctLbl = document.getElementById('chronicle-progress-pct');
+          const barEl = document.getElementById('chronicle-progress-bar');
+          const obs = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+              if (entry.isIntersecting) {
+                const i = parseInt(entry.target.getAttribute('data-chapter-idx'), 10);
+                railLinks.forEach((a, j) => a.classList.toggle('active', j === i));
+                if (pctLbl) pctLbl.textContent = `${i + 1} / ${CHAPTERS.length}`;
+                if (barEl) barEl.style.width = `${((i + 1) / CHAPTERS.length) * 100}%`;
+              }
+            });
+          }, { rootMargin: '-25% 0px -55% 0px', threshold: 0.05 });
+          document.querySelectorAll('#chronicle-chapters-stream article').forEach(art => obs.observe(art));
+        }
+      }
+
+      function renderSpreadMode() {
+        const tabs = document.getElementById('spread-chapter-tabs');
+        const counter = document.getElementById('spread-counter-label');
+        const grid = document.getElementById('spread-content-grid');
+        const dots = document.getElementById('spread-dots');
+        const frame = document.getElementById('spread-book-frame');
+        if (!grid) return;
+
+        const ch = CHAPTERS[currentSpreadIdx];
+        if (counter) counter.textContent = `Chapter ${currentSpreadIdx + 1} of ${CHAPTERS.length}`;
+
+        if (tabs) {
+          tabs.innerHTML = CHAPTERS.map((c, i) => `
+            <button
+              type="button"
+              onclick="goToSpread(${i})"
+              class="px-2.5 py-2 rounded-xl border text-left transition-all ${i === currentSpreadIdx ? 'bg-amber-500/20 border-amber-400 text-amber-200 font-bold' : 'bg-clydeslate-950/90 border-white/10 text-clydemist-300 hover:border-retinal-400/50 hover:text-white'}"
+            >
+              <span class="block text-[9px] text-amber-400">Chapter ${c.num}</span>
+              <span class="truncate block">${escapeHtml(c.nav_label.replace(/^\d+\.\s*/, ''))}</span>
+            </button>
+          `).join('');
+        }
+
+        if (dots) {
+          dots.innerHTML = CHAPTERS.map((c, i) => `
+            <button
+              type="button"
+              onclick="goToSpread(${i})"
+              aria-label="Go to Chapter ${i + 1}"
+              class="w-3 h-3 rounded-full transition-all ${i === currentSpreadIdx ? 'bg-amber-400 scale-125' : 'bg-clydeslate-700 hover:bg-retinal-400'}"
+            ></button>
+          `).join('');
+        }
+
+        const canPrev = currentSpreadIdx > 0;
+        const canNext = currentSpreadIdx < CHAPTERS.length - 1;
+
+        grid.innerHTML = `
+          <div
+            onclick="handlePageSurfaceClick(event, -1)"
+            class="lg:col-span-6 spread-page ${canPrev ? 'spread-page-clickable' : ''} p-6 sm:p-8 lg:p-10 flex flex-col justify-between gap-6 border-b lg:border-b-0 lg:border-r border-white/10"
+            title="${canPrev ? 'Click left page for previous chapter' : 'Opening chapter'}"
+          >
+            <div class="space-y-4">
+              <div class="flex items-center justify-between font-mono text-[11px] border-b border-retinal-400/25 pb-2.5">
+                <span class="text-amber-400 font-bold uppercase">${escapeHtml(ch.folio_header)}</span>
+                <span class="text-clydemist-400">Ch. ${ch.num}</span>
+              </div>
+              <h3 class="font-display text-xl sm:text-3xl font-extrabold text-white leading-tight">${escapeHtml(ch.title)}</h3>
+              <p class="chronicle-dropcap font-serif text-sm sm:text-base text-amber-100 leading-relaxed">${escapeHtml(ch.drop_lead)}</p>
+              ${(ch.body_paragraphs || []).map(p => `<p class="font-serif text-sm text-slate-200 leading-relaxed">${escapeHtml(p)}</p>`).join('')}
+              <div class="p-4 rounded-xl bg-amber-950/30 border-l-4 border-amber-400 border border-amber-400/30 space-y-1.5">
+                <span class="font-mono text-[10px] text-amber-300 font-bold uppercase block">${escapeHtml(ch.primary_source_box.badge)}</span>
+                <p class="font-serif text-xs text-slate-100 italic whitespace-pre-line">${escapeHtml(ch.primary_source_box.quote)}</p>
+              </div>
+            </div>
+            <div class="pt-3 border-t border-white/10 flex items-center justify-between font-mono text-[11px] text-clydemist-400">
+              <span class="turn-hint">${canPrev ? '&larr; Click Left Page for Previous Chapter' : 'Opening Chapter'}</span>
+              <span>Left Folio</span>
+            </div>
+          </div>
+
+          <div
+            onclick="handlePageSurfaceClick(event, 1)"
+            class="lg:col-span-6 spread-page spread-page-clickable p-6 sm:p-8 lg:p-10 flex flex-col justify-between gap-6"
+            title="${canNext ? 'Click right page for next chapter' : 'Final chapter (click to return to Ch. 1)'}"
+          >
+            <div class="space-y-5">
+              <div class="flex items-center justify-between font-mono text-[11px] border-b border-retinal-400/25 pb-2.5">
+                <span class="text-clydemist-300 uppercase">Archival Plates &amp; Field Notes</span>
+                <span class="px-2 py-0.5 rounded-full border ${tonePillClass(ch.classification_tone)} text-[10px] font-bold">${escapeHtml(ch.classification)}</span>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-12 gap-3">
+                <div class="sm:col-span-7 rounded-xl overflow-hidden bg-black border-2 border-retinal-400/45 cursor-pointer group" onclick="event.stopPropagation(); openPlateLightbox('${escapeHtml(ch.plate_primary)}', '${escapeHtml(ch.plate_primary_caption)}')">
+                  <div class="relative aspect-video overflow-hidden">
+                    <img src="${escapeHtml(ch.plate_primary)}" alt="${escapeHtml(ch.plate_primary_caption)}" class="w-full h-full object-cover group-hover:scale-105 transition-transform">
+                    <span class="absolute top-2 right-2 px-2 py-0.5 rounded bg-black/80 text-amber-300 font-mono text-[9px] font-bold">Enlarge</span>
+                  </div>
+                  <div class="p-2 bg-clydeslate-950 font-mono text-[10px] text-amber-200">${escapeHtml(ch.plate_primary_caption)}</div>
+                </div>
+                <div class="sm:col-span-5 rounded-xl overflow-hidden bg-black border border-white/20 cursor-pointer group flex flex-col justify-between" onclick="event.stopPropagation(); openPlateLightbox('${escapeHtml(ch.plate_secondary)}', '${escapeHtml(ch.plate_secondary_caption)}')">
+                  <div class="relative aspect-video overflow-hidden">
+                    <img src="${escapeHtml(ch.plate_secondary)}" alt="${escapeHtml(ch.plate_secondary_caption)}" class="w-full h-full object-cover group-hover:scale-105 transition-transform">
+                  </div>
+                  <div class="p-2 bg-clydeslate-950 font-mono text-[10px] text-clydemist-300 flex-grow">${escapeHtml(ch.plate_secondary_caption)}</div>
+                </div>
+              </div>
+
+              <div class="space-y-2.5">
+                <div class="font-mono text-xs text-retinal-400 font-bold uppercase">${escapeHtml(ch.notes_title)}</div>
+                ${(ch.notes || []).map(n => `
+                  <div class="p-3.5 rounded-xl bg-clydeslate-950/90 border border-retinal-400/25 space-y-1">
+                    <span class="font-mono text-[10px] text-amber-400 font-bold uppercase block">${escapeHtml(n.tag)}</span>
+                    <h4 class="font-display text-sm font-bold text-white">${escapeHtml(n.heading)}</h4>
+                    <p class="font-sans text-xs text-clydemist-200 leading-relaxed">${escapeHtml(n.text)}</p>
+                  </div>
+                `).join('')}
+              </div>
+            </div>
+            <div class="pt-3 border-t border-white/10 flex items-center justify-between font-mono text-[11px] text-clydemist-400">
+              <span>Right Folio</span>
+              <span class="turn-hint font-bold text-amber-300">${canNext ? 'Click Right Page for Next Chapter &rarr;' : 'Click Right Page to Return to Ch. 1 &circlearrowleft;'}</span>
+            </div>
+          </div>
+        `;
+
+        if (frame) {
+          frame.classList.remove('spread-animate');
+          void frame.offsetWidth;
+          frame.classList.add('spread-animate');
+        }
+      }
+
+      window.handlePageSurfaceClick = function(event, delta) {
+        if (window.getSelection && window.getSelection().toString().trim().length > 0) return;
+        if (event.target.closest('a, button, img')) return;
+        if (delta > 0) {
+          currentSpreadIdx = (currentSpreadIdx + 1) % CHAPTERS.length;
+          renderSpreadMode();
+        } else if (delta < 0 && currentSpreadIdx > 0) {
+          currentSpreadIdx -= 1;
+          renderSpreadMode();
+        }
+      };
+
+      window.goToSpread = function(idx) {
+        if (idx < 0 || idx >= CHAPTERS.length) return;
+        currentSpreadIdx = idx;
+        renderSpreadMode();
+      };
+
+      window.setReaderMode = function(mode) {
+        currentReaderMode = mode;
+        const scrollEl = document.getElementById('chronicle-scroll-mode');
+        const spreadEl = document.getElementById('chronicle-spread-mode');
+        const btnChron = document.getElementById('btn-mode-chronicle');
+        const btnSpread = document.getElementById('btn-mode-spread');
+        if (!scrollEl || !spreadEl) return;
+
+        if (mode === 'spread') {
+          scrollEl.classList.add('hidden');
+          spreadEl.classList.remove('hidden');
+          renderSpreadMode();
+          if (btnSpread) btnSpread.className = 'px-4 py-2.5 rounded-xl bg-amber-500 text-clydeslate-950 font-extrabold inline-flex items-center gap-2 shadow transition-all';
+          if (btnChron) btnChron.className = 'px-4 py-2.5 rounded-xl bg-clydeslate-850 hover:bg-clydeslate-800 text-clydemist-200 border border-white/15 font-semibold inline-flex items-center gap-2 transition-all';
+        } else {
+          spreadEl.classList.add('hidden');
+          scrollEl.classList.remove('hidden');
+          if (btnChron) btnChron.className = 'px-4 py-2.5 rounded-xl bg-amber-500 text-clydeslate-950 font-extrabold inline-flex items-center gap-2 shadow transition-all';
+          if (btnSpread) btnSpread.className = 'px-4 py-2.5 rounded-xl bg-clydeslate-850 hover:bg-clydeslate-800 text-clydemist-200 border border-white/15 font-semibold inline-flex items-center gap-2 transition-all';
+        }
+      };
+
+      window.filterCommandoRoll = function(group) {
+        const grid = document.getElementById('commando-roll-grid');
+        if (!grid) return;
+        const rows = group === 'all' ? COMMANDO_ROLL : COMMANDO_ROLL.filter(c => c.group === group);
+        grid.innerHTML = rows.map(c => `
+          <article class="p-5 rounded-2xl bg-clydeslate-900/95 border border-white/10 hover:border-retinal-400/45 transition-colors space-y-2.5 shadow-lg">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <span class="font-mono text-[10px] text-amber-300 font-bold uppercase tracking-wider">${escapeHtml(c.dates)}</span>
+              <span class="px-2.5 py-0.5 rounded-full border font-mono text-[10px] font-bold uppercase ${tonePillClass(c.tone)}">${escapeHtml(c.outcome)}</span>
+            </div>
+            <h3 class="font-display text-base sm:text-lg font-bold text-white leading-snug">${escapeHtml(c.name)}</h3>
+            <p class="font-serif text-xs sm:text-sm text-clydemist-200 leading-relaxed">${escapeHtml(c.summary)}</p>
+          </article>
+        `).join('');
+
+        ['all', 'grouse', 'gunnerside', 'insiders'].forEach(k => {
+          const btn = document.getElementById('roll-filter-' + k);
+          if (!btn) return;
+          btn.className = k === group
+            ? 'px-3.5 py-2 rounded-xl bg-amber-500 text-clydeslate-950 font-extrabold transition-all'
+            : 'px-3.5 py-2 rounded-xl bg-clydeslate-850 text-clydemist-200 border border-white/15 hover:bg-clydeslate-800 font-bold transition-all';
+        });
+      };
+
+      window.filterFactLedger = function(cat) {
+        const grid = document.getElementById('fact-ledger-grid');
+        if (!grid) return;
+        const rows = cat === 'all' ? FACT_LEDGER : FACT_LEDGER.filter(r => r.category === cat);
+        grid.innerHTML = rows.map(r => `
+          <div class="p-5 rounded-2xl bg-clydeslate-900/95 border ${r.category === 'ops' ? 'border-emerald-500/35' : 'border-amber-400/40'} space-y-2 shadow-lg">
+            <div class="flex items-center justify-between gap-2">
+              <span class="px-2.5 py-0.5 rounded-full font-mono text-[10px] font-bold uppercase tracking-wider ${r.category === 'ops' ? 'bg-emerald-950 text-emerald-300 border border-emerald-500/40' : 'bg-amber-950 text-amber-300 border border-amber-500/40'}">
+                <i class="fa-solid ${r.category === 'ops' ? 'fa-circle-check' : 'fa-feather-pointed'} mr-1"></i>${escapeHtml(r.badge)}
+              </span>
+            </div>
+            <h3 class="font-display text-base sm:text-lg font-bold text-white leading-snug">${escapeHtml(r.element)}</h3>
+            <p class="font-serif text-xs sm:text-sm text-clydemist-200 leading-relaxed">${escapeHtml(r.notes)}</p>
+          </div>
+        `).join('');
+
+        ['all', 'ops', 'relics'].forEach(k => {
+          const btn = document.getElementById('ledger-filter-' + k);
+          if (!btn) return;
+          btn.className = k === cat
+            ? 'px-3.5 py-2 rounded-xl bg-amber-500 text-clydeslate-950 font-extrabold transition-all shadow'
+            : 'px-3.5 py-2 rounded-xl bg-clydeslate-850 text-clydemist-200 border border-white/15 hover:bg-clydeslate-800 font-bold transition-all';
+        });
+      };
+
+      function renderStoryChapters() {
+        const grid = document.getElementById('story-chapters-grid');
+        if (!grid) return;
+        grid.innerHTML = STORY_CHAPTERS.map(ch => `
+          <article class="rounded-2xl overflow-hidden bg-clydeslate-900 border retinal-border flex flex-col justify-between shadow-xl group">
+            <div class="relative aspect-video bg-black overflow-hidden cursor-pointer" onclick="openPlateLightbox('${escapeHtml(ch.still)}', '${escapeHtml(ch.time)} — ${escapeHtml(ch.title)}')">
+              <img src="${escapeHtml(ch.still)}" alt="${escapeHtml(ch.title)}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy">
+              <div class="absolute top-2.5 left-2.5 flex items-center gap-1.5">
+                <span class="px-2.5 py-0.5 rounded bg-clydeslate-950/90 border border-amber-400/50 text-amber-300 font-mono text-[11px] font-bold">
+                  ${escapeHtml(ch.time)}
+                </span>
+                <span class="px-2 py-0.5 rounded bg-black/80 text-clydemist-300 font-mono text-[10px]">
+                  ${escapeHtml(ch.scenes)}
+                </span>
+              </div>
+            </div>
+            <div class="p-5 space-y-2 flex-grow">
+              <h3 class="font-display text-base sm:text-lg font-bold text-white">${escapeHtml(ch.title)}</h3>
+              <p class="font-serif text-xs sm:text-sm text-clydemist-200 leading-relaxed">${escapeHtml(ch.note)}</p>
+            </div>
+          </article>
+        `).join('');
+      }
+
+      document.addEventListener('keydown', function(e) {
+        const lightbox = document.getElementById('plate-lightbox');
+        if (lightbox && !lightbox.classList.contains('hidden')) {
+          if (e.key === 'Escape') closePlateLightbox();
+          return;
+        }
+        if (currentReaderMode === 'spread' && !['INPUT', 'TEXTAREA'].includes((e.target && e.target.tagName) || '')) {
+          if (e.key === 'ArrowRight') { currentSpreadIdx = Math.min(CHAPTERS.length - 1, currentSpreadIdx + 1); renderSpreadMode(); }
+          else if (e.key === 'ArrowLeft') { currentSpreadIdx = Math.max(0, currentSpreadIdx - 1); renderSpreadMode(); }
+        }
+      });
+
+      window.openPlateLightbox = function(src, caption) {
+        const modal = document.getElementById('plate-lightbox');
+        const img = document.getElementById('lightbox-img');
+        const cap = document.getElementById('lightbox-caption');
+        if (!modal || !img) return;
+        img.src = src;
+        img.alt = caption || '';
+        if (cap) cap.textContent = caption || '';
+        modal.classList.remove('hidden');
+      };
+
+      window.closePlateLightbox = function() {
+        const modal = document.getElementById('plate-lightbox');
+        if (modal) modal.classList.add('hidden');
+      };
+
+      window.copyDedicatedLyrics = function() {
+        const s = window.SINGLES_DATA && window.SINGLES_DATA.bySlug && window.SINGLES_DATA.bySlug['nine-men-on-the-hardangervidda'];
+        if (!s) return;
+        const text = (s.clean_lyrics_stanzas || []).join('\n\n') + '\n\n' + s.copyright_notice;
+        navigator.clipboard.writeText(text).then(() => {
+          const lbl = document.getElementById('label-copy-dedicated');
+          if (lbl) {
+            lbl.textContent = 'Copied to Clipboard!';
+            setTimeout(() => { lbl.textContent = 'Copy Complete Lyrics'; }, 2200);
+          }
+        });
+      };
+
+      renderHeroStills();
+      renderScrollingChronicle();
+      filterCommandoRoll('all');
+      filterFactLedger('all');
+      renderStoryChapters();
+    })();
+  </script>
+  <script src="../../assets/js/bard-notes.js?v=20260920b"></script>
+</body>
+</html>

@@ -2773,6 +2773,158 @@
             "[Outro]\nSixty slow minutes ticking down across the frozen clay\nWith Christmas pictures pressed inside the tartan and the grey\nThen one high warning rifle shot cracked out into the cloud\nAnd the piper set the chanter to his shoulder cold and proud\nKeep your head down, boys\nIf it has to be, it has to be"
       ],
       "copyright_notice": "© 2026 The Shady River Bard / Shady River Homestead LLC. All rights reserved."
+},
+
+    // =========================================================================
+    // SINGLE 13: NINE MEN ON THE HARDANGERVIDDA (GROUSE IN THE BLIZZARD)
+    // Permalink: https://theshadyriverbard.com/singles/nine-men-on-the-hardangervidda/
+    // =========================================================================
+    {
+      "id": "nine-men-on-the-hardangervidda",
+      "slug": "nine-men-on-the-hardangervidda",
+      "permalink": "https://theshadyriverbard.com/singles/nine-men-on-the-hardangervidda/",
+      "relative_url": "nine-men-on-the-hardangervidda/",
+      "number": 13,
+      "number_padded": "13",
+      "badge": "STANDALONE SINGLE 13 // OCT 1942 – MAR 1943 • OPERATION GROUSE & GUNNERSIDE, NORWAY",
+      "card_badge": "Single #13 • Coming Soon",
+      "key_tempo_badge": "Key of E Minor (Dorian) // 88 BPM Norwegian Dark-Folk Rock Stomp",
+      "key": "E Minor (Dorian)",
+      "bpm": 88,
+      "duration": "05:49",
+      "release_year": 2026,
+      "release_date_display": "Coming Soon",
+      "release_status": "Official Music Video Coming Soon",
+      "hasHistoryBook": true,
+      "historyBookTitle": "Nine Men on the Hardangervidda Interactive Historical Chronicle (1942–1943)",
+      "title": "Nine Men on the Hardangervidda",
+      "title_accent_split": [
+            "Nine Men on the",
+            "Hardangervidda"
+      ],
+      "subtitle": "Operation Grouse & Gunnerside (Oct 1942 – Mar 1943, Telemark, Norway): Four Months Eating Reindeer Moss at -30°C, the 600-Foot Måna Gorge, Watchman Gustav Johansen's Spectacles, and Zero Shots Fired",
+      "location": "Hardangervidda Plateau • Svensbu Hut • Måna River Gorge & Vemork (Rjukan, Telemark, Norway) • Swedish Border",
+      "genre": "Norwegian Dark-Folk Rock Stomp (Hardanger Fiddle, Willow Overtone Flute, Tagelharpa, Reindeer-Hide Frame Drum, Scandinavian Baritone & Crystalline Nordic Folk-Soprano)",
+      "thesis": "Before nine Norwegian ski commandos could slip inside Vemork and drain half a ton of Nazi heavy water into the Måna River without firing a single fatal shot, four starving sons of Rjukan spent four minus-thirty-degree Arctic months scraping bitter reindeer moss off frozen granite—and paused with their charges coiled to find an elderly night watchman's lost eyeglasses.",
+      "thesis_attribution": "— Historical Thesis • Operation Grouse / Swallow & Operation Gunnerside • Hardangervidda & Vemork, Telemark, Norway (1942–1943)",
+      "dedication": "Dedicated to the ten Norwegian commandos of Operation Grouse/Swallow and Operation Gunnerside, to resident Rjukan agent Einar Skinnarland, and to night watchman Gustav Johansen—ordinary Norwegians who proved you can stop an empire's darkest weapon without forfeiting your humanity.",
+      "telemetry": [
+            {
+                  "label": "Arctic Winter Exile",
+                  "value": "4 Months (-30°C)",
+                  "color_cls": "text-amber-400"
+            },
+            {
+                  "label": "Måna Gorge Wall",
+                  "value": "600 ft (200m) Ice",
+                  "color_cls": "text-sky-400"
+            },
+            {
+                  "label": "Heavy Water Lost",
+                  "value": "~500 kg • 0 Shots",
+                  "color_cls": "text-retinal-400"
+            },
+            {
+                  "label": "Ski Escape",
+                  "value": "250 Mi to Sweden",
+                  "color_cls": "text-emerald-400"
+            }
+      ],
+      "hero_art_caption_label": "Night of Feb 27–28, 1943 • Rim of the 600-Foot Måna River Gorge",
+      "hero_art_caption_title": "Nine White-Parka Ski Commandos & Silent Witness Trygve Above Vemork's Glowing Powerhouse Windows",
+      "media": {
+            "youtubeVideoUrl": "",
+            "comingSoonBadge": "Coming Soon",
+            "comingSoonLabel": "Official 24fps Cinema Music Video Coming Soon",
+            "spotifyUrl": "[INSERT_SPOTIFY_URL_OR_LEAVE_PENDING]",
+            "appleMusicUrl": "[INSERT_APPLE_MUSIC_URL_OR_LEAVE_PENDING]",
+            "amazonMusicUrl": "[INSERT_AMAZON_MUSIC_URL_OR_LEAVE_PENDING]"
+      },
+      "art_banner": "assets/art/nine-men-on-the-hardangervidda-banner.webp",
+      "art_square": "assets/art/nine-men-on-the-hardangervidda-cover.webp",
+      "art_alt": "Along the snow-corniced granite cliff rim of the 600-foot Måna River gorge in February 1943, nine Norwegian ski commandos in white snow-parkas and wooden hickory skis crouch beside Norwegian Elkhound Trygve above Vemork's glowing copper-amber hydroelectric powerhouse windows.",
+      "pillar_badges": [
+            "Coming Soon",
+            "International Singles Vol. 1",
+            "4 Months on Reindeer Moss",
+            "600-ft Måna Gorge",
+            "Zero Shots Fired"
+      ],
+      "tags": [
+            "OperationGunnerside",
+            "OperationGrouse",
+            "Hardangervidda",
+            "VemorkHeavyWater",
+            "JoachimRonneberg",
+            "RjukanNorway",
+            "NordicFolkRock",
+            "HardangerFiddle",
+            "TrygveElkhound"
+      ],
+      "quote": "Nine men in the blizzard, ghosts against the white!\nHardangervidda!\nSix hundred feet down the gorge at dead of night!\nFour months eating moss on a frozen mountain floor\nTo drown the heavy water beneath the turbine roar!\nNot a shot was fired! Not a word was said!\nZero shots in the snow!\nNine men in the blizzard, where no guard would tread!",
+      "bards_story": [
+            "Before nine Norwegian commandos could slip inside the Nazi-guarded Vemork hydroelectric plant on the night of February 27–28, 1943 and destroy the heavy water needed for a German atomic reactor, four young men from Rjukan—Jens-Anton Poulsson, Arne Kjelstrup, Knut Haugland, and Claus Helberg—had to survive four brutal Arctic winter months stranded on the treeless Hardangervidda plateau.",
+            "Cut off after British glider troops crashed in a November storm and hunted in minus-thirty-degree blizzards, they stayed alive inside a snow-buried mountain hut called Svensbu by scraping bitter reindeer moss off frozen granite until a single Christmas Eve reindeer saved them from starvation, while Haugland warmed frozen wet-cell batteries inside sleeping bags to keep their bare-handed Morse radio link to London alive.",
+            "Joined in February by twenty-three-year-old Joachim Rønneberg and five Gunnerside skiers (leaving Haugland up on the plateau by the radio while nine men descended the canyon), the raiders scaled the sheer six-hundred-foot icy gorge of the Måna River that German guards deemed unclimbable, paused with their charges set to help elderly Norwegian night watchman Gustav Johansen find his misplaced eyeglasses, drained half a ton of heavy water into the river beneath the roar of the turbines without firing a single fatal shot, left a British submachine gun behind to spare local villagers from reprisal, and skied two hundred and fifty miles across the mountains into neutral Sweden."
+      ],
+      "musical_direction": {
+            "summary": "Norwegian Dark-Folk Rock Stomp in Dorian-inflected E minor at 88 BPM (05:49).",
+            "details": "Opens with a hushed Norwegian baritone spoken cold open over glacial cello and willow overtone flute (seljefløyte), erupting into a whistleable double-stop Hardanger fiddle (Hardingfele) hook, reindeer-hide Nordic frame drum stomp, bowed tagelharpa, Scandinavian male baritone, crystalline Norwegian female folk-soprano, and thunderous brotherhood chorus."
+      },
+      "pillars_section": {
+            "badge": "Interactive Framework I // 3-Pillar Historical Matrix",
+            "title": "Arctic Survival, Moral Restraint & 250 Miles to Freedom",
+            "intro": "Every verse of 'Nine Men on the Hardangervidda' follows the verified winter survival and heavy-water sabotage epic of Operation Grouse and Operation Gunnerside (Oct 1942 – Mar 1943)."
+      },
+      "pillars": [
+            {
+                  "number": "I",
+                  "code": "PILLAR I // SVENSBU SURVIVAL (OCT 1942 – FEB 1943)",
+                  "title": "Four Months Eating Reindeer Moss at -30°C",
+                  "stat_highlight": "4 Arctic Months",
+                  "stat_sub": "Poulsson, Kjelstrup, Helberg & Haugland • Svensbu Hut • Bare-Handed Morse",
+                  "icon": "fa-solid fa-snowflake",
+                  "summary": "After British gliders crashed in November 1942 (Operation Freshman), four local Rjukan youths refused to abandon the mountain—surviving minus-thirty-degree blizzards on boiled reindeer moss and a single Christmas reindeer.",
+                  "analysis": "Wireless wizard Knut Haugland slept with wet-cell batteries inside his sleeping bag and tapped bare-handed Morse updates to London so his radio 'fist' stayed unmistakable.",
+                  "lyric_echo": "They scraped the bitter reindeer moss off granite under crusted snow / While Haugland tapped his freezing key to keep the London wire aglow!"
+            },
+            {
+                  "number": "II",
+                  "code": "PILLAR II // THE 600-FT GORGE & CELLAR PAUSE",
+                  "title": "Pausing by Coiled Charges for Watchman Johansen's Glasses",
+                  "stat_highlight": "30-Second Fuse",
+                  "stat_sub": "600-ft (200m) Ice Gorge • 18 Heavy-Water Cells • Gustav Johansen's Spectacles",
+                  "icon": "fa-solid fa-glasses",
+                  "summary": "Leaving Haugland by the plateau radio, nine skiers descended and climbed the 'unclimbable' 600-foot Måna River ice gorge and crawled an overhead cable duct into Vemork's heavy-water basement.",
+                  "analysis": "With Nobel 808 explosives laced around all 18 stainless cells and German sentries yards away, Joachim Rønneberg paused to find and return 62-year-old caretaker Gustav Johansen's lost eyeglasses before trimming the fuses to 30 seconds.",
+                  "lyric_echo": "With charges coiled around the tanks, they paused to find the old man's glass! / Trimmed down the fuse to thirty ticks and pushed him safely up the pass!"
+            },
+            {
+                  "number": "III",
+                  "code": "PILLAR III // ZERO SHOTS & 250-MILE SKI",
+                  "title": "The Deliberate British Gun & Escape to Neutral Sweden",
+                  "stat_highlight": "250 Mi on Skis",
+                  "stat_sub": "~500 kg D2O Destroyed • 0 Shots Fired • All 10 Commandos Survived WWII",
+                  "icon": "fa-solid fa-person-skiing-nordic",
+                  "summary": "Roaring turbines masked the blast as half a ton of heavy water drained harmlessly into the Måna River without a single shot fired. Leaving a British Thompson gun behind shielded Rjukan civilians from reprisal.",
+                  "analysis": "While 3,000 Wehrmacht soldiers hunted empty snowdrifts, five raiders skied 250 miles (400 km) in full British uniform across the winter mountains to Sweden—and all ten men survived the war.",
+                  "lyric_echo": "They left a British gun behind to spare Rjukan from the pain! / While five men skied two hundred fifty miles to Sweden and their rest!"
+            }
+      ],
+      "clean_lyrics_stanzas": [
+            "[Spoken Intro]\nSix hundred feet of vertical ice above a frozen river gorge.\nThirty degrees below zero on the Hardangervidda.\nAnd four starving Norwegians scraping reindeer moss off the granite, so the world would never see a Nazi sun.",
+            "[Verse 1]\nFour sons of Rjukan dropped in white\nWhen the autumn gliders fell\nStranded inside the Svensbu hut\nIn a thirty-below winter hell!\nThey scraped the bitter reindeer moss\nOff granite under crusted snow\nWhile Haugland tapped his freezing key\nTo keep the London wire aglow!",
+            "[Verse 2]\nOne bull reindeer on Christmas Eve\nKept four hollow men alive\nTill Rønneberg came through the gale\nWith plastic charges and his five!\nTen brothers met inside the storm\nLeft Haugland by the radio wire\nWhile nine men waxed their wooden skis\nTo kill an empire's wicked fire!",
+            "[Pre-Chorus]\nHigh above the mined suspension bridge\nWhere German searchlights swept the snow\nNine white parkas gripped the icy cliff\nWhere no living guard would go!",
+            "[Chorus]\nNine men in the blizzard, ghosts against the white!\nHardangervidda!\nSix hundred feet down the gorge at dead of night!\nFour months eating moss on a frozen mountain floor\nTo drown the heavy water beneath the turbine roar!\nNot a shot was fired! Not a word was said!\nZero shots in the snow!\nNine men in the blizzard, where no guard would tread!",
+            "[Verse 3]\nThrough narrow iron cable ducts\nWhere eighteen steel cylinders hum\nOld Johansen searched his cellar desk\nWith trembling fingers cold and numb\nWith charges coiled around the tanks\nThey paused to find the old man's glass!\nTrimmed down the fuse to thirty ticks\nAnd pushed him safely up the pass!",
+            "[Chorus]\nNine men in the blizzard, ghosts against the white!\nHardangervidda!\nSix hundred feet down the gorge at dead of night!\nFour months eating moss on a frozen mountain floor\nTo drown the heavy water beneath the turbine roar!\nNot a shot was fired! Not a word was said!\nZero shots in the snow!\nNine men in the blizzard, where no guard would tread!",
+            "[Bridge]\nOne muffled thump beneath the floor!\nHalf a ton ran down the drain!\nThey left a British gun behind\nTo spare Rjukan from the pain!\nThree thousand soldiers hunted ghosts\nAcross the blinding winter crest\nWhile five men skied two hundred fifty miles\nTo Sweden and their rest!",
+            "[Chorus]\nNine men in the blizzard, ghosts against the white!\nHardangervidda!\nSix hundred feet down the gorge at dead of night!\nFour months eating moss on a frozen mountain floor\nTo drown the heavy water beneath the turbine roar!\nNot a shot was fired! Not a word was said!\nZero shots in the snow!\nNine men in the blizzard, where no guard would tread!",
+            "[Outro]\nNine men in the blizzard\nHardangervidda\nGhosts against the white",
+            "[Spoken Outro]\nFebruary twenty-eighth, nineteen forty-three.\nHalf a ton of heavy water drained into the Måna River without a single fatal shot.\nThey paused with the charges set to find an old watchman's glasses.\nAnd skied two hundred and fifty miles across the mountains into freedom."
+      ],
+      "copyright_notice": "© 2026 The Shady River Bard / Shady River Homestead LLC. All rights reserved."
 }
   ];
 
