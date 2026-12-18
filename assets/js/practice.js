@@ -2356,25 +2356,44 @@
     const albumsMap = new Map();
     packages.forEach(p => {
       const albId = p.album_id || (p.album ? p.album.toLowerCase().replace(/[^a-z0-9]+/g, '-') : 'unknown');
-      const albNum = p.album_number || (p.album && p.album.match(/Album\s+(\d+)/i) ? parseInt(p.album.match(/Album\s+(\d+)/i)[1], 10) : 999);
-      const albTitle = p.album || 'Unknown Album';
+      const isSingle = Boolean(p.is_single || albId === 'singles');
+      const albNum = typeof p.album_number === 'number'
+        ? p.album_number
+        : (p.album && p.album.match(/Album\s+(\d+)/i) ? parseInt(p.album.match(/Album\s+(\d+)/i)[1], 10) : (isSingle ? 0 : 999));
+      const albTitle = p.album || (isSingle ? 'The Singles Vault' : 'Unknown Album');
       if (!albumsMap.has(albId)) {
         albumsMap.set(albId, {
           albumId: albId,
           albumNumber: albNum,
           albumTitle: albTitle,
+          isSingle: isSingle,
           count: 0
         });
       }
       albumsMap.get(albId).count++;
     });
-    return Array.from(albumsMap.values()).sort((a, b) => a.albumNumber - b.albumNumber);
+    return Array.from(albumsMap.values()).sort((a, b) => {
+      if (a.isSingle !== b.isSingle) return a.isSingle ? -1 : 1;
+      return a.albumNumber - b.albumNumber;
+    });
   }
 
   function populateAlbumDropdowns(albums) {
     const totalCount = state.allPackages.length;
-    const optionsHtml = `<option value="all">All Albums (${totalCount})</option>` + 
-      albums.map(a => `<option value="${a.albumId}">${escapeHtml(a.albumTitle)} (${a.count})</option>`).join('');
+    const singleGroups = albums.filter(a => a.isSingle);
+    const albumGroups = albums.filter(a => !a.isSingle);
+
+    let optionsHtml = `<option value="all">All Releases (${totalCount})</option>`;
+    if (singleGroups.length > 0) {
+      optionsHtml += `<optgroup label="Standalone Singles">` +
+        singleGroups.map(a => `<option value="${a.albumId}">${escapeHtml(a.albumTitle)} (${a.count})</option>`).join('') +
+        `</optgroup>`;
+    }
+    if (albumGroups.length > 0) {
+      optionsHtml += `<optgroup label="Concept Albums">` +
+        albumGroups.map(a => `<option value="${a.albumId}">${escapeHtml(a.albumTitle)} (${a.count})</option>`).join('') +
+        `</optgroup>`;
+    }
 
     [els.albumFilter, els.mobileAlbumFilter].forEach(sel => {
       if (sel) {
@@ -2402,7 +2421,16 @@
       }).join('');
     } else {
       const albumsMap = new Map();
-      state.allPackages.forEach(p => {
+      const ordered = [...state.allPackages].sort((a, b) => {
+        const aSingle = Boolean(a.is_single || a.album_id === 'singles');
+        const bSingle = Boolean(b.is_single || b.album_id === 'singles');
+        if (aSingle !== bSingle) return aSingle ? -1 : 1;
+        const aNum = typeof a.album_number === 'number' ? a.album_number : 999;
+        const bNum = typeof b.album_number === 'number' ? b.album_number : 999;
+        if (aNum !== bNum) return aNum - bNum;
+        return (a.track_number || 0) - (b.track_number || 0);
+      });
+      ordered.forEach(p => {
         const albTitle = p.album || 'Other Songs';
         if (!albumsMap.has(albTitle)) albumsMap.set(albTitle, []);
         albumsMap.get(albTitle).push(p);
@@ -2475,7 +2503,7 @@
 
     // Load available packages
     try {
-      const res = await fetch('data/practice-packages.json?v=20261213_29', { cache: 'no-cache' });
+      const res = await fetch('data/practice-packages.json?v=20261218_S14', { cache: 'no-cache' });
       state.allPackages = await res.json();
     } catch (e) {
       console.warn('Could not load practice-packages.json, using bundled package:', e);

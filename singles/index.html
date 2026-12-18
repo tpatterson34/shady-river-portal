@@ -436,7 +436,7 @@
 
   <!-- SCRIPTS -->
   <script src="../assets/js/a11y.js"></script>
-  <script src="data/singles-data.js?v=20261218_14"></script>
+  <script src="data/singles-data.js?v=20261218_14b"></script>
 
   <script>
     (function() {
@@ -568,6 +568,18 @@
                     >
                       <i class="fa-solid fa-bookmark text-orange-400 text-[10px]" aria-hidden="true"></i>
                       <span>Liner Notes &#8599;</span>
+                    </a>
+                  ` : ''}
+                  ${s.practice_url ? `
+                    <a
+                      href="${escapeHtml(s.practice_url)}"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="px-3 py-1.5 rounded-lg bg-emerald-950/90 hover:bg-emerald-900 text-emerald-300 border border-emerald-500/45 font-mono text-xs font-bold inline-flex items-center gap-1.5 transition-colors"
+                      title="Open 4-Stem Practice Studio (Vocals, Drums, Bass, Other + Synced Chords) for ${escapeHtml(s.title)}"
+                    >
+                      <i class="fa-solid fa-sliders text-emerald-400 text-[10px]" aria-hidden="true"></i>
+                      <span>Practice Stems &#8599;</span>
                     </a>
                   ` : ''}
                   <a
@@ -787,6 +799,18 @@
                       >
                         <i class="fa-solid fa-bookmark text-orange-400 text-xs" aria-hidden="true"></i>
                         <span>Substack Liner Notes &#8599;</span>
+                      </a>
+                    ` : ''}
+                    ${single.practice_url ? `
+                      <a
+                        href="${escapeHtml(single.practice_url)}"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-emerald-950/90 hover:bg-emerald-900 text-emerald-300 border border-emerald-500/45 font-mono text-xs font-bold transition-all shadow-md"
+                        title="Open 4-Stem Practice Studio for ${escapeHtml(single.title)}"
+                      >
+                        <i class="fa-solid fa-sliders text-emerald-400 text-xs" aria-hidden="true"></i>
+                        <span>Practice Studio &#8599;</span>
                       </a>
                     ` : ''}
                     ${single.hasHistoryBook ? `

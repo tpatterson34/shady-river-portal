@@ -2949,6 +2949,7 @@
       "release_status": "Official Audio & Music Video Out Now",
       "hasHistoryBook": true,
       "historyBookTitle": "The Boatmen of Baltimore (The Night the Oars Went Silent) Interactive Historical Chronicle (1631–1646)",
+      "practice_url": "../practice.html?album=singles&song=the-boatmen-of-baltimore",
       "title": "The Boatmen of Baltimore",
       "title_accent_split": [
             "The Boatmen of",
