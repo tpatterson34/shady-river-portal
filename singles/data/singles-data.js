@@ -2925,6 +2925,156 @@
             "[Spoken Outro]\nFebruary twenty-eighth, nineteen forty-three.\nHalf a ton of heavy water drained into the Måna River without a single fatal shot.\nThey paused with the charges set to find an old watchman's glasses.\nAnd skied two hundred and fifty miles across the mountains into freedom."
       ],
       "copyright_notice": "© 2026 The Shady River Bard / Shady River Homestead LLC. All rights reserved."
+},
+
+    // =========================================================================
+    // SINGLE 14: THE BOATMEN OF BALTIMORE (THE NIGHT THE OARS WENT SILENT)
+    // Permalink: https://theshadyriverbard.com/singles/the-boatmen-of-baltimore/
+    // =========================================================================
+    {
+      "id": "the-boatmen-of-baltimore",
+      "slug": "the-boatmen-of-baltimore",
+      "permalink": "https://theshadyriverbard.com/singles/the-boatmen-of-baltimore/",
+      "relative_url": "the-boatmen-of-baltimore/",
+      "number": 14,
+      "number_padded": "14",
+      "badge": "STANDALONE SINGLE 14 // JUNE 20, 1631 • THE SACK OF BALTIMORE, WEST CORK, IRELAND",
+      "card_badge": "Single #14 • Out Now",
+      "key_tempo_badge": "Key of D Minor // 74 BPM Nocturnal Maritime Celtic Folk-Rock Duet",
+      "key": "D Minor",
+      "bpm": 74,
+      "duration": "06:10",
+      "release_year": 2026,
+      "release_date_display": "December 18, 2026 (12/18/2026)",
+      "release_status": "Official Audio & Music Video Out Now",
+      "hasHistoryBook": true,
+      "historyBookTitle": "The Boatmen of Baltimore (The Night the Oars Went Silent) Interactive Historical Chronicle (1631–1646)",
+      "title": "The Boatmen of Baltimore",
+      "title_accent_split": [
+            "The Boatmen of",
+            "Baltimore"
+      ],
+      "subtitle": "June 20, 1631 – 1646 (Baltimore & Skibbereen, West Cork to Algiers): Canvas-Muffled Oars at 2:00 AM, 107 Villagers Stolen Before Dawn, Idle Royal Warships at Kinsale, and the Two Women Who Came Home Fifteen Winters Later",
+      "location": "Baltimore Cove & Skibbereen (West Cork) • Kinsale Harbor • Algiers, North Africa",
+      "genre": "Nocturnal Maritime Celtic Folk-Rock Duet (Irish Storyteller Baritone, Haunting Irish Female Mezzo-Soprano, 8-String Irish Bouzouki, Low D Whistle, Fiddle, Cello & Muffled Bodhrán)",
+      "thesis": "At two in the morning on the shortest summer night of 1631, corsairs wrapped coarse canvas around their oars and carried 107 villagers out of Baltimore Cove while Royal Navy warships slept forty miles up the coast in Kinsale. One musket and one neighbor's alarm drum saved the upper town—yet fifteen winters passed before ransom silver reached Algiers, and only two women ever saw Ireland again.",
+      "thesis_attribution": "— Historical Thesis • The Sack of Baltimore (June 20, 1631) & Edmond Cason's 1646 Redemption Roll",
+      "dedication": "Dedicated to the 107 men, women, and children taken from Baltimore, West Cork on June 20, 1631—especially Joan Broadbrook, Ellen Hawkins, William Gunter's seven lost sons, and the ordinary neighbors who beat a lone warning drum in the dark when empires looked away.",
+      "telemetry": [
+            {
+                  "label": "The Raid",
+                  "value": "June 20, 1631 (2 AM)",
+                  "color_cls": "text-amber-400"
+            },
+            {
+                  "label": "Souls Abducted",
+                  "value": "107 (51 Children)",
+                  "color_cls": "text-rose-400"
+            },
+            {
+                  "label": "Wait for Ransom",
+                  "value": "15 Winters (1646)",
+                  "color_cls": "text-retinal-400"
+            },
+            {
+                  "label": "Returned Home",
+                  "value": "Only 2 Women",
+                  "color_cls": "text-emerald-400"
+            }
+      ],
+      "hero_art_caption_label": "2:00 AM, June 20, 1631 • Baltimore Cove Slipway, West Cork",
+      "hero_art_caption_title": "Canvas-Muffled Corsair Longboats Gliding Out of Sea Fog Beside Boatbuilder William Gunter & Silent Witness Bran",
+      "media": {
+            "youtubeVideoUrl": "https://youtu.be/c7PIrlmJfRQ",
+            "spotifyUrl": "[INSERT_SPOTIFY_URL_OR_LEAVE_PENDING]",
+            "appleMusicUrl": "[INSERT_APPLE_MUSIC_URL_OR_LEAVE_PENDING]",
+            "amazonMusicUrl": "[INSERT_AMAZON_MUSIC_URL_OR_LEAVE_PENDING]"
+      },
+      "art_banner": "assets/art/the-boatmen-of-baltimore-banner.webp",
+      "art_square": "assets/art/the-boatmen-of-baltimore-cover.webp",
+      "art_alt": "On the wet black slate slipway of Baltimore Cove in West Cork at 2:00 AM on June 20, 1631, boatbuilder William Gunter holds a brass tallow lantern beside stationary Border Collie Bran as Barbary corsair longboats with canvas-muffled oars glide silently ashore out of thick Atlantic sea fog.",
+      "pillar_badges": [
+            "Official Video Out Now",
+            "International Singles Vol. 1",
+            "Sack of Baltimore (1631)",
+            "107 Taken • Only 2 Home",
+            "1631 Headland Watchfires"
+      ],
+      "tags": [
+            "SackOfBaltimore",
+            "BoatmenOfBaltimore",
+            "WestCorkHistory",
+            "BaltimoreIreland1631",
+            "Skibbereen",
+            "MuradReis",
+            "JoanBroadbrook",
+            "CelticFolkRockDuet",
+            "InternationalSingles"
+      ],
+      "quote": "Silent rowed the boats to Baltimore!\nCanvas on the oars\nOn the shortest night along that misty shore!\nOne hundred seven taken, fifty-one were young!\nWhile Kinsale's royal warships held their tongue!\nLight up the watchfire where the slipway lies!\nBurning on the cliff\nFor a hundred five who dream of Irish skies!",
+      "bards_story": [
+            "At two in the morning on June 20, 1631—the shortest summer night of the Irish year—two Barbary corsair warships under renegade admiral Murad Reis dropped anchor outside the sleeping pilchard-fishing cove of Baltimore, West Cork. Wrapping strips of coarse canvas around their wooden oars so not a splash or creak would carry across the fog, two hundred raiders guided by captured Dungarvan fisherman John Hackett glided onto the shingle beach and smashed open cottage doors in the dark.",
+            "Though Timothy Curlew and John Davys died fighting on their thresholds and settler William Gunter lost his wife and all seven of his sons, upper-town planter William Harris opened fire with his musket while a neighbor thundered a military alarm drum through the sea fog—driving over a hundred forty raiders back to their longboats and saving the rest of the village while King Charles I's Royal Navy guardship HMS Fifth Whelp sat idle forty miles away in Kinsale harbor.",
+            "Survivors moved upriver along the River Ilen to build up Skibbereen and stacked timber-and-furze coastal watchfires across the headlands every summer night (more than two centuries before the 1849 white stone Baltimore Beacon was built). Fifteen winters passed before Parliamentary envoy Edmond Cason finally reached Algiers with ransom silver in 1646: out of 107 men, women, and children stolen on the night the oars went silent—fifty-one of them children—only two women, Joan Broadbrook and Ellen Hawkins, ever came home."
+      ],
+      "musical_direction": {
+            "summary": "Nocturnal Maritime Celtic Folk-Rock Duet in D Minor at 74 BPM (06:10).",
+            "details": "Pairs a dark-warm Irish storyteller baritone (voicing William Gunter and the upper-town defenders) with a clear, haunting Irish female mezzo-soprano (voicing captive mother Joan Broadbrook across fifteen winters in Algiers) over 8-string Irish bouzouki, low D whistle, weeping fiddle, bowed cello, muffled bodhrán heartbeat, snare alarm tattoo, and soaring folk-rock electric guitar."
+      },
+      "pillars_section": {
+            "badge": "Interactive Framework I // 3-Pillar Historical Matrix",
+            "title": "Canvas on the Oars, Idle Royal Warships & Fifteen Winters to Algiers",
+            "intro": "Every verse of 'The Boatmen of Baltimore (The Night the Oars Went Silent)' follows primary 1631 state papers, Father Pierre Dan's 1637 eyewitness chronicle, and Edmond Cason's 1647 Parliamentary redemption roll."
+      },
+      "pillars": [
+            {
+                  "number": "I",
+                  "code": "PILLAR I // 2:00 AM STEALTH RAID (JUNE 20, 1631)",
+                  "title": "Canvas on the Oars & 107 Stolen Before Dawn",
+                  "stat_highlight": "107 Taken",
+                  "stat_sub": "51 Children • 66 Cottages Broken • Curlew & Davys Fell • William Gunter's 7 Sons",
+                  "icon": "fa-solid fa-water",
+                  "summary": "Guided past fortified Kinsale by coerced Dungarvan pilot John Hackett, Murad Reis's boat crews wrapped coarse sacking around their oars to glide silently into Baltimore Cove on the shortest night of summer.",
+                  "analysis": "Simultaneously breaking open twenty-six Cove doors with iron bars, the raiders killed Timothy Curlew and John Davys on their doorsteps and carried off William Gunter's wife and all seven of his sons.",
+                  "lyric_echo": "With strips of sacking round the oars / Twenty longboats kissed the stone"
+            },
+            {
+                  "number": "II",
+                  "code": "PILLAR II // VILLAGE DEFIANCE VS. CROWN PARALYSIS",
+                  "title": "One Musket & One Drum vs. Idle Ships at Kinsale",
+                  "stat_highlight": "40 Miles East",
+                  "stat_sub": "William Harris's Musket & Alarm Drum • Idle HMS Fifth Whelp • Flight to Skibbereen",
+                  "icon": "fa-solid fa-drum",
+                  "summary": "While King Charles I's patrol warship HMS Fifth Whelp sat unready in Kinsale harbor just forty miles east, planter William Harris fired into the lane and a neighbor beat a rolling military alarm drum through the fog.",
+                  "analysis": "Convinced relief troops were descending the ridge, Murad Reis sounded retreat before sunrise—saving half the upper town, while survivors fled upriver to Skibbereen and lit 1631 cliff watchfires.",
+                  "lyric_echo": "Up on the ridge young Harris fired / A neighbor beat a warning drum! / While Kinsale's royal warships held their tongue!"
+            },
+            {
+                  "number": "III",
+                  "code": "PILLAR III // ALGIERS & 1646 REDEMPTION",
+                  "title": "Fifteen Winters Turned to Salt — Only Two Came Home",
+                  "stat_highlight": "Only 2 Home",
+                  "stat_sub": "Fr. Pierre Dan (1637) • Edmond Cason (1646) • Joan Broadbrook & Ellen Hawkins",
+                  "icon": "fa-solid fa-fire",
+                  "summary": "Marched onto the Algiers slave blocks on August 10, 1631—witnessed by Trinitarian priest Father Pierre Dan—Baltimore's 107 captives waited fifteen full winters without royal ransom.",
+                  "analysis": "When Parliamentary envoy Edmond Cason brought ransom silver in 1646, only two Baltimore women—Joan Broadbrook and Ellen Hawkins—survived to walk home; 105 souls vanished forever.",
+                  "lyric_echo": "Just Ellen Hawkins and Joan Broadbrook walking weeping toward their home!"
+            }
+      ],
+      "clean_lyrics_stanzas": [
+            "[Spoken Intro]\nTwo in the morning, June twentieth, sixteen thirty-one.\nThe shortest night of the summer, in the sleeping cove of Baltimore, West Cork.\nThey wrapped coarse canvas around their oars so the wood would never creak.\nAnd before dawn, one hundred and seven souls were gone.",
+            "[Verse 1]\nThe pilchard nets hung wet with salt\nAbove the shingle of the Cove\nOut past the cliffs two foreign hulls\nDropped anchor in the misty drove\nDungarvan's captive pilot steered\nPast Kinsale's guns to save his own\nWith strips of sacking round the oars\nTwenty longboats kissed the stone",
+            "[Verse 2]\nIron bars broke twenty doors at once\nBrave Curlew died upon his sill\nPoor William Gunter searched the straw\nWhere seven sons lay gone and still!\nUp on the ridge young Harris fired\nA neighbor beat a warning drum!\nThat rolling thunder through the fog\nSaved half the town from kingdom come!",
+            "[Pre-Chorus]\nThey hung John Hackett on the cliff\nAbove the channel he betrayed\nWhile forty miles up Kinsale coast\nThe King's own warships stayed!",
+            "[Chorus]\nSilent rowed the boats to Baltimore!\nCanvas on the oars\nOn the shortest night along that misty shore!\nOne hundred seven taken, fifty-one were young!\nWhile Kinsale's royal warships held their tongue!\nLight up the watchfire where the slipway lies!\nBurning on the cliff\nFor a hundred five who dream of Irish skies!",
+            "[Verse 3]\nBy August on the Algiers block\nThey tore our daughters from our hands\nI held my baby born in chains\nAnd wept across those burning sands\nBack home we fled to Skibbereen\nAnd stacked the furze upon the height\nTo keep a faithful watchfire lit\nAcross each solstice night!",
+            "[Chorus]\nSilent rowed the boats to Baltimore!\nCanvas on the oars\nOn the shortest night along that misty shore!\nOne hundred seven taken, fifty-one were young!\nWhile Kinsale's royal warships held their tongue!\nLight up the watchfire where the slipway lies!\nBurning on the cliff\nFor a hundred five who dream of Irish skies!",
+            "[Bridge]\nFifteen winters turned to salt\nBefore the ransom silver came!\nWhen Cason read the parish roll\nAnd called each stolen sleeper's name!\nNo answer from the seven boys\nBeneath that blinding foreign dome\nJust Ellen Hawkins and Joan Broadbrook\nWalking weeping toward their home!",
+            "[Chorus]\nSilent rowed the boats to Baltimore!\nCanvas on the oars\nOn the shortest night along that misty shore!\nOne hundred seven taken, fifty-one were young!\nWhile Kinsale's royal warships held their tongue!\nLight up the watchfire where the slipway lies!\nBurning on the cliff\nFor a hundred five who dream of Irish skies!",
+            "[Outro]\nTwo women from a hundred seven\nCame back across the foam",
+            "[Spoken Outro]\nFifteen years before a ransom ship ever reached Algiers.\nOut of one hundred and seven taken from their beds, only two women ever saw home again.\nThey wrapped their oars in canvas so the cove would never wake.\nAnd West Cork still listens to the tide."
+      ],
+      "copyright_notice": "© 2026 The Shady River Bard / Shady River Homestead LLC. All rights reserved."
 }
   ];
 
