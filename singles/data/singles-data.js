@@ -2797,6 +2797,7 @@
       "release_status": "Official Music Video Coming Soon",
       "hasHistoryBook": true,
       "historyBookTitle": "Nine Men on the Hardangervidda Interactive Historical Chronicle (1942–1943)",
+      "practice_url": "../practice.html?album=singles&song=nine-men-on-the-hardangervidda",
       "title": "Nine Men on the Hardangervidda",
       "title_accent_split": [
             "Nine Men on the",
