@@ -287,7 +287,7 @@
           </div>
           <a href="../singles/" class="bg-soil-800/80 hover:bg-soil-700/90 border border-amber-500/40 hover:border-amber-400 rounded-xl p-3 sm:p-3.5 transition-all group">
             <div class="text-xl sm:text-2xl font-serif font-bold text-amber-300 flex items-center justify-between">
-              <span>15</span>
+              <span>16</span>
               <span class="text-xs font-mono text-amber-400 group-hover:translate-x-0.5 transition-transform">&rarr;</span>
             </div>
             <div class="text-[11px] sm:text-xs text-amber-200/90 uppercase tracking-wider mt-0.5 font-semibold">Singles Vault</div>
@@ -313,10 +313,13 @@
             </span>
           </div>
           <div class="flex flex-wrap items-center gap-1.5 text-xs font-mono">
-            <a href="../singles/the-last-chord-of-kharkiv/" class="px-2.5 py-1 rounded-lg bg-amber-500 hover:bg-amber-400 text-soil-900 font-bold transition-colors shadow-sm">
-              15. Kharkiv &bull; NEW
+            <a href="../singles/the-green-flag-of-san-patricio/" class="px-2.5 py-1 rounded-lg bg-emerald-500 hover:bg-emerald-400 text-soil-900 font-bold transition-colors shadow-sm">
+              16. San Patricio &bull; NEW
             </a>
-            <a href="../singles/the-boatmen-of-baltimore/" class="px-2.5 py-1 rounded-lg bg-amber-500/20 hover:bg-amber-500 hover:text-soil-900 text-amber-300 border border-amber-400/50 font-bold transition-colors shadow-sm">
+            <a href="../singles/the-last-chord-of-kharkiv/" class="px-2.5 py-1 rounded-lg bg-amber-500/20 hover:bg-amber-500 hover:text-soil-900 text-amber-300 border border-amber-400/50 font-bold transition-colors shadow-sm">
+              15. Kharkiv
+            </a>
+            <a href="../singles/the-boatmen-of-baltimore/" class="px-2.5 py-1 rounded-lg bg-soil-800 hover:bg-soil-700 text-amber-300 border border-amber-500/30 transition-colors">
               14. Baltimore
             </a>
             <a href="../singles/nine-men-on-the-hardangervidda/" class="px-2.5 py-1 rounded-lg bg-soil-800 hover:bg-soil-700 text-amber-300 border border-amber-500/30 transition-colors">
@@ -359,7 +362,7 @@
               01. Greenock Slate
             </a>
             <a href="../singles/" class="px-2.5 py-1 rounded-lg bg-soil-900 hover:bg-soil-800 text-amber-400 border border-amber-500/40 font-bold transition-colors">
-              All Singles (15) &rarr;
+              All Singles (16) &rarr;
             </a>
           </div>
         </div>
@@ -1092,7 +1095,7 @@
 
         // Dynamically load any extra practice packages if available
         try {
-          const pRes = await fetch('../data/practice-packages.json?v=20261220_S15');
+          const pRes = await fetch('../data/practice-packages.json?v=20261220_S16');
           if (pRes.ok) {
             const pData = await pRes.json();
             pData.forEach(p => {

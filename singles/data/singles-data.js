@@ -3230,6 +3230,158 @@
             "[Spoken Outro]\nThe secret police burned the files so no official roll of names would ever be found.\nToday in Kharkiv stands a block of scarred granite pierced by a broken bronze bandura... for three hundred blind bards who could not see the rifles, and refused to change the song."
       ],
       "copyright_notice": "© 2026 The Shady River Bard / Shady River Homestead LLC. All rights reserved."
+},
+
+    // =========================================================================
+    // SINGLE 16: THE GREEN FLAG OF SAN PATRICIO (GALWAY TO MEXICO)
+    // Permalink: https://theshadyriverbard.com/singles/the-green-flag-of-san-patricio/
+    // =========================================================================
+    {
+      "id": "the-green-flag-of-san-patricio",
+      "slug": "the-green-flag-of-san-patricio",
+      "permalink": "https://theshadyriverbard.com/singles/the-green-flag-of-san-patricio/",
+      "relative_url": "the-green-flag-of-san-patricio/",
+      "number": 16,
+      "number_padded": "16",
+      "badge": "STANDALONE SINGLE 16 // INTERNATIONAL HISTORICAL CHRONICLE",
+      "card_badge": "Single #16 • Coming Soon",
+      "key_tempo_badge": "Key of E Minor // 117 BPM Bilingual Mexican Bolero-Ranchera & Celtic Folk-Rock",
+      "key": "Em",
+      "bpm": 117,
+      "duration": "06:04",
+      "release_year": 2026,
+      "release_date_display": "Coming Soon",
+      "release_status": "Official Music Video Coming Soon • 4-Stem Practice Live",
+      "hasHistoryBook": true,
+      "historyBookTitle": "The Green Flag of San Patricio (Galway to Mexico) Interactive Historical Chronicle (1846–1847)",
+      "practice_url": "../practice.html?album=singles&song=the-green-flag-of-san-patricio",
+      "title": "The Green Flag of San Patricio",
+      "title_accent_split": [
+            "The Green Flag of",
+            "San Patricio"
+      ],
+      "subtitle": "Galway to Mexico — April 12, 1846 to September 13, 1847: Clifden-Born John Riley, Three Torn White Flags at Churubusco, Fifty Nooses Facing Chapultepec, and Plaza San Jacinto",
+      "location": "Clifden (County Galway, Ireland) • Matamoros • Convent of Churubusco • San Ángel & Veracruz, México",
+      "genre": "Defiant Bilingual Mexican Bolero-Ranchera & Celtic Folk-Rock Ballad (Nylon Requinto, Vihuela, Mariachi Trumpet, Low D Whistle, Bellows Uilleann Pipes & Classic Rock)",
+      "thesis": "On Palm Sunday, April 12, 1846—one full month before war was declared—starving Galway artilleryman John Riley swam the Rio Grande toward the ringing parish bells of Matamoros. Sixteen months later inside the shattered Convent of Churubusco, two hundred brothers of the Batallón de San Patricio tore down white surrender flags three times with their bare hands.",
+      "thesis_attribution": "— Historical Thesis • Batallón de San Patricio (1846–1847) • Churubusco, San Ángel & Veracruz, México",
+      "dedication": "Dedicated to the 200+ brothers of the Batallón de San Patricio, to Major John Riley (Seán Ó Raghaillaigh) and Captain Patrick Dalton, to General Pedro María Anaya, and to the merciful women of San Ángel who kept their green silk harp alive across two oceans.",
+      "telemetry": [
+            {
+                  "label": "Rio Grande Crossing",
+                  "value": "Apr 12, 1846 (Pre-War)",
+                  "color_cls": "text-amber-400"
+            },
+            {
+                  "label": "Churubusco Stand",
+                  "value": "3 Torn White Flags",
+                  "color_cls": "text-emerald-400"
+            },
+            {
+                  "label": "San Ángel & Chapultepec",
+                  "value": "50 Hanged • 4 Hrs",
+                  "color_cls": "text-rose-400"
+            },
+            {
+                  "label": "Plaza San Jacinto",
+                  "value": "71 Names in Stone",
+                  "color_cls": "text-retinal-400"
+            }
+      ],
+      "hero_art_caption_label": "August 20, 1847 • Convent of Churubusco Courtyard, Mexico City",
+      "hero_art_caption_title": "Major John Riley Clutches the Emerald Silk Golden-Harp Banner Beside Witness Dog Sombra & a Smoking Brass Cannon",
+      "media": {
+            "youtubeVideoUrl": "",
+            "comingSoonBadge": "Coming Soon",
+            "comingSoonLabel": "Official 24fps Cinema Music Video Coming Soon",
+            "spotifyUrl": "[INSERT_SPOTIFY_URL_OR_LEAVE_PENDING]",
+            "appleMusicUrl": "[INSERT_APPLE_MUSIC_URL_OR_LEAVE_PENDING]",
+            "amazonMusicUrl": "[INSERT_AMAZON_MUSIC_URL_OR_LEAVE_PENDING]"
+      },
+      "art_banner": "assets/art/the-green-flag-of-san-patricio-banner.webp",
+      "art_square": "assets/art/the-green-flag-of-san-patricio-cover.webp",
+      "art_alt": "In the rain-wet courtyard of Churubusco Convent on August 20, 1847, Major John Riley clutches the emerald-green silk golden-harp banner beside stationary Mexican parish witness dog Sombra and a smoking brass field cannon.",
+      "pillar_badges": [
+            "4-Stem Practice Live",
+            "International Singles Vol. 1",
+            "Batallón de San Patricio",
+            "Churubusco (Aug 20, 1847)",
+            "Plaza San Jacinto (71 Names)"
+      ],
+      "tags": [
+            "SanPatricios",
+            "BatallonDeSanPatricio",
+            "JohnRiley",
+            "PatrickDalton",
+            "BattleOfChurubusco",
+            "PlazaSanJacinto",
+            "IrishMexicanHistory",
+            "UilleannPipesMariachi",
+            "InternationalSingles"
+      ],
+      "quote": "Raise the green silk banner high above the cannon smoke! (¡San Patricio!)\nGolden harp and eagle stitched before the rampart broke!\nFrom Galway Bay to Churubusco, when every round ran dry\nTore the white flag down three times beneath a burning sky!\n¡Viva el Batallón de San Patricio en el cañón! (¡Tierra y libertad!)\n¡Vaya con Dios, hermanos de mi corazón!",
+      "bards_story": [
+            "In April 1846, as the Great Hunger devastated western Ireland, Galway-born artilleryman John Riley (Seán Ó Raghaillaigh) of Clifden, Connemara and over two hundred Irish Famine immigrants and European Catholics crossed the Rio Grande to defend Mexican parishes rather than turn cannons on fellow Catholic families.",
+            "Fighting as the Batallón de San Patricio beneath an emerald-green silk banner stitched with a golden Irish Harp, the Mexican Eagle, and 'Erin Go Bragh,' they made their immortal stand on August 20, 1847 at the Convent of Churubusco outside Mexico City—tearing down white surrender flags three times with their bare hands under Captain Patrick Dalton of County Mayo and fighting until every cartridge box ran dry.",
+            "Fifty captured San Patricios were hanged at San Ángel, Mixcoac, and before the towers of Chapultepec while Riley—spared hanging only because he crossed 31 days before Congress declared war—was lashed fifty times and twice branded on the cheek with red-hot iron before resting forever in Veracruz parish earth (August 31, 1850, Book 15, Entry 583). Today, from Plaza San Jacinto in Mexico City to Clifden Bay in Galway, Irish pipes and Mexican trumpets still play together for the men who stood beneath the green silk harp."
+      ],
+      "musical_direction": {
+            "summary": "Bilingual Mexican Bolero-Ranchera & Celtic Folk-Rock Ballad in E Minor at 117 BPM (06:04).",
+            "details": "Told through the grateful, grieving voice of San Ángel parish women by a native Mexican female ranchera contralto backed by Mexican male mariachi harmonies, braiding high-register Mexican nylon requinto guitar, 5-string vihuela, and mournful mariachi trumpet with Irish low D whistle, bellows-blown uilleann pipes, cello, and classic rock guitars."
+      },
+      "pillars_section": {
+            "badge": "Interactive Framework I // 3-Pillar Historical Matrix",
+            "title": "The Rio Grande Crossing, Three Torn White Flags & Two Nations Remembering",
+            "intro": "Every verse of 'The Green Flag of San Patricio (Galway to Mexico)' follows primary 1846–1847 records, General Orders No. 281, and historian Michael Hogan's discovery of John Riley's Veracruz burial entry."
+      },
+      "pillars": [
+            {
+                  "number": "I",
+                  "code": "PILLAR I // RIO GRANDE CROSSING (APR 12, 1846)",
+                  "title": "Thirty-One Days Pre-War Toward Matamoros Church Bells",
+                  "stat_highlight": "Apr 12, 1846",
+                  "stat_sub": "Clifden, Galway • Great Hunger Exiles • Emerald Silk Harp & Eagle",
+                  "icon": "fa-solid fa-bell",
+                  "summary": "Fleeing Ireland's Great Hunger and facing Nativist abuse and barred Sunday Mass along the Rio Grande, Galway gunner John Riley crossed to Matamoros on Palm Sunday—31 days before war was declared.",
+                  "analysis": "Joined by over 200 Irish and European Catholic brothers, the Batallón de San Patricio marched beneath emerald silk bearing Ireland's golden harp, the Mexican Eagle, and 'Erin Go Bragh.'",
+                  "lyric_echo": "Along the Rio Grande's north bank men cursed their beads and barred their prayer / Aimed brass field guns at our church bells, so Riley swam the current there!"
+            },
+            {
+                  "number": "II",
+                  "code": "PILLAR II // CHURUBUSCO STAND (AUG 20, 1847)",
+                  "title": "Three Torn White Flags & Empty Cartridge Boxes",
+                  "stat_highlight": "3 White Flags",
+                  "stat_sub": "204 San Patricios • Capt. Patrick Dalton • Gen. Pedro María Anaya",
+                  "icon": "fa-solid fa-flag",
+                  "summary": "Outnumbered four-to-one inside Churubusco's Franciscan convent, Captain Patrick Dalton and his gunners ripped down white surrender rags three times with bare hands after damp reserves ran dry.",
+                  "analysis": "Fighting hand-to-hand until 60% lay dead or wounded, they inspired Gen. Pedro María Anaya's immortal reply to Gen. Twiggs: 'Si hubiera parque, no estaría usted aquí.'",
+                  "lyric_echo": "From Galway Bay to Churubusco, when every round ran dry / Tore the white flag down three times beneath a burning sky!"
+            },
+            {
+                  "number": "III",
+                  "code": "PILLAR III // SAN ÁNGEL TO CLIFDEN BAY",
+                  "title": "Fifty Nooses, Twice-Branded Iron & 71 Names in Stone",
+                  "stat_highlight": "71 Names",
+                  "stat_sub": "50 Hanged • Veracruz Burial Entry 583 (1850) • Plaza San Jacinto (1959)",
+                  "icon": "fa-solid fa-monument",
+                  "summary": "Fifty captured brothers were hanged in September 1847—thirty standing four hours on carts facing Chapultepec—while Riley endured 50 lashes and two red-hot iron 'D' brands before resting in Veracruz (Aug 31, 1850).",
+                  "analysis": "Every September from Plaza San Jacinto in San Ángel to Clifden Bay in Galway, Irish pipes and Mexican mariachi trumpets play together for the brothers from across the sea.",
+                  "lyric_echo": "He sleeps today in Veracruz inside the land he bled to spare / While pipes and Mexican trumpets rise on Clifden breeze and mountain air!"
+            }
+      ],
+      "clean_lyrics_stanzas": [
+            "[Verse 1]\nVaya con Dios, across the sea\nFrom Clifden's rocky Galway shore\nThey took hard pay for daily bread\nFour thousand miles from cabin door!\nAlong the Rio Grande's north bank\nMen cursed their beads and barred their prayer\nAimed brass field guns at our church bells\nSo Riley swam the current there!",
+            "[Verse 2]\nWe welcomed brothers from the sea\nWho knelt beside our altar rail\nAnd stitched in silk a golden harp\nOn emerald green against the gale!\nWith Patrick Dalton on the wall\nTwo hundred held our bridgehead gate\nAt Churubusco's convent yard\nWhere August cannon sealed their fate!",
+            "[Pre-Chorus]\nWhen damp reserves and cartridge crates\nLeft every smoking barrel bare\nThree times a white cloth climbed the pole\nThree times rough hands tore through the air!",
+            "[Chorus]\nRaise the green silk banner high above the cannon smoke!\n(¡San Patricio!)\nGolden harp and eagle stitched before the rampart broke!\nFrom Galway Bay to Churubusco, when every round ran dry\nTore the white flag down three times beneath a burning sky!\n¡Viva el Batallón de San Patricio en el cañón!\n(¡Tierra y libertad!)\n¡Vaya con Dios, hermanos de mi corazón!",
+            "[Verse 3]\nWe brought clean water to their cells\nIn San Ángel we knelt to pray\nWhile fifty hemp ropes kissed the beam\nAcross the valley bleak and grey\nFour hours standing on the carts\nToward Chapultepec's high tower wall\nBound hands reached out and cheered the green\nBefore the mule whips let them fall!",
+            "[Chorus]\nRaise the green silk banner high above the cannon smoke!\n(¡San Patricio!)\nGolden harp and eagle stitched before the rampart broke!\nFrom Galway Bay to Churubusco, when every round ran dry\nTore the white flag down three times beneath a burning sky!\n¡Viva el Batallón de San Patricio en el cañón!\n(¡Tierra y libertad!)\n¡Vaya con Dios, hermanos de mi corazón!",
+            "[Bridge]\nJohn Riley crossed before the war\nSo martial law forbade the tree\nFifty lashes tore his back\nTwice branded with a burning D!\nHe sleeps today in Veracruz\nInside the land he bled to spare\nWhile pipes and Mexican trumpets rise\nOn Clifden breeze and mountain air!",
+            "[Chorus]\nRaise the green silk banner high above the cannon smoke!\n(¡San Patricio!)\nGolden harp and eagle stitched before the rampart broke!\nFrom Galway Bay to Churubusco, when every round ran dry\nTore the white flag down three times beneath a burning sky!\n¡Viva el Batallón de San Patricio en el cañón!\n(¡Tierra y libertad!)\n¡Vaya con Dios, hermanos de mi corazón!",
+            "[Outro]\nVaya con Dios, on Mexican earth\n(¡San Patricio!)\nWe keep their green silk harp",
+            "[Spoken Outro]\nAugust twentieth, eighteen forty-seven. Churubusco, México.\nEvery September in Plaza San Jacinto, our trumpets and their pipes still play together for the two hundred brothers from across the sea who tore the white flag down."
+      ],
+      "copyright_notice": "© 2026 The Shady River Bard / Shady River Homestead LLC. All rights reserved."
 }
   ];
 
