@@ -221,56 +221,22 @@
         </div>
       </a>
 
-      <!-- Quick Jump Navigation -->
-      <nav class="hidden xl:flex items-center gap-4 text-xs font-mono" aria-label="Singles in the Vault">
-        <a href="#the-greenock-slate-and-the-gold-watch" class="text-clydemist-300 hover:text-retinal-400 transition-colors">
-          01. Greenock Slate
+      <!-- Clean Scalable Navigation & Direct Single Jump Picker -->
+      <nav class="hidden lg:flex items-center gap-4 text-xs font-mono" aria-label="Singles Vault Navigation">
+        <a href="#vault-hero" class="text-clydemist-300 hover:text-retinal-400 transition-colors">Directory</a>
+        <a href="#singles-feed" class="text-clydemist-300 hover:text-retinal-400 transition-colors">Full Chronicles</a>
+        <a href="../practice.html?album=singles" class="text-emerald-300 hover:text-emerald-200 transition-colors inline-flex items-center gap-1">
+          <i class="fa-solid fa-sliders text-[10px]" aria-hidden="true"></i>
+          <span>Practice Singles</span>
         </a>
-        <a href="#the-guns-of-loch-fyne" class="text-clydemist-300 hover:text-retinal-400 transition-colors">
-          02. Loch Fyne
-        </a>
-        <a href="#and-the-people-cry-out" class="text-clydemist-300 hover:text-retinal-400 transition-colors">
-          03. People Cry Out
-        </a>
-        <a href="#the-seven-men-of-glenmoriston" class="text-clydemist-300 hover:text-retinal-400 transition-colors">
-          04. Glenmoriston
-        </a>
-        <a href="#the-weavers-secret" class="text-clydemist-300 hover:text-retinal-400 transition-colors">
-          05. Weaver&rsquo;s Secret
-        </a>
-        <a href="#the-silver-of-skullyville" class="text-clydemist-300 hover:text-retinal-400 transition-colors">
-          06. Skullyville
-        </a>
-        <a href="#james-stewart-of-the-glens" class="text-clydemist-300 hover:text-retinal-400 transition-colors">
-          07. James Stewart
-        </a>
-        <a href="#graces-last-walk-at-kilmainham" class="text-clydemist-300 hover:text-retinal-400 transition-colors">
-          08. Grace at Kilmainham
-        </a>
-        <a href="#the-lintel-of-fearn-abbey" class="text-clydemist-300 hover:text-retinal-400 transition-colors">
-          09. Fearn Abbey
-        </a>
-        <a href="#the-beasts-of-holm" class="text-clydemist-300 hover:text-retinal-400 transition-colors">
-          10. Beasts of Holm
-        </a>
-        <a href="#the-cross-of-kilmuir" class="text-clydemist-300 hover:text-retinal-400 transition-colors">
-          11. Cross of Kilmuir
-        </a>
-        <a href="#the-razor-and-the-psalm" class="text-clydemist-300 hover:text-retinal-400 transition-colors">
-          12. Razor &amp; Psalm
-        </a>
-        <a href="#nine-men-on-the-hardangervidda" class="text-clydemist-300 hover:text-retinal-400 transition-colors">
-          13. Hardangervidda
-        </a>
-        <a href="#the-boatmen-of-baltimore" class="text-clydemist-300 hover:text-retinal-400 transition-colors">
-          14. Baltimore
-        </a>
-        <a href="#the-last-chord-of-kharkiv" class="text-clydemist-300 hover:text-retinal-400 transition-colors">
-          15. Kharkiv
-        </a>
-        <a href="#the-green-flag-of-san-patricio" class="text-amber-300 hover:text-retinal-300 font-bold transition-colors">
-          16. San Patricio &bull; NEW
-        </a>
+        <label for="header-single-jump" class="sr-only">Jump to a single on this page</label>
+        <select
+          id="header-single-jump"
+          onchange="if(this.value){ const t = document.getElementById(this.value); if(t) t.scrollIntoView({behavior:'smooth'}); this.value=''; }"
+          class="px-3 py-1.5 rounded-lg bg-clydeslate-900 border border-retinal-400/40 text-amber-200 font-mono text-xs focus:outline-none focus:ring-2 focus:ring-retinal-400 max-w-[230px]"
+        >
+          <option value="">Jump to Single (16)...</option>
+        </select>
       </nav>
 
       <!-- Right Action Utilities -->
@@ -430,7 +396,7 @@
       </div>
       <div class="flex flex-wrap items-center justify-center gap-5">
         <a href="../" class="hover:text-retinal-400 transition-colors">&larr; The Shady River</a>
-        <a href="../vault/" class="hover:text-retinal-400 transition-colors">27-Album Vault</a>
+        <a href="../vault/" class="hover:text-retinal-400 transition-colors">28-Album Vault</a>
         <button type="button" onclick="window.openA11yModal && window.openA11yModal()" class="hover:text-retinal-400 transition-colors flex items-center gap-1.5 text-clydemist-300">
           <i class="fa-solid fa-universal-access text-retinal-400" aria-hidden="true"></i>
           <span>Accessibility Statement</span>
@@ -1070,6 +1036,14 @@
         if (resetBtn) resetBtn.classList.add('hidden');
         renderSinglesFeed(allSingles);
       };
+
+      // Populate Header Quick-Jump Picker (newest first)
+      const headerJump = document.getElementById('header-single-jump');
+      if (headerJump) {
+        const sortedDesc = allSingles.slice().sort((a, b) => (b.number || 0) - (a.number || 0));
+        headerJump.innerHTML = `<option value="">Jump to Single (${allSingles.length})...</option>` +
+          sortedDesc.map(s => `<option value="${escapeHtml(s.slug)}">${escapeHtml(s.number_padded || String(s.number).padStart(2, '0'))}. ${escapeHtml(s.title)}</option>`).join('');
+      }
 
       renderDirectoryGrid();
       renderSinglesFeed(allSingles);

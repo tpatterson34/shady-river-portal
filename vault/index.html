@@ -256,8 +256,8 @@
     <!-- Atmospheric Ambient Glow -->
     <div class="absolute -top-24 left-1/2 -translate-x-1/2 w-[700px] max-w-[100vw] h-[350px] bg-brand-600/10 blur-[130px] pointer-events-none rounded-full"></div>
 
-    <div class="max-w-7xl mx-auto relative">
-      <div class="max-w-3xl">
+    <div class="max-w-7xl mx-auto relative space-y-6">
+      <div class="max-w-4xl">
         <div class="flex flex-col sm:flex-row items-start sm:items-center gap-4 mb-4">
           <div class="w-14 h-14 sm:w-20 sm:h-20 rounded-2xl bg-soil-850 border border-brand-500/40 p-2 shadow-xl flex items-center justify-center shrink-0">
             <img src="../assets/images/logo-mark.webp" alt="The Shady River Bard official logo" class="w-full h-full object-contain">
@@ -266,104 +266,107 @@
             <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-brand-950/80 border border-brand-800/50 text-brand-400 text-xs font-mono mb-2 sm:mb-3">
               <span class="text-brand-500">◈</span> ARCHIVE &amp; RESEARCH CATALOGUE
             </div>
-            <h1 class="text-3xl sm:text-5xl lg:text-6xl font-serif font-black tracking-tight text-stone-100 leading-tight mb-3 break-words">
+            <h1 class="text-3xl sm:text-5xl lg:text-6xl font-serif font-black tracking-tight text-stone-100 leading-tight mb-2 break-words">
               THE SHADY RIVER BARD
             </h1>
           </div>
         </div>
-        <p class="text-base sm:text-xl text-stone-300 font-light leading-relaxed mb-6 break-words">
-          Where the soil meets the signal. An interactive, data-driven discography chronicling 28 published concept albums—plus the unreleased laboratory vault.
+        <p class="text-base sm:text-xl text-stone-300 font-light leading-relaxed break-words">
+          Where the soil meets the signal. An interactive, data-driven discography chronicling <span id="hero-released-text">28</span> published concept albums, <span id="hero-singles-text">16</span> standalone historical singles, the unreleased incubator vault, and the 4-stem Practice Studio.
         </p>
-        
-        <!-- Live Quick Stats -->
-        <div class="grid grid-cols-2 sm:grid-cols-5 gap-2.5 sm:gap-3 pt-2 text-stone-300">
-          <div class="bg-soil-800/60 border border-white/5 rounded-xl p-3 sm:p-3.5">
-            <div class="text-xl sm:text-2xl font-serif font-bold text-brand-400" id="stat-released">28</div>
-            <div class="text-[11px] sm:text-xs text-stone-400 uppercase tracking-wider mt-0.5">Released Records</div>
-          </div>
-          <div class="bg-soil-800/60 border border-white/5 rounded-xl p-3 sm:p-3.5">
-            <div class="text-xl sm:text-2xl font-serif font-bold text-amber-400" id="stat-vault">19</div>
-            <div class="text-[11px] sm:text-xs text-stone-400 uppercase tracking-wider mt-0.5">Incubator Concepts</div>
-          </div>
-          <a href="../singles/" class="bg-soil-800/80 hover:bg-soil-700/90 border border-amber-500/40 hover:border-amber-400 rounded-xl p-3 sm:p-3.5 transition-all group">
-            <div class="text-xl sm:text-2xl font-serif font-bold text-amber-300 flex items-center justify-between">
-              <span>16</span>
-              <span class="text-xs font-mono text-amber-400 group-hover:translate-x-0.5 transition-transform">&rarr;</span>
-            </div>
-            <div class="text-[11px] sm:text-xs text-amber-200/90 uppercase tracking-wider mt-0.5 font-semibold">Singles Vault</div>
-          </a>
-          <div class="bg-soil-800/60 border border-white/5 rounded-xl p-3 sm:p-3.5">
-            <div class="text-xl sm:text-2xl font-serif font-bold text-emerald-400" id="stat-tracks">335+</div>
-            <div class="text-[11px] sm:text-xs text-stone-400 uppercase tracking-wider mt-0.5">Catalog Tracks</div>
-          </div>
-          <div class="bg-soil-800/60 border border-white/5 rounded-xl p-3 sm:p-3.5 col-span-2 sm:col-span-1">
-            <div class="text-xl sm:text-2xl font-serif font-bold text-sky-400">100%</div>
-            <div class="text-[11px] sm:text-xs text-stone-400 uppercase tracking-wider mt-0.5">Ad-Free Research</div>
-          </div>
-        </div>
+      </div>
 
-        <!-- Standalone Singles Vault Quick-Jump Banner -->
-        <div class="mt-4 p-3.5 sm:p-4 rounded-2xl bg-soil-850/90 border border-amber-500/35 shadow-lg flex flex-col lg:flex-row lg:items-center justify-between gap-3">
-          <div class="flex items-center gap-2.5">
-            <span class="px-2.5 py-1 rounded-lg bg-amber-500/20 border border-amber-500/40 text-amber-300 font-mono text-[11px] font-bold uppercase tracking-wider shrink-0">
+      <!-- Live Quick Stats (Full Width, Auto-Computed from JSON) -->
+      <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3 text-stone-300">
+        <button type="button" onclick="switchSection('released'); document.getElementById('main-content').scrollIntoView({behavior:'smooth'});" class="text-left bg-soil-800/70 hover:bg-soil-700/80 border border-white/10 hover:border-brand-400/50 rounded-xl p-3.5 sm:p-4 transition-all group">
+          <div class="text-2xl sm:text-3xl font-serif font-bold text-brand-400" id="stat-released">28</div>
+          <div class="text-[11px] sm:text-xs text-stone-300 uppercase tracking-wider mt-0.5 font-semibold">Released Albums</div>
+          <div class="text-[10px] font-mono text-stone-400 mt-0.5">Full Concept Records</div>
+        </button>
+        <button type="button" onclick="switchSection('vault'); document.getElementById('main-content').scrollIntoView({behavior:'smooth'});" class="text-left bg-soil-800/70 hover:bg-soil-700/80 border border-white/10 hover:border-amber-400/50 rounded-xl p-3.5 sm:p-4 transition-all group">
+          <div class="text-2xl sm:text-3xl font-serif font-bold text-amber-400" id="stat-vault">19</div>
+          <div class="text-[11px] sm:text-xs text-stone-300 uppercase tracking-wider mt-0.5 font-semibold">Incubator Concepts</div>
+          <div class="text-[10px] font-mono text-stone-400 mt-0.5">Studio Laboratory Vault</div>
+        </button>
+        <a href="../singles/" class="bg-soil-800/85 hover:bg-soil-700/90 border border-amber-500/45 hover:border-amber-400 rounded-xl p-3.5 sm:p-4 transition-all group">
+          <div class="text-2xl sm:text-3xl font-serif font-bold text-amber-300 flex items-center justify-between">
+            <span id="stat-singles">16</span>
+            <span class="text-sm font-mono text-amber-400 group-hover:translate-x-0.5 transition-transform">&rarr;</span>
+          </div>
+          <div class="text-[11px] sm:text-xs text-amber-200 uppercase tracking-wider mt-0.5 font-semibold">Singles Vault</div>
+          <div class="text-[10px] font-mono text-amber-300/75 mt-0.5">Historical Chronicles</div>
+        </a>
+        <div class="bg-soil-800/70 border border-white/10 rounded-xl p-3.5 sm:p-4">
+          <div class="text-2xl sm:text-3xl font-serif font-bold text-emerald-400" id="stat-tracks">663</div>
+          <div class="text-[11px] sm:text-xs text-stone-300 uppercase tracking-wider mt-0.5 font-semibold">Catalog Tracks</div>
+          <div class="text-[10px] font-mono text-stone-400 mt-0.5" id="stat-tracks-sub">403 Released &middot; 260 Vault</div>
+        </div>
+        <a href="../practice.html" class="bg-soil-800/85 hover:bg-soil-700/90 border border-sky-500/40 hover:border-sky-400 rounded-xl p-3.5 sm:p-4 transition-all group col-span-2 sm:col-span-1">
+          <div class="text-2xl sm:text-3xl font-serif font-bold text-sky-400 flex items-center justify-between">
+            <span id="stat-practice">290</span>
+            <span class="text-sm font-mono text-sky-400 group-hover:translate-x-0.5 transition-transform">&rarr;</span>
+          </div>
+          <div class="text-[11px] sm:text-xs text-sky-200 uppercase tracking-wider mt-0.5 font-semibold">Practice Studio</div>
+          <div class="text-[10px] font-mono text-sky-300/75 mt-0.5">4-Stem Tracks &middot; Ad-Free</div>
+        </a>
+      </div>
+
+      <!-- Standalone Singles Vault Quick-Jump Bar (Clean Full-Width Stacked Layout) -->
+      <div class="p-4 sm:p-5 rounded-2xl bg-soil-850/95 border border-amber-500/35 shadow-lg space-y-3.5">
+        <!-- Row 1: Title + Searchable Jump Selector + Actions -->
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-3">
+          <div class="flex flex-wrap items-center gap-2.5">
+            <span class="px-2.5 py-1 rounded-lg bg-amber-500/20 border border-amber-500/45 text-amber-300 font-mono text-[11px] font-bold uppercase tracking-wider shrink-0">
               Singles Vault
             </span>
             <span class="text-xs sm:text-sm text-stone-200 font-medium">
-              Standalone Historical &amp; Global Solidarity Chronicles:
+              Standalone Historical &amp; Global Solidarity Chronicles
             </span>
           </div>
-          <div class="flex flex-wrap items-center gap-1.5 text-xs font-mono">
-            <a href="../singles/the-green-flag-of-san-patricio/" class="px-2.5 py-1 rounded-lg bg-emerald-500 hover:bg-emerald-400 text-soil-900 font-bold transition-colors shadow-sm">
-              16. San Patricio &bull; NEW
+
+          <div class="flex flex-wrap items-center gap-2 shrink-0">
+            <label for="vault-singles-jump" class="sr-only">Jump directly to a standalone single chronicle</label>
+            <select
+              id="vault-singles-jump"
+              onchange="if(this.value) window.location.href = this.value;"
+              class="px-3 py-1.5 rounded-lg bg-soil-900 border border-white/15 hover:border-amber-400/60 text-stone-200 font-mono text-xs focus:outline-none focus:ring-2 focus:ring-amber-400 max-w-[230px]"
+            >
+              <option value="">Jump to Single (16)...</option>
+            </select>
+            <button
+              type="button"
+              id="btn-toggle-all-singles"
+              onclick="toggleVaultAllSingles()"
+              aria-expanded="false"
+              aria-controls="vault-singles-all-drawer"
+              class="px-3 py-1.5 rounded-lg bg-soil-800 hover:bg-soil-700 text-stone-200 border border-white/15 font-mono text-xs font-semibold transition-colors inline-flex items-center gap-1.5"
+            >
+              <span id="label-toggle-all-singles">Show All 16</span>
+              <span id="icon-toggle-all-singles" aria-hidden="true">&#9662;</span>
+            </button>
+            <a
+              href="../singles/"
+              id="vault-all-singles-link"
+              class="px-3.5 py-1.5 rounded-lg bg-amber-500 hover:bg-amber-400 text-soil-900 font-mono text-xs font-extrabold transition-colors shadow-sm"
+            >
+              Browse All 16 &rarr;
             </a>
-            <a href="../singles/the-last-chord-of-kharkiv/" class="px-2.5 py-1 rounded-lg bg-amber-500/20 hover:bg-amber-500 hover:text-soil-900 text-amber-300 border border-amber-400/50 font-bold transition-colors shadow-sm">
-              15. Kharkiv
-            </a>
-            <a href="../singles/the-boatmen-of-baltimore/" class="px-2.5 py-1 rounded-lg bg-soil-800 hover:bg-soil-700 text-amber-300 border border-amber-500/30 transition-colors">
-              14. Baltimore
-            </a>
-            <a href="../singles/nine-men-on-the-hardangervidda/" class="px-2.5 py-1 rounded-lg bg-soil-800 hover:bg-soil-700 text-amber-300 border border-amber-500/30 transition-colors">
-              13. Hardangervidda
-            </a>
-            <a href="../singles/the-razor-and-the-psalm/" class="px-2.5 py-1 rounded-lg bg-soil-800 hover:bg-soil-700 text-amber-300 border border-amber-500/30 transition-colors">
-              12. Razor &amp; Psalm
-            </a>
-            <a href="../singles/the-cross-of-kilmuir/" class="px-2.5 py-1 rounded-lg bg-soil-800 hover:bg-soil-700 text-amber-300 border border-amber-500/30 transition-colors">
-              11. Cross of Kilmuir
-            </a>
-            <a href="../singles/the-beasts-of-holm/" class="px-2.5 py-1 rounded-lg bg-soil-800 hover:bg-soil-700 text-amber-300 border border-amber-500/30 transition-colors">
-              10. Beasts of Holm
-            </a>
-            <a href="../singles/the-lintel-of-fearn-abbey/" class="px-2.5 py-1 rounded-lg bg-soil-800 hover:bg-soil-700 text-amber-300 border border-amber-500/30 transition-colors">
-              09. Fearn Abbey
-            </a>
-            <a href="../singles/graces-last-walk-at-kilmainham/" class="px-2.5 py-1 rounded-lg bg-soil-800 hover:bg-soil-700 text-amber-300 border border-amber-500/30 transition-colors">
-              08. Grace at Kilmainham
-            </a>
-            <a href="../singles/james-stewart-of-the-glens/" class="px-2.5 py-1 rounded-lg bg-soil-800 hover:bg-soil-700 text-amber-300 border border-amber-500/30 transition-colors">
-              07. James Stewart
-            </a>
-            <a href="../singles/the-silver-of-skullyville/" class="px-2.5 py-1 rounded-lg bg-soil-800 hover:bg-soil-700 text-amber-300 border border-amber-500/30 transition-colors">
-              06. Silver of Skullyville
-            </a>
-            <a href="../singles/the-weavers-secret/" class="px-2.5 py-1 rounded-lg bg-soil-800 hover:bg-soil-700 text-amber-300 border border-amber-500/30 transition-colors">
-              05. Weaver&rsquo;s Secret
-            </a>
-            <a href="../singles/the-seven-men-of-glenmoriston/" class="px-2.5 py-1 rounded-lg bg-soil-800 hover:bg-soil-700 text-amber-300 border border-amber-500/30 transition-colors">
-              04. Seven Men of Glenmoriston
-            </a>
-            <a href="../singles/and-the-people-cry-out/" class="px-2.5 py-1 rounded-lg bg-soil-800 hover:bg-soil-700 text-stone-200 border border-white/10 transition-colors">
-              03. And the People Cry Out
-            </a>
-            <a href="../singles/the-guns-of-loch-fyne/" class="px-2.5 py-1 rounded-lg bg-soil-800 hover:bg-soil-700 text-stone-200 border border-white/10 transition-colors">
-              02. The Guns of Loch Fyne
-            </a>
-            <a href="../singles/the-greenock-slate-and-the-gold-watch/" class="px-2.5 py-1 rounded-lg bg-soil-800 hover:bg-soil-700 text-stone-200 border border-white/10 transition-colors">
-              01. Greenock Slate
-            </a>
-            <a href="../singles/" class="px-2.5 py-1 rounded-lg bg-soil-900 hover:bg-soil-800 text-amber-400 border border-amber-500/40 font-bold transition-colors">
-              All Singles (16) &rarr;
-            </a>
+          </div>
+        </div>
+
+        <!-- Row 2: 4 Newest Releases Spotlight (Auto-Populated) -->
+        <div class="flex flex-wrap items-center gap-2 pt-1 border-t border-white/10" id="vault-singles-featured">
+          <span class="text-[10px] font-mono uppercase tracking-wider text-stone-400 mr-1">Latest:</span>
+          <a href="../singles/the-green-flag-of-san-patricio/" class="px-3 py-1.5 rounded-lg bg-emerald-500/20 hover:bg-emerald-500 text-emerald-200 hover:text-soil-900 border border-emerald-400/50 font-mono text-xs font-bold transition-colors">16. San Patricio &bull; NEW</a>
+          <a href="../singles/the-last-chord-of-kharkiv/" class="px-3 py-1.5 rounded-lg bg-amber-500/15 hover:bg-amber-500 text-amber-200 hover:text-soil-900 border border-amber-400/40 font-mono text-xs font-semibold transition-colors">15. Kharkiv</a>
+          <a href="../singles/the-boatmen-of-baltimore/" class="px-3 py-1.5 rounded-lg bg-soil-800 hover:bg-soil-700 text-stone-200 border border-white/15 font-mono text-xs transition-colors">14. Baltimore</a>
+          <a href="../singles/nine-men-on-the-hardangervidda/" class="px-3 py-1.5 rounded-lg bg-soil-800 hover:bg-soil-700 text-stone-200 border border-white/15 font-mono text-xs transition-colors">13. Hardangervidda</a>
+        </div>
+
+        <!-- Optional Expandable Clean Grid of All Singles -->
+        <div id="vault-singles-all-drawer" class="hidden pt-3 border-t border-white/10">
+          <div id="vault-singles-all-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-2 font-mono text-xs">
+            <!-- Auto-populated from singles-data.js -->
           </div>
         </div>
       </div>
@@ -807,6 +810,9 @@
     </div>
   </footer>
 
+  <!-- SINGLES DATA FOR LIVE METRICS & QUICK-JUMP -->
+  <script src="../singles/data/singles-data.js?v=20261220_16"></script>
+
   <!-- SCRIPT LOGIC -->
   <script>
     let catalog = { released: [], vault: [] };
@@ -1094,10 +1100,12 @@
         }
 
         // Dynamically load any extra practice packages if available
+        let livePracticeCount = Object.keys(PRACTICE_PACKAGES_BY_SLUG).length;
         try {
           const pRes = await fetch('../data/practice-packages.json?v=20261220_S16');
           if (pRes.ok) {
             const pData = await pRes.json();
+            livePracticeCount = pData.length;
             pData.forEach(p => {
               PRACTICE_PACKAGES_BY_SLUG[p.id] = {
                 slug: p.id,
@@ -1110,18 +1118,39 @@
         } catch (pErr) {
           // Pre-bundled package map remains fully functional
         }
-        
+
+        // Populate live Singles Vault quick-jump & metrics from singles-data.js
+        const singlesList = (window.SINGLES_DATA && Array.isArray(window.SINGLES_DATA.singles))
+          ? window.SINGLES_DATA.singles.slice().sort((a, b) => (b.number || 0) - (a.number || 0))
+          : [];
+        const singlesCount = singlesList.length || 16;
+
         // Update live stats
         document.getElementById('stat-released').innerText = catalog.released.length;
         document.getElementById('stat-vault').innerText = catalog.vault.length;
-        
+        const statSinglesEl = document.getElementById('stat-singles');
+        if (statSinglesEl) statSinglesEl.innerText = singlesCount;
+        const statPracticeEl = document.getElementById('stat-practice');
+        if (statPracticeEl) statPracticeEl.innerText = livePracticeCount;
+        const heroRelEl = document.getElementById('hero-released-text');
+        if (heroRelEl) heroRelEl.innerText = catalog.released.length;
+        const heroSingEl = document.getElementById('hero-singles-text');
+        if (heroSingEl) heroSingEl.innerText = singlesCount;
+
         const badgeRel = document.getElementById('badge-released-count');
         const badgeVlt = document.getElementById('badge-vault-count');
         if (badgeRel) badgeRel.innerText = catalog.released.length;
         if (badgeVlt) badgeVlt.innerText = catalog.vault.length;
-        
-        let totalTracks = catalog.released.reduce((acc, alb) => acc + (alb.track_count || 0), 0);
-        document.getElementById('stat-tracks').innerText = totalTracks + '+';
+
+        const releasedTracks = catalog.released.reduce((acc, alb) => acc + (alb.track_count || 0), 0);
+        const vaultTracks = catalog.vault.reduce((acc, alb) => acc + (alb.track_count || 0), 0);
+        const publishedTotal = releasedTracks + singlesCount;
+        const grandTotalTracks = publishedTotal + vaultTracks;
+        document.getElementById('stat-tracks').innerText = grandTotalTracks;
+        const subEl = document.getElementById('stat-tracks-sub');
+        if (subEl) subEl.innerText = `${publishedTotal} Released \u00B7 ${vaultTracks} Vault`;
+
+        populateVaultSinglesBar(singlesList);
 
         buildGenreFilters();
         buildThemeTags();
@@ -1129,6 +1158,78 @@
         checkUrlHash();
       } catch (err) {
         console.error("Failed loading albums.json:", err);
+      }
+    }
+
+    function populateVaultSinglesBar(singlesDesc) {
+      if (!singlesDesc || !singlesDesc.length) return;
+      const count = singlesDesc.length;
+      const jumpSel = document.getElementById('vault-singles-jump');
+      const featEl = document.getElementById('vault-singles-featured');
+      const gridEl = document.getElementById('vault-singles-all-grid');
+      const lblToggle = document.getElementById('label-toggle-all-singles');
+      const allLink = document.getElementById('vault-all-singles-link');
+
+      if (lblToggle) lblToggle.textContent = `Show All ${count}`;
+      if (allLink) allLink.innerHTML = `Browse All ${count} &rarr;`;
+
+      if (jumpSel) {
+        jumpSel.innerHTML = `<option value="">Jump to Single (${count})...</option>` +
+          singlesDesc.map(s => {
+            const num = s.number_padded || String(s.number).padStart(2, '0');
+            const href = '../singles/' + (s.relative_url || (s.slug + '/'));
+            return `<option value="${href}">${num}. ${s.title}</option>`;
+          }).join('');
+      }
+
+      if (featEl) {
+        const latest4 = singlesDesc.slice(0, 4);
+        featEl.innerHTML = `<span class="text-[10px] font-mono uppercase tracking-wider text-stone-400 mr-1">Latest:</span>` +
+          latest4.map((s, idx) => {
+            const num = s.number_padded || String(s.number).padStart(2, '0');
+            const href = '../singles/' + (s.relative_url || (s.slug + '/'));
+            const cls = idx === 0
+              ? 'px-3 py-1.5 rounded-lg bg-emerald-500/20 hover:bg-emerald-500 text-emerald-200 hover:text-soil-900 border border-emerald-400/50 font-mono text-xs font-bold transition-colors'
+              : idx === 1
+                ? 'px-3 py-1.5 rounded-lg bg-amber-500/15 hover:bg-amber-500 text-amber-200 hover:text-soil-900 border border-amber-400/40 font-mono text-xs font-semibold transition-colors'
+                : 'px-3 py-1.5 rounded-lg bg-soil-800 hover:bg-soil-700 text-stone-200 border border-white/15 font-mono text-xs transition-colors';
+            const badge = idx === 0 ? ' &bull; NEW' : '';
+            return `<a href="${href}" class="${cls}">${num}. ${s.title}${badge}</a>`;
+          }).join('');
+      }
+
+      if (gridEl) {
+        gridEl.innerHTML = singlesDesc.map((s, idx) => {
+          const num = s.number_padded || String(s.number).padStart(2, '0');
+          const href = '../singles/' + (s.relative_url || (s.slug + '/'));
+          const hasPractice = Boolean(s.practice_url);
+          return `
+            <a href="${href}" class="flex items-center justify-between gap-2 px-3 py-2 rounded-xl bg-soil-800/80 hover:bg-soil-700 border ${idx === 0 ? 'border-emerald-400/45 text-emerald-200' : 'border-white/10 hover:border-amber-400/50 text-stone-200'} transition-colors">
+              <span class="truncate"><strong class="text-amber-300">${num}.</strong> ${s.title}</span>
+              ${hasPractice ? '<span class="shrink-0 text-[9px] px-1.5 py-0.5 rounded bg-emerald-950 text-emerald-300 border border-emerald-500/40">4-Stem</span>' : '<span class="shrink-0 text-stone-500">&rarr;</span>'}
+            </a>`;
+        }).join('');
+      }
+    }
+
+    function toggleVaultAllSingles() {
+      const drawer = document.getElementById('vault-singles-all-drawer');
+      const btn = document.getElementById('btn-toggle-all-singles');
+      const lbl = document.getElementById('label-toggle-all-singles');
+      const icon = document.getElementById('icon-toggle-all-singles');
+      if (!drawer || !btn) return;
+      const isHidden = drawer.classList.contains('hidden');
+      const count = (window.SINGLES_DATA && window.SINGLES_DATA.singles && window.SINGLES_DATA.singles.length) || 16;
+      if (isHidden) {
+        drawer.classList.remove('hidden');
+        btn.setAttribute('aria-expanded', 'true');
+        if (lbl) lbl.textContent = `Hide All ${count}`;
+        if (icon) icon.innerHTML = '&#9652;';
+      } else {
+        drawer.classList.add('hidden');
+        btn.setAttribute('aria-expanded', 'false');
+        if (lbl) lbl.textContent = `Show All ${count}`;
+        if (icon) icon.innerHTML = '&#9662;';
       }
     }
 
