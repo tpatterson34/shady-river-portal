@@ -3077,6 +3077,159 @@
             "[Spoken Outro]\nFifteen years before a ransom ship ever reached Algiers.\nOut of one hundred and seven taken from their beds, only two women ever saw home again.\nThey wrapped their oars in canvas so the cove would never wake.\nAnd West Cork still listens to the tide."
       ],
       "copyright_notice": "© 2026 The Shady River Bard / Shady River Homestead LLC. All rights reserved."
+},
+
+    // =========================================================================
+    // SINGLE 15: THE LAST CHORD OF KHARKIV (THREE HUNDRED KOBZARS IN THE SNOW)
+    // Permalink: https://theshadyriverbard.com/singles/the-last-chord-of-kharkiv/
+    // =========================================================================
+    {
+      "id": "the-last-chord-of-kharkiv",
+      "slug": "the-last-chord-of-kharkiv",
+      "permalink": "https://theshadyriverbard.com/singles/the-last-chord-of-kharkiv/",
+      "relative_url": "the-last-chord-of-kharkiv/",
+      "number": 15,
+      "number_padded": "15",
+      "badge": "STANDALONE SINGLE 15 // INTERNATIONAL HISTORICAL CHRONICLE",
+      "card_badge": "Single #15 • Coming Soon",
+      "key_tempo_badge": "Key of E Minor // 72 BPM Defiant Ukrainian-Rooted Folk-Rock Ballad",
+      "key": "Em",
+      "bpm": 72,
+      "duration": "06:38",
+      "release_year": 2026,
+      "release_date_display": "Coming Soon",
+      "release_status": "Official Music Video Coming Soon • 4-Stem Practice Live",
+      "hasHistoryBook": true,
+      "historyBookTitle": "The Last Chord of Kharkiv (Three Hundred Kobzars in the Snow) Interactive Historical Chronicle (1934 & 1997)",
+      "practice_url": "../practice.html?album=singles&song=the-last-chord-of-kharkiv",
+      "title": "The Last Chord of Kharkiv",
+      "title_accent_split": [
+            "The Last Chord of",
+            "Kharkiv"
+      ],
+      "subtitle": "Three Hundred Kobzars in the Snow — December 1934, Kharkiv to Cossack Lopan, Ukraine",
+      "location": "Kharkiv • Cossack Lopan (Kozacha Lopan) • Taras Shevchenko City Garden, Ukraine",
+      "genre": "Defiant Ukrainian-Rooted Historical Folk-Rock Ballad (60-String Bandura, Wheel-Lira, Cello & Classic Rock)",
+      "thesis": "When an empire wants to steal a country's land, it sends soldiers. When it wants to steal a country's memory, it invites three hundred blind village bards to a winter concert hall and puts them on a midnight train into the pines. Yet carved in Kharkiv's granite block, a broken bronze bandura stands—and sixty living strings still wake up in free hands.",
+      "thesis_attribution": "— Historical Thesis • December 1934 Kharkiv & Cossack Lopan • Oct 14, 1997 Shevchenko Garden Memorial",
+      "dedication": "Dedicated from one bard to three hundred silenced blind Ukrainian Kobzars and Lirnyks, to master bandurist Hnat Khotkevych (1877–1938), to ethnologist Kostiantyn Cheremsky, and to the creators of Kharkiv's 1997 Repressed Kobzars Monument.",
+      "telemetry": [
+            {
+                  "label": "Lineage & Memory",
+                  "value": "16th C. – 1934 – 1997",
+                  "color_cls": "text-amber-400"
+            },
+            {
+                  "label": "Silenced in the Snow",
+                  "value": "200–300 Blind Bards",
+                  "color_cls": "text-rose-400"
+            },
+            {
+                  "label": "Fretless Bandura",
+                  "value": "60-String Cherry & Willow",
+                  "color_cls": "text-retinal-400"
+            },
+            {
+                  "label": "Shevchenko Garden",
+                  "value": "Oct 14, 1997 Memorial",
+                  "color_cls": "text-emerald-400"
+            }
+      ],
+      "hero_art_caption_label": "December 1934 • Pine Ravine Outside Cossack Lopan",
+      "hero_art_caption_title": "Blind Master Kobzar Ostap Cradles His Fretless 60-String Cherry-Wood Bandura Beside Burning Embers & Carpathian Shepherd Sich",
+      "media": {
+            "youtubeVideoUrl": "",
+            "comingSoonBadge": "Coming Soon",
+            "comingSoonLabel": "Official 24fps Cinema Music Video Coming Soon",
+            "spotifyUrl": "[INSERT_SPOTIFY_URL_OR_LEAVE_PENDING]",
+            "appleMusicUrl": "[INSERT_APPLE_MUSIC_URL_OR_LEAVE_PENDING]",
+            "amazonMusicUrl": "[INSERT_AMAZON_MUSIC_URL_OR_LEAVE_PENDING]"
+      },
+      "art_banner": "assets/art/the-last-chord-of-kharkiv-banner.webp",
+      "art_square": "assets/art/the-last-chord-of-kharkiv-cover.webp",
+      "art_alt": "In a snow-drifted December 1934 Ukrainian pine ravine, blind master Kobzar Ostap cradles his fretless 60-string cherry-wood bandura beside burning shattered instruments and Carpathian Shepherd witness dog Sich.",
+      "pillar_badges": [
+            "4-Stem Practice Live",
+            "International Singles Vol. 1",
+            "60-String Fretless Bandura",
+            "Kharkiv & Cossack Lopan 1934",
+            "1997 Shevchenko Garden Memorial"
+      ],
+      "tags": [
+            "LastChordOfKharkiv",
+            "ExecutedKobzars1934",
+            "UkrainianBandura",
+            "CossackLopan",
+            "HnatKhotkevych",
+            "RepressedKobzarsMonument",
+            "UkrainianHistory",
+            "WheelLira",
+            "InternationalSingles"
+      ],
+      "quote": "You can burn the cherry wood! (Sparks against the pines)\nYou can bury sixty strings beneath the snow!\nThree hundred blind Kobzars on the Cossack Lopan line\nSinging truths the tyrant tried to overthrow!\nBreak the willow soundboard, strike the final blow! (Strike the final chord)\nStill the song has no eyes, and it knows where to go!",
+      "bards_story": [
+            "For four hundred years, Ukraine's living historical memory walked the country roads in the hands of the Kobzars and Lirnyks—blind wandering village bards in heavy sheepskin coats (kozhukhy) who played hand-carved sixty-string willow and cherry-wood banduras, singing epic dumy of Cossack freedom that no imperial censor could rewrite.",
+            "In the winter of 1934, amid the devastation of the Holodomor famine, Soviet authorities lured nearly three hundred blind Kobzars to Kharkiv under the false promise of an 'All-Ukrainian Ethnographic Congress of Folk Singers.' Loaded onto unheated midnight boxcars and hauled north into a frozen pine ravine outside Cossack Lopan (Kozacha Lopan), the blind elders had their wooden instruments smashed and burned in the snow before being executed among the pines.",
+            "Though secret police destroyed the paper records—and executed master Kharkiv bandurist Hnat Khotkevych on October 8, 1938—citizens unveiled the Monument to the Repressed Kobzars, Bandurists, and Lyre Players (Пам'ятний знак репресованим кобзарям, бандуристам, лірникам) in Kharkiv's Taras Shevchenko City Garden on October 14, 1997 (Feast of Pokrova, honoring both the 120th anniversary of Khotkevych's birth and the 95th anniversary of his 1902 Congress concert). Created by sculptors Valerii Bondar (Valery Bondar), Vasyl Semeniuk (Vasily Semenyuk), and Oleksa Shaulis (Alexey Shaulis) with architect Oleksii Morus (Alexei Morus) and inscribed 'Пам'яті репресованих кобзарів' ('In memory of repressed kobzars'), its scarred granite monolith pierced by a mutilated bronze bandura stands beside the Kharkiv Opera House (KhNATOB) today—and the strings they tried to bury still ring across the world."
+      ],
+      "musical_direction": {
+            "summary": "Defiant Ukrainian-Rooted Historical Folk-Rock Ballad in E Minor at 72 BPM (06:38).",
+            "details": "Opens with a calm Ukrainian-accented baritone spoken cold open over crystalline 60-string plucked bandura, bowed Slavic cello, and cranked walnut wheel-lira, building through driving acoustic rock drums, warm overdriven electric guitar, and roaring male Cossack guild choir harmonies before decaying to a lone E minor bandura chord."
+      },
+      "pillars_section": {
+            "badge": "Interactive Framework I // 3-Pillar Historical Matrix",
+            "title": "The Walking Guild, The Midnight Train & The Pierced Granite",
+            "intro": "Every verse of 'The Last Chord of Kharkiv' honors four centuries of Ukrainian kobzardom, the burned NKVD ledgers and execution of Hnat Khotkevych (1938), and Kharkiv's Oct 14, 1997 Repressed Kobzars Monument."
+      },
+      "pillars": [
+            {
+                  "number": "I",
+                  "code": "PILLAR I // THE WALKING MEMORY (16TH C. – 1933)",
+                  "title": "Sixty Strings Carved From Single-Block Willow & Cherry Wood",
+                  "stat_highlight": "60 Strings",
+                  "stat_sub": "Blind Kobzars & Lirnyks • Tsekhi Brotherhoods • Holodomor Instrument Decrees",
+                  "icon": "fa-solid fa-music",
+                  "summary": "Blind village bards in patched sheepskin kozhukhy walked country roads led by young povodyri guides, playing fretless banduras and walnut wheel-liras to sing epic dumy of Cossack freedom.",
+                  "analysis": "Unable to read party newspapers during the 1932–1933 Holodomor famine, independent Kobzars sang unvarnished grief—leading Soviet authorities to outlaw itinerant singing and order folk banduras registered like firearms.",
+                  "lyric_echo": "They could not read the censor's page or printed lies the party spun / Their history lived in willow wood and sixty strings beneath the thumb"
+            },
+            {
+                  "number": "II",
+                  "code": "PILLAR II // KHARKIV TO COSSACK LOPAN (DEC 1934)",
+                  "title": "The Ethnographic Congress Trap & Cherry Wood Burning in Snow",
+                  "stat_highlight": "200–300 Bards",
+                  "stat_sub": "Midnight Freight Boxcars • Cossack Lopan Pine Ravine • No Blindfolds Needed",
+                  "icon": "fa-solid fa-fire",
+                  "summary": "Summoned to Kharkiv under the false promise of an 'All-Ukrainian Ethnographic Congress of Folk Singers,' hundreds of blind elders tuned their strings row on row before midnight boxcar bolts slammed shut.",
+                  "analysis": "Hauled north into frozen winter pines near Cossack Lopan (Kozacha Lopan), their carved instruments were smashed and burned in the snow while blind elders raised a defiant Cossack chant before the rifles.",
+                  "lyric_echo": "You can burn the cherry wood! You can bury sixty strings beneath the snow! / Still the song has no eyes, and it knows where to go!"
+            },
+            {
+                  "number": "III",
+                  "code": "PILLAR III // BURNED LEDGERS & 1997 KHARKIV MEMORIAL",
+                  "title": "Hnat Khotkevych (1938) & The Shevchenko Garden Granite Block",
+                  "stat_highlight": "Oct 14, 1997",
+                  "stat_sub": "Bondar, Semeniuk, Shaulis & Morus • Beside KhNATOB • 'In Memory of Repressed Kobzars'",
+                  "icon": "fa-solid fa-landmark",
+                  "summary": "Secret police purged the paper rolls and executed Kharkiv's master bandurist Hnat Khotkevych on Oct 8, 1938—yet Kostiantyn Cheremsky (Return of the Tradition, 1999) and Ukrainian luthiers revived the guild.",
+                  "analysis": "Unveiled on Pokrova (Oct 14, 1997) in Taras Shevchenko City Garden beside KhNATOB by sculptors Valerii Bondar, Vasyl Semeniuk, and Oleksa Shaulis with architect Oleksii Morus, the scarred granite block pierced by a bronze bandura honors repressed kobzars forever.",
+                  "lyric_echo": "Yet carved in Kharkiv's granite block a broken bronze bandura stands! / And sixty living strings wake up inside a free musician's hands!"
+            }
+      ],
+      "clean_lyrics_stanzas": [
+            "[Spoken Intro]\nDecember, nineteen thirty-four. Kharkiv, Ukraine.\nWhen an empire wants to steal a country's land, it sends soldiers.\nWhen it wants to steal a country's memory, it invites three hundred blind village bards to a winter concert hall... and puts them on a midnight train into the pines.",
+            "[Verse 1]\nIn sheepskin coats along the frost\nA guide boy's hand upon their sleeve\nThey walked through starving village squares\nWhere empty granaries would grieve\nThey could not read the censor's page\nOr printed lies the party spun\nTheir history lived in willow wood\nAnd sixty strings beneath the thumb",
+            "[Verse 2]\nA stamped decree from Kharkiv came\nTo call the ancient guild inside\nA congress hall of warmth and bread\nTo sing the songs that never died\nThree hundred blind elders tuned by ear\nAnd stood together row on row\nTill iron boxcar bolts slammed shut\nAcross the midnight tracks of snow!",
+            "[Pre-Chorus]\nOut past the dark rail siding lights\nWhere Cossack Lopan's ravines freeze\nThey tore the carved wood from their arms\nAnd smashed the soundboards on their knees!",
+            "[Chorus]\nYou can burn the cherry wood!\n(Sparks against the pines)\nYou can bury sixty strings beneath the snow!\nThree hundred blind Kobzars on the Cossack Lopan line\nSinging truths the tyrant tried to overthrow!\nBreak the willow soundboard, strike the final blow!\n(Strike the final chord)\nStill the song has no eyes, and it knows where to go!",
+            "[Verse 3]\nNo blindfold needs to bind a man\nWho walks in darkness all his years\nWho knows the road by winter wind\nAnd hears the trembling rifle gears\nBefore the captain barked the word\nBeside that blazing wooden pyre\nOne elder raised a Cossack chant\nAnd three hundred answered through the fire!",
+            "[Chorus]\nYou can burn the cherry wood!\n(Sparks against the pines)\nYou can bury sixty strings beneath the snow!\nThree hundred blind Kobzars on the Cossack Lopan line\nSinging truths the tyrant tried to overthrow!\nBreak the willow soundboard, strike the final blow!\n(Strike the final chord)\nStill the song has no eyes, and it knows where to go!",
+            "[Bridge]\nThey burned the paper files that night\nSo not a single roll remained!\nFour winters on in thirty-eight\nThey shot Khotkevych in the rain!\nYet carved in Kharkiv's granite block\nA broken bronze bandura stands!\nAnd sixty living strings wake up\nInside a free musician's hands!",
+            "[Chorus]\nYou can burn the cherry wood!\n(Sparks against the pines)\nYou can bury sixty strings beneath the snow!\nThree hundred blind Kobzars on the Cossack Lopan line\nSinging truths the tyrant tried to overthrow!\nBreak the willow soundboard, strike the final blow!\n(Strike the final chord)\nStill the song has no eyes, and it knows where to go!",
+            "[Outro]\nThree hundred voices in the pines\nStill ringing through the cold",
+            "[Spoken Outro]\nThe secret police burned the files so no official roll of names would ever be found.\nToday in Kharkiv stands a block of scarred granite pierced by a broken bronze bandura... for three hundred blind bards who could not see the rifles, and refused to change the song."
+      ],
+      "copyright_notice": "© 2026 The Shady River Bard / Shady River Homestead LLC. All rights reserved."
 }
   ];
 
