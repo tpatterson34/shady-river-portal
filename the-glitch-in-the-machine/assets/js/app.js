@@ -1,5 +1,5 @@
 /**
- * The Glitch in the Machine — Album XX
+ * The Glitch in the Machine — Album #29
  * Interactive Audio Engine, Track Deck, Curated Exhibits & Accessibility Suite
  * The Shady River Bard
  */
@@ -61,6 +61,9 @@
       deckSummary: document.getElementById('deck-summary'),
       deckLyrics: document.getElementById('deck-lyrics'),
       deckPracticeBtn: document.getElementById('deck-practice-btn'),
+      deckSpotifyBtn: document.getElementById('deck-spotify-btn'),
+      deckAppleBtn: document.getElementById('deck-apple-btn'),
+      deckYtmBtn: document.getElementById('deck-ytm-btn'),
       copyLyricsBtn: document.getElementById('copy-lyrics-btn'),
       toast: document.getElementById('toast-msg'),
 
@@ -263,6 +266,18 @@
       el.deckPracticeBtn.title = `Practice "${track.title}" with 4 isolated stems, synced chords & lyrics`;
       el.deckPracticeBtn.setAttribute('aria-label', `Practice ${track.title} in 4-Stem Practice Studio`);
     }
+    if (el.deckSpotifyBtn && track.spotify_url) {
+      el.deckSpotifyBtn.href = track.spotify_url;
+      el.deckSpotifyBtn.title = `Stream "${track.title}" on Spotify`;
+    }
+    if (el.deckAppleBtn && track.apple_music_url) {
+      el.deckAppleBtn.href = track.apple_music_url;
+      el.deckAppleBtn.title = `Stream "${track.title}" on Apple Music`;
+    }
+    if (el.deckYtmBtn && track.youtube_music_url) {
+      el.deckYtmBtn.href = track.youtube_music_url;
+      el.deckYtmBtn.title = `Stream "${track.title}" on YouTube Music`;
+    }
 
     if (el.deckLyrics) {
       // Format lyrics: preserve stanza breaks
@@ -321,7 +336,10 @@
             </p>
           </div>
         </div>
-        <div class="flex items-center gap-2 pl-3 font-mono text-xs text-slate-400 group-hover:text-slate-200 shrink-0">
+        <div class="flex items-center gap-1.5 pl-2 font-mono text-xs text-slate-400 group-hover:text-slate-200 shrink-0">
+          ${track.spotify_url ? `<a href="${track.spotify_url}" onclick="event.stopPropagation();" target="_blank" rel="noopener noreferrer" class="hidden sm:inline-flex px-1.5 py-1 rounded-md bg-[#1DB954]/10 hover:bg-[#1DB954] border border-[#1DB954]/35 text-[#1ed760] hover:text-black text-[10px] font-bold transition-colors" title="Stream ${track.title} on Spotify">SP</a>` : ''}
+          ${track.apple_music_url ? `<a href="${track.apple_music_url}" onclick="event.stopPropagation();" target="_blank" rel="noopener noreferrer" class="hidden sm:inline-flex px-1.5 py-1 rounded-md bg-[#fa243c]/10 hover:bg-[#fa243c] border border-[#fa243c]/35 text-[#ff6b7d] hover:text-white text-[10px] font-bold transition-colors" title="Stream ${track.title} on Apple Music">AM</a>` : ''}
+          ${track.youtube_music_url ? `<a href="${track.youtube_music_url}" onclick="event.stopPropagation();" target="_blank" rel="noopener noreferrer" class="hidden sm:inline-flex px-1.5 py-1 rounded-md bg-red-600/10 hover:bg-red-600 border border-red-500/35 text-red-300 hover:text-white text-[10px] font-bold transition-colors" title="Stream ${track.title} on YouTube Music">YT</a>` : ''}
           <a href="../practice.html?album=the-glitch-in-the-machine&song=${encodeURIComponent(track.id)}" onclick="event.stopPropagation();" target="_blank" rel="noopener noreferrer" class="px-2 py-1 rounded-md bg-emerald-950/80 hover:bg-emerald-900/90 border border-emerald-500/40 text-emerald-400 hover:text-emerald-200 text-[10px] font-bold transition-colors flex items-center gap-1" title="Practice ${track.title} with 4 stems &amp; chords">
             <span>Practice</span>
           </a>
@@ -386,7 +404,7 @@
       const track = albumData.tracks[currentTrackIndex];
       if (!track || !track.clean_lyrics) return;
 
-      const header = `${track.title.toUpperCase()}\nThe Shady River Bard — The Glitch in the Machine (Album XX)\n\n`;
+      const header = `${track.title.toUpperCase()}\nThe Shady River Bard — The Glitch in the Machine (Album #29)\n\n`;
       navigator.clipboard.writeText(header + track.clean_lyrics).then(() => {
         showToast('Pure Literary Lyrics Copied to Clipboard');
       }).catch(() => {

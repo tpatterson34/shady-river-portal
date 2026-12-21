@@ -10,7 +10,7 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://tpatterson34.github.io/the-shady-river-bard/">
   <meta property="og:title" content="The Shady River Bard — Discography & Incubator Vault">
-  <meta property="og:description" content="Explore 28 released concept albums with full liner notes and 20 unreleased workshop projects. Vote on what we record next.">
+  <meta property="og:description" content="Explore 29 released concept albums with full liner notes, 16 standalone singles, and 18 unreleased incubator projects. Vote on what we record next.">
   <meta property="og:image" content="https://tpatterson34.github.io/the-shady-river-bard/assets/covers/album-01.jpg">
   <meta name="twitter:card" content="summary_large_image">
   
@@ -19,7 +19,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
   <script src="https://cdn.tailwindcss.com"></script>
-  <script src="data/albums-data.js?v=20261214a"></script>
+  <script src="data/albums-data.js?v=20261221_29"></script>
   <script>
     tailwind.config = {
       darkMode: 'class',
@@ -164,7 +164,7 @@
       <div class="flex flex-wrap items-center justify-center sm:justify-start gap-1.5 sm:gap-2 mx-auto sm:mx-0">
         <span class="inline-block w-2 h-2 rounded-full bg-emerald-400 animate-pulse shrink-0" aria-hidden="true"></span>
         <span class="text-stone-300">The Shady River Homestead:</span>
-        <span class="text-stone-100 font-medium">One human heart. One digital muse. 28 released records.</span>
+        <span class="text-stone-100 font-medium">One human heart. One digital muse. 29 released records.</span>
       </div>
       <div class="flex flex-wrap items-center justify-center sm:justify-end gap-x-2.5 gap-y-1.5 mx-auto sm:mx-0 text-stone-300">
         <!-- Accessibility Controls Button -->
@@ -272,19 +272,19 @@
           </div>
         </div>
         <p class="text-base sm:text-xl text-stone-300 font-light leading-relaxed break-words">
-          Where the soil meets the signal. An interactive, data-driven discography chronicling <span id="hero-released-text">28</span> published concept albums, <span id="hero-singles-text">16</span> standalone historical singles, the unreleased incubator vault, and the 4-stem Practice Studio.
+          Where the soil meets the signal. An interactive, data-driven discography chronicling <span id="hero-released-text">29</span> published concept albums, <span id="hero-singles-text">16</span> standalone historical singles, the unreleased incubator vault, and the 4-stem Practice Studio.
         </p>
       </div>
 
       <!-- Live Quick Stats (Full Width, Auto-Computed from JSON) -->
       <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3 text-stone-300">
         <button type="button" onclick="switchSection('released'); document.getElementById('main-content').scrollIntoView({behavior:'smooth'});" class="text-left bg-soil-800/70 hover:bg-soil-700/80 border border-white/10 hover:border-brand-400/50 rounded-xl p-3.5 sm:p-4 transition-all group">
-          <div class="text-2xl sm:text-3xl font-serif font-bold text-brand-400" id="stat-released">28</div>
+          <div class="text-2xl sm:text-3xl font-serif font-bold text-brand-400" id="stat-released">29</div>
           <div class="text-[11px] sm:text-xs text-stone-300 uppercase tracking-wider mt-0.5 font-semibold">Released Albums</div>
           <div class="text-[10px] font-mono text-stone-400 mt-0.5">Full Concept Records</div>
         </button>
         <button type="button" onclick="switchSection('vault'); document.getElementById('main-content').scrollIntoView({behavior:'smooth'});" class="text-left bg-soil-800/70 hover:bg-soil-700/80 border border-white/10 hover:border-amber-400/50 rounded-xl p-3.5 sm:p-4 transition-all group">
-          <div class="text-2xl sm:text-3xl font-serif font-bold text-amber-400" id="stat-vault">19</div>
+          <div class="text-2xl sm:text-3xl font-serif font-bold text-amber-400" id="stat-vault">18</div>
           <div class="text-[11px] sm:text-xs text-stone-300 uppercase tracking-wider mt-0.5 font-semibold">Incubator Concepts</div>
           <div class="text-[10px] font-mono text-stone-400 mt-0.5">Studio Laboratory Vault</div>
         </button>
@@ -299,7 +299,7 @@
         <div class="bg-soil-800/70 border border-white/10 rounded-xl p-3.5 sm:p-4">
           <div class="text-2xl sm:text-3xl font-serif font-bold text-emerald-400" id="stat-tracks">663</div>
           <div class="text-[11px] sm:text-xs text-stone-300 uppercase tracking-wider mt-0.5 font-semibold">Catalog Tracks</div>
-          <div class="text-[10px] font-mono text-stone-400 mt-0.5" id="stat-tracks-sub">403 Released &middot; 260 Vault</div>
+          <div class="text-[10px] font-mono text-stone-400 mt-0.5" id="stat-tracks-sub">418 Released &middot; 245 Vault</div>
         </div>
         <a href="../practice.html" class="bg-soil-800/85 hover:bg-soil-700/90 border border-sky-500/40 hover:border-sky-400 rounded-xl p-3.5 sm:p-4 transition-all group col-span-2 sm:col-span-1">
           <div class="text-2xl sm:text-3xl font-serif font-bold text-sky-400 flex items-center justify-between">
@@ -1095,7 +1095,7 @@
         if (window.CATALOG || window.BARD_CATALOG || window.DISCOGRAPHY_DATA) {
           catalog = window.CATALOG || window.BARD_CATALOG || window.DISCOGRAPHY_DATA;
         } else {
-          const res = await fetch('data/albums.json?v=20261111c');
+          const res = await fetch('data/albums.json?v=20261221_29');
           catalog = await res.json();
         }
 
@@ -1722,6 +1722,8 @@
             }
           }
           const deconstructUrl = (item.track_deconstructions && item.track_deconstructions[idx]) ? item.track_deconstructions[idx] : null;
+          const trackSpotifyUrl = (item.track_spotify_urls && item.track_spotify_urls[idx]) ? item.track_spotify_urls[idx] : null;
+          const trackAppleUrl = (item.track_apple_urls && item.track_apple_urls[idx]) ? item.track_apple_urls[idx] : null;
           const practiceSlug = getPracticeSlugForTrack(item, tr);
 
           return `
@@ -1753,9 +1755,19 @@
                   <span>Deconstruction ↗</span>
                 </a>
               ` : ''}
+              ${trackSpotifyUrl ? `
+                <a href="${trackSpotifyUrl}" target="_blank" rel="noopener noreferrer" aria-label="Listen to ${tr.replace(/"/g, '&quot;')} on Spotify (opens in new tab)" class="text-[11px] font-mono text-[#1ed760] hover:text-black bg-[#1DB954]/15 hover:bg-[#1DB954] border border-[#1DB954]/40 rounded-md px-2 py-1 transition-colors shrink-0" title="Stream on Spotify">
+                  Spotify ↗
+                </a>
+              ` : ''}
+              ${trackAppleUrl ? `
+                <a href="${trackAppleUrl}" target="_blank" rel="noopener noreferrer" aria-label="Listen to ${tr.replace(/"/g, '&quot;')} on Apple Music (opens in new tab)" class="text-[11px] font-mono text-[#ff6b7d] hover:text-white bg-[#fa243c]/15 hover:bg-[#fa243c] border border-[#fa243c]/40 rounded-md px-2 py-1 transition-colors shrink-0" title="Stream on Apple Music">
+                  Apple ↗
+                </a>
+              ` : ''}
               ${trackUrl ? `
                 <a href="${trackUrl}" target="_blank" rel="noopener noreferrer" aria-label="Listen to ${tr.replace(/"/g, '&quot;')} on YouTube (opens in new tab)" class="text-xs text-stone-400 hover:text-brand-400 flex items-center gap-1 focus-visible:ring-1 focus-visible:ring-brand-500 rounded px-1.5 py-0.5 transition-colors shrink-0">
-                  Listen ↗
+                  YT Music ↗
                 </a>
               ` : ''}
             </div>
