@@ -137,10 +137,6 @@
                 <i class="fa-solid fa-landmark text-xs text-sky-400"></i>
                 <span>Thematic Exhibits</span>
               </a>
-              <button id="vote-hero-btn" class="px-5 py-3 rounded-xl bg-stone-900/80 hover:bg-stone-800 text-stone-300 hover:text-white font-mono text-xs uppercase tracking-wider border border-stone-700 transition-colors flex items-center gap-2">
-                <i class="fa-solid fa-vote-yea text-xs text-amber-400"></i>
-                <span>Vote to Release</span>
-              </button>
             </div>
 
           </div>
@@ -625,32 +621,6 @@ Lyrics loading...
   </aside>
 
   <!-- Community Voting Modal -->
-  <div id="vote-modal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4">
-    <div id="vote-backdrop" class="fixed inset-0 bg-black/80 backdrop-blur-sm"></div>
-    <div class="relative bg-[#0d121b] border border-stone-800 rounded-2xl max-w-md w-full p-6 shadow-2xl space-y-5 text-stone-200">
-      <div class="flex items-center justify-between border-b border-stone-800 pb-3">
-        <div class="flex items-center gap-2">
-          <i class="fa-solid fa-vote-yea text-sky-400"></i>
-          <h3 class="font-display font-bold text-white text-lg">Community Priority Vote</h3>
-        </div>
-        <button id="close-vote-btn" class="text-stone-400 hover:text-white text-sm" aria-label="Close Voting Modal">
-          <i class="fa-solid fa-xmark"></i>
-        </button>
-      </div>
-      <p class="font-serif text-sm leading-relaxed text-stone-300">
-        <em>Pleonexia</em> is currently preserved in the Vault archive. By casting your priority vote, you signal community demand to accelerate master physical vinyl pressing and expanded audio deconstructions.
-      </p>
-      <div class="p-4 rounded-xl bg-[#070a0f] border border-stone-800 font-mono text-xs text-sky-300">
-        <i class="fa-solid fa-circle-check text-sky-400 mr-1.5"></i> 1 Vote Per Supporter &middot; Stored Locally
-      </div>
-      <div class="flex justify-end gap-3 pt-2">
-        <button id="confirm-vote-btn" class="w-full py-2.5 rounded-xl bg-sky-600 hover:bg-sky-500 text-stone-950 font-bold font-mono text-xs uppercase tracking-wider transition-colors">
-          Confirm Release Vote
-        </button>
-      </div>
-    </div>
-  </div>
-
   <!-- Artwork Zoom Modal -->
   <div id="art-modal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4">
     <div id="art-backdrop" class="fixed inset-0 bg-black/90 backdrop-blur-md"></div>

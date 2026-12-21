@@ -134,10 +134,6 @@
                 <i class="fa-solid fa-play text-xs"></i>
                 <span>Stream Jukebox</span>
               </a>
-              <button id="vote-hero-btn" class="px-5 py-3 rounded-xl bg-stone-900 border border-stone-800 hover:border-red-500/60 text-stone-300 hover:text-white font-mono text-sm tracking-wider transition-all flex items-center gap-2">
-                <i class="fa-solid fa-vote-yea text-red-400"></i>
-                <span>Vote to Prioritize Release</span>
-              </button>
               <a href="#exhibits" class="px-5 py-3 rounded-xl bg-stone-900/60 border border-stone-800 hover:border-stone-700 text-stone-400 hover:text-stone-200 font-mono text-sm tracking-wider transition-all">
                 <span>Thematic Exhibits</span>
               </a>
@@ -543,50 +539,6 @@
 
     </div>
   </aside>
-
-  <!-- Community Release Priority Voting Modal -->
-  <div id="vote-modal" class="fixed inset-0 z-50 flex items-center justify-center p-4 hidden">
-    <div id="vote-backdrop" class="fixed inset-0 bg-black/80 backdrop-blur-sm"></div>
-    <div class="relative bg-[#0c1017] border border-stone-800 rounded-2xl max-w-md w-full p-6 sm:p-8 space-y-5 shadow-2xl z-10">
-      <div class="flex items-center justify-between border-b border-stone-800 pb-3">
-        <div class="flex items-center gap-2 text-red-400 font-mono text-xs uppercase tracking-wider">
-          <i class="fa-solid fa-box-archive"></i>
-          <span>Incubator Priority Ballot</span>
-        </div>
-        <button id="close-vote-btn" class="text-stone-500 hover:text-stone-300 p-1" aria-label="Close modal">
-          <i class="fa-solid fa-xmark text-sm"></i>
-        </button>
-      </div>
-
-      <div>
-        <h3 class="font-display text-xl font-bold text-white">Prioritize Album XX Release</h3>
-        <p class="font-serif text-xs text-stone-400 mt-1">
-          Vote to bump <em>Red, White, and Robbed</em> to the top of the production queue for physical vinyl pressing, remastered high-res streaming, and deluxe liner notes.
-        </p>
-      </div>
-
-      <div class="space-y-2.5 font-mono text-xs">
-        <label class="flex items-center gap-3 p-3 rounded-xl border border-stone-800 bg-[#131923] cursor-pointer hover:border-red-500/50 transition-colors">
-          <input type="radio" name="release_format" value="vinyl" checked class="accent-red-600">
-          <span class="text-stone-200">Double Gatefold Heavyweight Vinyl Pressing</span>
-        </label>
-        <label class="flex items-center gap-3 p-3 rounded-xl border border-stone-800 bg-[#131923] cursor-pointer hover:border-red-500/50 transition-colors">
-          <input type="radio" name="release_format" value="digital" class="accent-red-600">
-          <span class="text-stone-200">24-Bit / 192kHz Master Audio Digital Download</span>
-        </label>
-        <label class="flex items-center gap-3 p-3 rounded-xl border border-stone-800 bg-[#131923] cursor-pointer hover:border-red-500/50 transition-colors">
-          <input type="radio" name="release_format" value="booklet" class="accent-red-600">
-          <span class="text-stone-200">Deluxe 48-Page Labor History Lyric Companion</span>
-        </label>
-      </div>
-
-      <div class="flex items-center justify-end gap-3 pt-3 border-t border-stone-800">
-        <button id="confirm-vote-btn" class="w-full py-2.5 rounded-xl bg-red-600 hover:bg-red-500 text-white font-mono font-bold text-xs uppercase tracking-wider transition-colors shadow-lg shadow-red-950/50">
-          Cast Production Ballot
-        </button>
-      </div>
-    </div>
-  </div>
 
   <!-- High-Resolution Artwork Zoom Modal -->
   <div id="art-modal" class="fixed inset-0 z-50 flex items-center justify-center p-4 hidden">

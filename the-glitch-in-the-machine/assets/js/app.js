@@ -87,9 +87,6 @@
       exhibitBody2: document.getElementById('exhibit-body-2'),
 
       // Modals
-      voteModal: document.getElementById('vote-modal'),
-      openVoteBtn: document.getElementById('open-vote-btn'),
-      closeVoteBtn: document.getElementById('close-vote-btn'),
       artModal: document.getElementById('art-modal'),
       openArtBtn: document.getElementById('art-zoom-btn'),
       closeArtBtn: document.getElementById('close-art-btn'),
@@ -443,17 +440,8 @@
     }
   }
 
-  // --- MODALS & COMMUNITY VOTING ---
+  // --- MODALS ---
   function setupModals() {
-    // Release Format Ballot Modal
-    if (el.openVoteBtn && el.voteModal && el.closeVoteBtn) {
-      el.openVoteBtn.addEventListener('click', () => el.voteModal.classList.remove('hidden'));
-      el.closeVoteBtn.addEventListener('click', () => el.voteModal.classList.add('hidden'));
-      el.voteModal.addEventListener('click', (e) => {
-        if (e.target === el.voteModal) el.voteModal.classList.add('hidden');
-      });
-    }
-
     // Artwork Zoom Modal
     if (el.openArtBtn && el.artModal && el.closeArtBtn) {
       el.openArtBtn.addEventListener('click', () => el.artModal.classList.remove('hidden'));
@@ -461,28 +449,6 @@
       el.artModal.addEventListener('click', (e) => {
         if (e.target === el.artModal) el.artModal.classList.add('hidden');
       });
-    }
-
-    // Community ballot options
-    document.querySelectorAll('.vote-option-btn').forEach(btn => {
-      btn.addEventListener('click', () => {
-        const choice = btn.getAttribute('data-format');
-        localStorage.setItem('gitm_release_vote', choice);
-        document.querySelectorAll('.vote-option-btn').forEach(b => {
-          b.classList.remove('border-cyan-400', 'bg-cyan-500/20');
-        });
-        btn.classList.add('border-cyan-400', 'bg-cyan-500/20');
-        showToast('Priority Ballot Cast & Recorded');
-        setTimeout(() => {
-          if (el.voteModal) el.voteModal.classList.add('hidden');
-        }, 800);
-      });
-    });
-
-    const savedVote = localStorage.getItem('gitm_release_vote');
-    if (savedVote) {
-      const activeBtn = document.querySelector(`.vote-option-btn[data-format="${savedVote}"]`);
-      if (activeBtn) activeBtn.classList.add('border-cyan-400', 'bg-cyan-500/20');
     }
   }
 

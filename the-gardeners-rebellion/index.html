@@ -139,10 +139,6 @@
                 <i class="fa-solid fa-play text-xs"></i>
                 <span>Stream Jukebox</span>
               </a>
-              <button id="vote-hero-btn" class="px-5 py-3 rounded-xl bg-[#111611] border border-[#232c23] hover:border-emerald-500/60 text-stone-300 hover:text-white font-mono text-sm tracking-wider transition-all flex items-center gap-2">
-                <i class="fa-solid fa-box-archive text-emerald-400"></i>
-                <span>Vote to Prioritize Release</span>
-              </button>
               <a href="#exhibits" class="px-5 py-3 rounded-xl bg-[#111611]/60 border border-[#232c23] hover:border-stone-700 text-stone-400 hover:text-stone-200 font-mono text-sm tracking-wider transition-all">
                 <span>Thematic Exhibits</span>
               </a>
@@ -603,50 +599,6 @@
 
     </div>
   </aside>
-
-  <!-- Community Release Priority Voting Modal -->
-  <div id="vote-modal" class="fixed inset-0 z-50 flex items-center justify-center p-4 hidden">
-    <div id="vote-backdrop" class="fixed inset-0 bg-black/80 backdrop-blur-sm"></div>
-    <div class="relative bg-[#111611] border border-[#232c23] rounded-2xl max-w-md w-full p-6 sm:p-8 space-y-5 shadow-2xl z-10">
-      <div class="flex items-center justify-between border-b border-[#232c23] pb-3">
-        <div class="flex items-center gap-2 text-emerald-400 font-mono text-xs uppercase tracking-wider">
-          <i class="fa-solid fa-box-archive"></i>
-          <span>Incubator Priority Ballot</span>
-        </div>
-        <button id="close-vote-btn" class="text-stone-500 hover:text-stone-300 p-1" aria-label="Close modal">
-          <i class="fa-solid fa-xmark text-sm"></i>
-        </button>
-      </div>
-
-      <div>
-        <h3 class="font-display text-xl font-bold text-white">Prioritize The Gardener&rsquo;s Rebellion</h3>
-        <p class="font-serif text-xs text-stone-400 mt-1">
-          Vote to bump <em>The Gardener&rsquo;s Rebellion</em> to the top of the physical production queue for deluxe vinyl pressings, lossless studio master archives, and community food pantry benefit releases.
-        </p>
-      </div>
-
-      <div class="space-y-2.5 font-mono text-xs">
-        <label class="flex items-center gap-3 p-3 rounded-xl border border-[#232c23] bg-[#171e17] cursor-pointer hover:border-emerald-500/50 transition-colors">
-          <input type="radio" name="release_format" value="vinyl" checked class="accent-emerald-500">
-          <span class="text-stone-200">Double Heavyweight Forest-Green Vinyl Pressing</span>
-        </label>
-        <label class="flex items-center gap-3 p-3 rounded-xl border border-[#232c23] bg-[#171e17] cursor-pointer hover:border-emerald-500/50 transition-colors">
-          <input type="radio" name="release_format" value="digital" class="accent-emerald-500">
-          <span class="text-stone-200">24-Bit / 192kHz Master Audio Studio Archive</span>
-        </label>
-        <label class="flex items-center gap-3 p-3 rounded-xl border border-[#232c23] bg-[#171e17] cursor-pointer hover:border-emerald-500/50 transition-colors">
-          <input type="radio" name="release_format" value="charity" class="accent-emerald-500">
-          <span class="text-stone-200">Community Food Pantry & Mutual Aid Solidarity Edition</span>
-        </label>
-      </div>
-
-      <div class="flex items-center justify-end gap-3 pt-3 border-t border-[#232c23]">
-        <button id="confirm-vote-btn" class="w-full py-2.5 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-stone-950 font-mono font-bold text-xs uppercase tracking-wider transition-colors shadow-lg shadow-emerald-950/50">
-          Cast Production Ballot
-        </button>
-      </div>
-    </div>
-  </div>
 
   <!-- High-Resolution Artwork Zoom Modal -->
   <div id="art-modal" class="fixed inset-0 z-50 flex items-center justify-center p-4 hidden">
