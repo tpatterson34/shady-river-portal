@@ -35,7 +35,7 @@
   <link rel="stylesheet" href="../assets/css/bard-notes.css?v=20260920b">
 
   <!-- Google Cast Manager & Album Data (__onGCastApiAvailable MUST be defined before cast_sender.js) -->
-  <script src="data/album-data.js?v=20261202A"></script>
+  <script src="data/album-data.js?v=20261226"></script>
   <script src="../assets/js/cast-manager.js?v=20261208A"></script>
   <script src="https://www.gstatic.com/cv/js/sender/v1/cast_sender.js?loadCastFramework=1"></script>
 </head>
@@ -107,7 +107,7 @@
           <div class="metric-badges">
             <div class="metric-pill"><i class="fas fa-compact-disc"></i> <span><strong>15</strong> Concept Tracks</span></div>
             <div class="metric-pill"><i class="fas fa-scroll"></i> <span><strong>4</strong> Narrative Acts</span></div>
-            <div class="metric-pill"><i class="fas fa-clock"></i> <span><strong>65:11</strong> Total Runtime</span></div>
+            <div class="metric-pill"><i class="fas fa-clock"></i> <span><strong>58:46</strong> Total Runtime</span></div>
             <div class="metric-pill"><i class="fas fa-balance-scale"></i> <span><strong>5</strong> Constitutional Pillars</span></div>
             <div class="metric-pill"><i class="fas fa-guitar"></i> <span><strong>Celtic Folk-Rock</strong> / Bothy Ballads</span></div>
           </div>
@@ -156,7 +156,7 @@
             <span class="stepper-num">I</span>
             <span class="stepper-info">
               <strong class="stepper-title">The Imposed Division</strong>
-              <small class="stepper-meta">Tracks 01–04 &bull; 12:28</small>
+              <small class="stepper-meta">Tracks 01–04 &bull; 13:36</small>
             </span>
           </button>
           <button class="stepper-tab" data-act="2" role="tab" aria-selected="false" id="tab-act-2">
@@ -254,7 +254,11 @@
             <div class="lyrics-box">
               <div class="lyrics-header">
                 <h4><i class="fas fa-feather-alt"></i> Literary Lyrics & Poetry</h4>
-                <div style="display: flex; align-items: center; gap: 8px;">
+                <div style="display: flex; align-items: center; gap: 8px; flex-wrap: wrap;">
+                  <a href="#" target="_blank" rel="noopener noreferrer" class="copy-btn" id="deck-suno-btn" style="display: none; text-decoration: none; border-color: rgba(201, 176, 122, 0.45); color: var(--gold-bright);" aria-label="Listen to this track on Suno">
+                    <i class="fas fa-external-link-alt"></i>
+                    <span>Suno ↗</span>
+                  </a>
                   <button type="button" class="bard-note-btn" id="deck-bard-note-btn" aria-label="Drop a note to the bard about this song" title="Drop a note to the bard">
                     <svg class="bard-note-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
                     <span class="bard-note-tooltip">Drop a note to the bard</span>
@@ -475,6 +479,6 @@
   <!-- Bard Notes Integration -->
   <script src="../assets/js/bard-notes.js?v=20260920b"></script>
   <!-- Application Logic -->
-  <script src="assets/js/app.js?v=20261202A"></script>
+  <script src="assets/js/app.js?v=20261226"></script>
 </body>
 </html>

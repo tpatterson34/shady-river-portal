@@ -5,7 +5,7 @@ window.FORGOTTEN_CROWN_DATA = {
   "subtitle": "A Sovereign's Songbook & Thematic Analysis",
   "artist": "The Shady River Bard",
   "release_date": "2026",
-  "runtime": "57:24",
+  "runtime": "58:46",
   "track_count": 15,
   "acts_count": 4,
   "genre": "Traditional & Contemporary Scottish Folk / Bothy Ballads / Celtic Folk-Rock",
@@ -203,11 +203,11 @@ window.FORGOTTEN_CROWN_DATA = {
       "title": "The Orchestrated Divide",
       "act_number": 1,
       "act_title": "Act I: The Imposed Division",
-      "duration": "03:21",
-      "duration_seconds": 201,
+      "duration": "04:43",
+      "duration_seconds": 283,
       "style_tags": [
-        "Gritty Scottish Bothy Ballad",
-        "Heavy Folk"
+        "Scottish Folk-Rock",
+        "Border Pipes & Highland Drums"
       ],
       "summary": "Social issues, poverty, and the artificial division of the working class.",
       "narrative_role": "Social issues, poverty, and the artificial division of the working class.",
@@ -216,7 +216,8 @@ window.FORGOTTEN_CROWN_DATA = {
         "They built the fences high, but they built the anger higher,",
         "Drowning out the truth with the beating of their drums."
       ],
-      "audio_file": "https://stems.theshadyriverbard.com/portal-audio/the-forgotten-crown/assets/audio/02-the-orchestrated-divide.mp3"
+      "audio_file": "https://stems.theshadyriverbard.com/portal-audio/the-forgotten-crown/assets/audio/02-the-orchestrated-divide.mp3?v=20261226",
+      "suno_url": "https://suno.com/s/fxFQcIGJmvVpd9yL"
     },
     {
       "id": "track-03-the-common-good",
@@ -493,6 +494,3 @@ window.FORGOTTEN_CROWN_DATA = {
     }
   ]
 };
-
-// Legacy global alias
-window.ALBUM_DATA = window.FORGOTTEN_CROWN_DATA;

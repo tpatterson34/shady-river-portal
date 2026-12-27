@@ -2444,7 +2444,24 @@ window.DISCOGRAPHY_DATA = {
       ],
       "deconstruction_url": null,
       "genre_category": "Folk & Acoustic",
-      "hook": "Celtic roots folk unearthing ancient steward lore, forgotten covenants, and the sovereign dignity of ordinary people."
+      "hook": "Celtic roots folk unearthing ancient steward lore, forgotten covenants, and the sovereign dignity of ordinary people.",
+      "track_suno_urls": [
+        null,
+        "https://suno.com/s/fxFQcIGJmvVpd9yL",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
     },
     {
       "id": "the-gardener-s-rebellion",

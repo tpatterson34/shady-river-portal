@@ -42,6 +42,7 @@ const bootAlbumApp = () => {
   const deckQuotes = document.getElementById('deck-quotes');
   const copyLyricsBtn = document.getElementById('copy-lyrics-btn');
   const deckBardNoteBtn = document.getElementById('deck-bard-note-btn');
+  const deckSunoBtn = document.getElementById('deck-suno-btn');
 
   // DOM Elements - Constitutional Matrix
   const matrixTbody = document.getElementById('matrix-tbody');
@@ -369,6 +370,17 @@ const bootAlbumApp = () => {
       };
       deckBardNoteBtn.setAttribute('aria-label', `Drop a note to the bard about ${track.title}`);
     }
+
+    if (deckSunoBtn) {
+      if (track.suno_url) {
+        deckSunoBtn.href = track.suno_url;
+        deckSunoBtn.style.display = 'inline-flex';
+        deckSunoBtn.setAttribute('aria-label', `Listen to ${track.title} on Suno (opens in new tab)`);
+      } else {
+        deckSunoBtn.style.display = 'none';
+        deckSunoBtn.removeAttribute('href');
+      }
+    }
   }
 
   // Copy Lyrics Button
@@ -565,9 +577,12 @@ const bootAlbumApp = () => {
           ${quote ? `<p class="track-card-quote">&ldquo;${quote}&rdquo;</p>` : ''}
           <div class="track-card-footer">
             <div class="track-card-style-tags">${tags}</div>
-            <button class="track-jump-lyrics-btn" data-track-index="${trackIdx}" title="View poetry & narrative in Jukebox Studio">
-              <i class="fas fa-feather-alt"></i> <span>Poetry</span>
-            </button>
+            <div style="display:flex;align-items:center;gap:6px;">
+              ${t.suno_url ? `<a class="track-jump-lyrics-btn" href="${t.suno_url}" target="_blank" rel="noopener noreferrer" title="Listen to ${t.title} on Suno" style="text-decoration:none;border-color:rgba(201,176,122,0.45);color:var(--gold-bright);"><i class="fas fa-external-link-alt"></i> <span>Suno</span></a>` : ''}
+              <button class="track-jump-lyrics-btn" data-track-index="${trackIdx}" title="View poetry & narrative in Jukebox Studio">
+                <i class="fas fa-feather-alt"></i> <span>Poetry</span>
+              </button>
+            </div>
           </div>
         </div>
       `;
@@ -689,10 +704,10 @@ const bootAlbumApp = () => {
       });
     });
 
-    // Clicking anywhere on track card (except buttons) plays the track
+    // Clicking anywhere on track card (except buttons/links) plays the track
     spotlight.querySelectorAll('.roadmap-track-card').forEach(card => {
       card.addEventListener('click', (e) => {
-        if (e.target.closest('button')) return;
+        if (e.target.closest('button, a')) return;
         const idx = parseInt(card.dataset.trackIndex, 10);
         loadTrack(idx, true);
       });
