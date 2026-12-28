@@ -1,0 +1,1430 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Gold of Loch Arkaig &mdash; Interactive Historical Chronicle (1746&ndash;1850s) | The Shady River Bard</title>
+  <meta name="description" content="Explore the true 300-year Jacobite mystery behind The Gold of Loch Arkaig (April 30, 1746 – 1850s, Lochaber, Scotland): seven iron-hooped casks of French Louis d'or landed at Loch nan Uamh under HMS Greyhound's guns, Cluny MacPherson's nine winters in Ben Alder's Cage, Dr. Archibald Cameron's 1753 betrayal by Pickle the Spy, and the 1850s pine-root coins. Official music video coming soon.">
+  <meta name="author" content="The Shady River Bard">
+  <link rel="canonical" href="https://theshadyriverbard.com/singles/the-gold-of-loch-arkaig/">
+  <link rel="icon" type="image/x-icon" href="../../favicon.ico">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="music.song">
+  <meta property="og:title" content="The Gold of Loch Arkaig — Interactive Historical Chronicle | The Shady River Bard">
+  <meta property="og:description" content="April 30, 1746 at Loch nan Uamh: seven casks of French Jacobite gold, nine winters in Cluny's Cage on Ben Alder, Dr. Archibald Cameron's 1753 execution at Tyburn, and the 1850s Lochaber coin find. Official music video coming soon.">
+  <meta property="og:image" content="https://theshadyriverbard.com/singles/assets/art/the-gold-of-loch-arkaig-banner.webp">
+  <meta property="og:url" content="https://theshadyriverbard.com/singles/the-gold-of-loch-arkaig/">
+  <meta property="og:site_name" content="The Shady River Bard">
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="The Gold of Loch Arkaig — Historical Chronicle | The Shady River Bard">
+  <meta name="twitter:description" content="Seven casks of French Jacobite gold, nine winters in Cluny's Cage, Dr. Archibald Cameron (1753), and a Highland burn that keeps its mystery intact. Coming soon.">
+  <meta name="twitter:image" content="https://theshadyriverbard.com/singles/assets/art/the-gold-of-loch-arkaig-banner.webp">
+
+  <link rel="preload" as="image" href="assets/art/the-gold-of-loch-arkaig-cover.webp" type="image/webp" fetchpriority="high">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Lora:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome & Global A11y / Bard Notes -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="../../assets/css/a11y.css">
+  <link rel="stylesheet" href="../../assets/css/bard-notes.css?v=20260920b">
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            display: ['Cinzel', 'Georgia', 'serif'],
+            serif: ['Lora', 'Georgia', 'serif'],
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+            mono: ['JetBrains Mono', 'monospace'],
+          },
+          colors: {
+            clydeslate: {
+              950: '#06090e',
+              900: '#0b1017',
+              850: '#101722',
+              800: '#16202e',
+              700: '#213044',
+            },
+            retinal: {
+              950: '#1c1204',
+              900: '#332006',
+              700: '#925c0f',
+              500: '#d97706',
+              400: '#f59e0b',
+              300: '#fbbf24',
+              200: '#fde68a',
+            },
+            clydemist: {
+              100: '#f1f5f9',
+              200: '#e2e8f0',
+              300: '#cbd5e1',
+              400: '#94a3b8',
+            }
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    body {
+      background-color: #06090e;
+      color: #e2e8f0;
+      font-family: 'Inter', system-ui, sans-serif;
+    }
+    .glass-slate {
+      background: rgba(11, 16, 23, 0.88);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+    }
+    .retinal-border {
+      border-color: rgba(212, 175, 55, 0.38);
+    }
+    .retinal-glow {
+      box-shadow: 0 0 42px rgba(212, 175, 55, 0.16);
+    }
+    .chronicle-dropcap::first-letter {
+      font-family: 'Cinzel', Georgia, serif;
+      float: left;
+      font-size: 3.1rem;
+      line-height: 0.86;
+      padding-right: 0.6rem;
+      padding-top: 0.25rem;
+      color: #f5b335;
+      font-weight: 800;
+    }
+    .rail-item.active {
+      background: rgba(212, 175, 55, 0.16);
+      border-color: rgba(245, 179, 53, 0.72);
+      color: #fde6a8;
+    }
+    .spread-shell {
+      background: radial-gradient(circle at top, rgba(27, 54, 93, 0.28), rgba(6, 9, 14, 0.98) 65%);
+      border: 1px solid rgba(212, 175, 55, 0.34);
+    }
+    .spread-book {
+      background: linear-gradient(90deg, #101722 0%, #151e2c 47%, #070b11 50%, #151e2c 53%, #101722 100%);
+      border: 2px solid rgba(212, 175, 55, 0.44);
+      position: relative;
+      box-shadow: 0 24px 60px rgba(0,0,0,0.75);
+    }
+    .spread-page { transition: background-color 0.2s ease; }
+    .spread-page-clickable { cursor: pointer; }
+    .spread-page-clickable:hover { background-color: rgba(212, 175, 55, 0.045); }
+    .spread-page-clickable .turn-hint { opacity: 0.65; transition: opacity 0.2s ease; }
+    .spread-page-clickable:hover .turn-hint { opacity: 1; color: #fbd06d; }
+    @keyframes spreadReveal {
+      0% { opacity: 0.25; transform: translateY(6px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+    .spread-animate { animation: spreadReveal 0.28s ease-out; }
+  </style>
+</head>
+<body class="bg-clydeslate-950 text-clydemist-100 font-sans antialiased selection:bg-retinal-500 selection:text-clydeslate-950 flex flex-col min-h-screen">
+
+  <a href="#main-content" class="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-50 focus:px-4 focus:py-2 focus:bg-retinal-400 focus:text-clydeslate-950 focus:font-bold focus:rounded-lg shadow-xl">
+    Skip to main content
+  </a>
+
+  <!-- TOP NAVIGATION BREADCRUMB BAR -->
+  <aside class="bg-clydeslate-900 border-b border-white/10 px-4 py-2 text-xs font-mono" aria-label="Portal Navigation">
+    <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
+      <div class="flex flex-wrap items-center gap-2 text-clydemist-400">
+        <a href="../../" class="text-clydemist-300 hover:text-retinal-400 transition-colors flex items-center gap-1.5">
+          <i class="fa-solid fa-house text-[10px]" aria-hidden="true"></i>
+          <span>The Shady River</span>
+        </a>
+        <span class="text-white/20">/</span>
+        <a href="../" class="text-retinal-400 hover:text-retinal-300 transition-colors font-semibold flex items-center gap-1.5">
+          <i class="fa-solid fa-record-vinyl text-[10px]" aria-hidden="true"></i>
+          <span>All Singles (17)</span>
+        </a>
+        <span class="text-white/20">/</span>
+        <span class="text-white font-semibold truncate max-w-[240px] sm:max-w-none">The Gold of Loch Arkaig</span>
+      </div>
+      <div class="flex items-center gap-3">
+        <button type="button" onclick="window.openA11yModal && window.openA11yModal()" class="flex items-center gap-1.5 px-2.5 py-1 rounded bg-clydeslate-850 hover:bg-clydeslate-800 border border-white/10 text-clydemist-200 hover:text-white transition-colors">
+          <i class="fa-solid fa-universal-access text-retinal-400" aria-hidden="true"></i>
+          <span>WCAG Display</span>
+        </button>
+      </div>
+    </div>
+  </aside>
+
+  <!-- COMING SOON PREMIERE RIBBON -->
+  <div class="bg-gradient-to-r from-[#13233d] via-clydeslate-900 to-amber-950/90 border-b border-amber-400/45 px-4 py-2.5 text-center">
+    <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-center gap-2 sm:gap-4 font-mono text-xs">
+      <span class="px-2.5 py-0.5 rounded-full bg-amber-400 text-clydeslate-950 font-extrabold uppercase tracking-wider shadow">
+        <i class="fa-solid fa-film mr-1" aria-hidden="true"></i>Official Video: Coming Soon
+      </span>
+      <span class="text-amber-100 font-semibold">
+        Scottish Historical Series &bull; Suggested by <strong class="text-white">@sarakdemir7987</strong> &bull; Companion to <a href="../the-lintel-of-fearn-abbey/" class="text-amber-300 underline hover:text-amber-200">The Lintel of Fearn Abbey</a>
+      </span>
+      <a href="#historical-chronicle" class="px-3 py-1 rounded-lg bg-clydeslate-950/90 hover:bg-clydeslate-900 text-amber-300 border border-amber-400/50 font-bold transition-colors">
+        Read Chronicle &darr;
+      </a>
+    </div>
+  </div>
+
+  <!-- STICKY HEADER -->
+  <header class="sticky top-0 z-40 glass-slate border-b border-white/10" role="banner">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
+      <a href="../" class="flex items-center gap-3 group focus:outline-none focus-visible:ring-2 focus-visible:ring-retinal-400 rounded-xl p-1">
+        <div class="w-10 h-10 rounded-xl bg-clydeslate-900 border border-retinal-400/50 flex items-center justify-center p-1 shadow-md group-hover:scale-105 transition-all shrink-0">
+          <img src="../../assets/images/logo-mark.webp" alt="The Shady River Bard" class="w-full h-full object-contain rounded-lg">
+        </div>
+        <div class="flex flex-col">
+          <span class="font-display text-xs tracking-widest text-retinal-400 font-bold uppercase">The Shady River Bard &bull; Singles Vault</span>
+          <span class="text-sm font-semibold text-white tracking-tight truncate max-w-[200px] sm:max-w-none">The Gold of Loch Arkaig</span>
+        </div>
+      </a>
+
+      <nav class="hidden lg:flex items-center gap-3.5 text-xs font-mono" aria-label="Single Sections">
+        <a href="#hero-overview" class="text-clydemist-300 hover:text-retinal-400 transition-colors">I. Overview</a>
+        <a href="#historical-chronicle" class="px-3 py-1.5 rounded-lg bg-amber-500/20 border border-amber-400/50 text-amber-300 hover:bg-amber-500/30 font-bold transition-colors inline-flex items-center gap-1.5">
+          <i class="fa-solid fa-landmark text-[11px]" aria-hidden="true"></i>
+          <span>II. Chronicle (4 Ch.)</span>
+        </a>
+        <a href="#figures-roll" class="text-clydemist-300 hover:text-retinal-400 transition-colors">III. Key Figures</a>
+        <a href="#fact-ledger" class="text-clydemist-300 hover:text-retinal-400 transition-colors">IV. Fact vs. Myth</a>
+        <a href="#chronicle-arc" class="text-clydemist-300 hover:text-retinal-400 transition-colors">V. 8 Film Ch.</a>
+        <a href="#complete-lyrics" class="px-3 py-1.5 rounded-lg bg-retinal-500/15 border border-retinal-400/40 text-retinal-300 hover:bg-retinal-500/25 font-bold transition-colors">
+          VI. Lyrics
+        </a>
+      </nav>
+
+      <div class="flex items-center gap-2">
+        <button
+          type="button"
+          onclick="window.openBardNoteModal && window.openBardNoteModal(this.dataset.song, 'Singles Vault', 17)"
+          data-song="The Gold of Loch Arkaig"
+          class="hidden sm:inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-amber-500/15 hover:bg-amber-500 text-amber-300 hover:text-clydeslate-950 border border-amber-400/50 font-mono text-xs font-bold transition-all shadow-md"
+        >
+          <i class="fa-regular fa-envelope text-xs" aria-hidden="true"></i>
+          <span>Message the Bard</span>
+        </button>
+        <a href="#historical-chronicle" class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-lg bg-amber-500 hover:bg-amber-400 text-clydeslate-950 font-mono text-xs font-extrabold transition-all shadow-md">
+          <i class="fa-solid fa-scroll text-xs" aria-hidden="true"></i>
+          <span>Read Dossier</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" tabindex="-1" class="flex-grow focus:outline-none">
+
+    <!-- =================================================================== -->
+    <!-- 1. HERO SECTION                                                     -->
+    <!-- =================================================================== -->
+    <section id="hero-overview" class="relative py-12 sm:py-18 lg:py-20 overflow-hidden border-b border-white/10">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 space-y-10">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+
+          <!-- Left Column (7 cols) -->
+          <div class="lg:col-span-7 space-y-6">
+            <div class="flex flex-wrap items-center gap-2">
+              <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-retinal-950/90 border border-retinal-400/50 text-retinal-300 font-mono text-[11px] font-bold uppercase tracking-widest shadow-sm">
+                <i class="fa-solid fa-coins text-amber-400" aria-hidden="true"></i>
+                <span>STANDALONE SINGLE 17 // SCOTTISH HISTORICAL CHRONICLE</span>
+              </span>
+              <span class="px-3 py-1 rounded-full bg-amber-400 text-clydeslate-950 font-mono text-[11px] font-extrabold uppercase shadow">
+                <i class="fa-solid fa-film mr-1" aria-hidden="true"></i>Video Coming Soon
+              </span>
+              <span class="px-2.5 py-1 rounded-full bg-clydeslate-850 border border-white/10 text-clydemist-300 font-mono text-[11px]">
+                D Minor &bull; 96 BPM &bull; 05:30
+              </span>
+            </div>
+
+            <div class="space-y-3">
+              <h1 class="font-display text-3xl sm:text-5xl lg:text-6xl font-extrabold text-white tracking-tight leading-[1.1]">
+                The Gold of <span class="text-retinal-400">Loch Arkaig</span>
+              </h1>
+              <p class="font-serif text-base sm:text-xl text-clydemist-200 italic leading-relaxed">
+                April 30, 1746 to the 1850s (Loch nan Uamh, Loch Arkaig &amp; Ben Alder): Seven Iron-Hooped Casks of French Jacobite Gold, Nine Winters in Cluny&rsquo;s Cage, Dr. Archibald Cameron&rsquo;s 1753 Betrayal, and a Highland Burn That Keeps Its Secret.
+              </p>
+            </div>
+
+            <!-- Historical Thesis -->
+            <blockquote class="p-4 sm:p-5 rounded-2xl bg-clydeslate-900/90 border-l-4 border-retinal-400 border border-white/10 space-y-2 shadow-lg">
+              <p class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed italic">
+                &ldquo;Fourteen days after Culloden, seven iron-hooped casks of French gold hit the shingle at Loch nan Uamh&mdash;too late to save a rebellion, just in time to ignite three centuries of loyalty, suspicion, betrayal, and Highland mystery.&rdquo;
+              </p>
+              <footer class="font-mono text-[11px] text-retinal-400 font-bold">
+                &mdash; Historical Thesis &bull; Suggested by Porch Regular @sarakdemir7987 &bull; Lochaber &amp; Badenoch, Scotland
+              </footer>
+            </blockquote>
+
+            <!-- Action Buttons -->
+            <div class="flex flex-wrap items-center gap-3 pt-1">
+              <span class="px-4 py-2.5 rounded-xl bg-amber-500/20 border border-amber-400/50 text-amber-200 font-mono text-xs font-extrabold inline-flex items-center gap-2">
+                <i class="fa-solid fa-clapperboard text-amber-400" aria-hidden="true"></i>
+                <span>Official 24fps Music Video in Final Render &mdash; Coming Soon</span>
+              </span>
+
+              <a
+                href="#historical-chronicle"
+                class="px-5 py-2.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-clydeslate-950 font-mono text-xs font-extrabold inline-flex items-center gap-2 shadow-lg transition-all"
+              >
+                <i class="fa-solid fa-landmark" aria-hidden="true"></i>
+                <span>Read 4-Chapter Chronicle</span>
+              </a>
+
+              <a
+                href="#complete-lyrics"
+                class="px-4 py-2.5 rounded-xl bg-clydeslate-850 hover:bg-clydeslate-800 text-retinal-300 border border-retinal-400/40 font-mono text-xs font-bold inline-flex items-center gap-2 transition-colors"
+              >
+                <i class="fa-solid fa-align-left" aria-hidden="true"></i>
+                <span>Read Complete Lyrics</span>
+              </a>
+
+              <button
+                type="button"
+                onclick="window.openBardNoteModal && window.openBardNoteModal(this.dataset.song, 'Singles Vault', 17)"
+                data-song="The Gold of Loch Arkaig"
+                class="px-4 py-2.5 rounded-xl bg-amber-500/15 hover:bg-amber-500 text-amber-300 hover:text-clydeslate-950 border border-amber-400/50 font-mono text-xs font-bold inline-flex items-center gap-2 transition-all shadow"
+              >
+                <i class="fa-regular fa-envelope" aria-hidden="true"></i>
+                <span>Message the Bard</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Right Column: Interactive Hero Artwork Preview Carousel (5 cols) -->
+          <div class="lg:col-span-5 space-y-3">
+            <div class="rounded-3xl overflow-hidden bg-clydeslate-900 border-2 retinal-border retinal-glow shadow-2xl">
+              <div class="relative aspect-video bg-black cursor-pointer group" onclick="openHeroLightbox()">
+                <img id="hero-main-img" src="assets/art/the-gold-of-loch-arkaig-cover.webp" alt="Dr. Archibald Cameron's hooded lantern illuminating a buried 1746 coopered oak cask and French gold coins beside Loch Arkaig with witness dog Dougal" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                <div class="absolute inset-0 bg-gradient-to-t from-clydeslate-950/90 via-transparent to-black/30"></div>
+                <span class="absolute top-3 left-3 px-2.5 py-1 rounded-lg bg-clydeslate-950/90 border border-amber-400/50 text-amber-300 font-mono text-[10px] font-bold uppercase">
+                  1753 Copperplate &amp; Prussian-Indigo Wash
+                </span>
+                <span class="absolute top-3 right-3 px-2.5 py-1 rounded-lg bg-black/80 text-clydemist-200 font-mono text-[10px] font-semibold">
+                  <i class="fa-solid fa-expand mr-1" aria-hidden="true"></i>Inspect 4K Still
+                </span>
+                <div class="absolute bottom-3 left-3 right-3 space-y-0.5">
+                  <div id="hero-still-label" class="font-mono text-[10px] text-amber-300 font-bold uppercase tracking-wider"></div>
+                  <div id="hero-still-caption" class="font-serif text-xs sm:text-sm text-white leading-snug"></div>
+                </div>
+              </div>
+              <div id="hero-still-thumbs" class="grid grid-cols-5 gap-1.5 p-2.5 bg-clydeslate-950 border-t border-white/10">
+                <!-- Populated by JS -->
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- 4-Card Telemetry Bar -->
+        <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4 font-mono">
+          <div class="p-4 rounded-2xl bg-clydeslate-900/90 border border-white/10">
+            <div class="text-[10px] uppercase tracking-wider text-clydemist-400">Historical Span</div>
+            <div class="text-base sm:text-lg font-bold text-amber-300 mt-1">1746 &ndash; 1850s &ndash; Today</div>
+            <div class="text-[11px] font-sans text-clydemist-300 mt-0.5">Loch nan Uamh &rarr; Ben Alder &rarr; Tyburn</div>
+          </div>
+          <div class="p-4 rounded-2xl bg-clydeslate-900/90 border border-white/10">
+            <div class="text-[10px] uppercase tracking-wider text-clydemist-400">The French Subsidy</div>
+            <div class="text-base sm:text-lg font-bold text-white mt-1">7 Casks (~35,000 Coins)</div>
+            <div class="text-[11px] font-sans text-clydemist-300 mt-0.5">1 seized on shore &bull; 6 buried inland</div>
+          </div>
+          <div class="p-4 rounded-2xl bg-clydeslate-900/90 border border-white/10">
+            <div class="text-[10px] uppercase tracking-wider text-clydemist-400">Musical Architecture</div>
+            <div class="text-base sm:text-lg font-bold text-white mt-1">D Minor &bull; 96 BPM &bull; 05:30</div>
+            <div class="text-[11px] font-sans text-clydemist-300 mt-0.5">Scottish Male/Female Folk-Rock Duet</div>
+          </div>
+          <div class="p-4 rounded-2xl bg-clydeslate-900/90 border border-amber-400/35">
+            <div class="text-[10px] uppercase tracking-wider text-amber-400">Porch Co-Creation</div>
+            <div class="text-base sm:text-lg font-bold text-amber-200 mt-1">@sarakdemir7987</div>
+            <div class="text-[11px] font-sans text-clydemist-300 mt-0.5">Follow-up to <em>The Lintel of Fearn Abbey</em></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- 2. DUAL-MODE 4-CHAPTER HISTORICAL CHRONICLE                         -->
+    <!-- =================================================================== -->
+    <section id="historical-chronicle" class="py-16 sm:py-20 border-b border-white/10 bg-clydeslate-900/50 scroll-mt-16">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
+
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-4">
+          <div class="space-y-3 max-w-3xl">
+            <span class="px-3 py-1 rounded-full bg-retinal-950 border border-retinal-400/40 text-retinal-300 font-mono text-[11px] font-bold uppercase tracking-wider">
+              Interactive Primary-Source Dossier // 4 Historical Movements
+            </span>
+            <h2 class="font-display text-2xl sm:text-4xl font-bold text-white">
+              The Loch Arkaig Treasure Chronicle (1746&ndash;1850s)
+            </h2>
+            <p class="font-serif text-sm sm:text-base text-clydemist-200 leading-relaxed">
+              Read straight through in continuous archival scroll mode, or switch to the clickable two-page folio spread for side-by-side plates and primary-source field notes.
+            </p>
+          </div>
+          <div class="flex flex-wrap items-center gap-2 font-mono text-xs shrink-0">
+            <button type="button" id="btn-mode-chronicle" onclick="setReaderMode('chronicle')" class="px-4 py-2.5 rounded-xl bg-amber-500 text-clydeslate-950 font-extrabold inline-flex items-center gap-2 shadow transition-all">
+              <i class="fa-solid fa-scroll" aria-hidden="true"></i>
+              <span>Scrolling Chronicle</span>
+            </button>
+            <button type="button" id="btn-mode-spread" onclick="setReaderMode('spread')" class="px-4 py-2.5 rounded-xl bg-clydeslate-850 hover:bg-clydeslate-800 text-clydemist-200 border border-white/15 font-semibold inline-flex items-center gap-2 transition-all">
+              <i class="fa-solid fa-book-open" aria-hidden="true"></i>
+              <span>2-Page Folio Spread</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- SCROLLING MODE -->
+        <div id="chronicle-scroll-mode" class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+          <aside class="lg:col-span-3 lg:sticky lg:top-24 space-y-4">
+            <div class="p-4 rounded-2xl bg-clydeslate-950/90 border retinal-border space-y-3">
+              <div class="flex items-center justify-between font-mono text-[11px]">
+                <span class="text-amber-300 font-bold uppercase">Chapter Index</span>
+                <span id="chronicle-progress-pct" class="text-clydemist-400">1 / 4</span>
+              </div>
+              <div class="w-full h-1.5 rounded-full bg-clydeslate-800 overflow-hidden">
+                <div id="chronicle-progress-bar" class="h-full bg-amber-400 transition-all duration-300" style="width: 25%"></div>
+              </div>
+              <nav id="chronicle-rail-nav" class="space-y-1.5 font-mono text-xs" aria-label="Chronicle Chapters">
+                <!-- Populated by JS -->
+              </nav>
+            </div>
+          </aside>
+          <div id="chronicle-chapters-stream" class="lg:col-span-9 space-y-8">
+            <!-- Populated by JS -->
+          </div>
+        </div>
+
+        <!-- 2-PAGE SPREAD MODE -->
+        <div id="chronicle-spread-mode" class="hidden spread-shell rounded-3xl p-4 sm:p-6 space-y-4">
+          <div id="spread-chapter-tabs" class="grid grid-cols-2 lg:grid-cols-4 gap-2 font-mono text-[11px]"></div>
+          <div class="flex flex-wrap items-center justify-between gap-3 px-4 py-2.5 rounded-xl bg-clydeslate-950/90 border border-white/10 font-mono text-xs">
+            <span class="text-clydemist-300">
+              <i class="fa-solid fa-computer-mouse text-amber-400 mr-1.5" aria-hidden="true"></i>
+              <strong class="text-white">Tip:</strong> Click the <strong class="text-amber-300">Left Page</strong> to go back or the <strong class="text-amber-300">Right Page</strong> to advance (or use <kbd class="px-1.5 py-0.5 rounded bg-clydeslate-800 border border-white/20">&larr;</kbd> <kbd class="px-1.5 py-0.5 rounded bg-clydeslate-800 border border-white/20">&rarr;</kbd>).
+            </span>
+            <span id="spread-counter-label" class="text-amber-300 font-bold shrink-0">Chapter 1 of 4</span>
+          </div>
+          <div id="spread-book-frame" class="spread-book rounded-2xl overflow-hidden mx-auto max-w-6xl">
+            <div id="spread-content-grid" class="grid grid-cols-1 lg:grid-cols-12 min-h-[580px]"></div>
+          </div>
+          <div class="flex items-center justify-center gap-3 pt-1">
+            <div id="spread-dots" class="flex items-center gap-2"></div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- 3. KEY HISTORICAL FIGURES ROSTER (6 PROFILES)                       -->
+    <!-- =================================================================== -->
+    <section id="figures-roll" class="py-16 sm:py-20 border-b border-white/10 bg-clydeslate-950 scroll-mt-16">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+          <div class="space-y-3 max-w-2xl">
+            <span class="px-3 py-1 rounded-full bg-amber-950/90 border border-amber-400/40 text-amber-300 font-mono text-[11px] font-bold uppercase tracking-wider">
+              Historical Figures // Lochaber, Badenoch &amp; London (1746&ndash;1764)
+            </span>
+            <h2 class="font-display text-2xl sm:text-4xl font-bold text-white">
+              Custodians, Healers, Exiled Princes &amp; Spies
+            </h2>
+            <p class="font-serif text-sm sm:text-base text-clydemist-200 leading-relaxed">
+              The six real men whose loyalty, desperation, mercy, and betrayal shaped the three-hundred-year legend of the Loch Arkaig gold.
+            </p>
+          </div>
+          <div class="flex flex-wrap items-center gap-2 font-mono text-xs shrink-0" role="group" aria-label="Filter historical figures">
+            <button type="button" onclick="filterFiguresRoll('all')" id="roll-filter-all" class="px-3.5 py-2 rounded-xl bg-amber-500 text-clydeslate-950 font-extrabold transition-all">All Six (6)</button>
+            <button type="button" onclick="filterFiguresRoll('custodians')" id="roll-filter-custodians" class="px-3.5 py-2 rounded-xl bg-clydeslate-850 text-clydemist-200 border border-white/15 hover:bg-clydeslate-800 font-bold transition-all">Custodians &amp; Healers (2)</button>
+            <button type="button" onclick="filterFiguresRoll('rivals')" id="roll-filter-rivals" class="px-3.5 py-2 rounded-xl bg-clydeslate-850 text-clydemist-200 border border-white/15 hover:bg-clydeslate-800 font-bold transition-all">Claimants, Rivals &amp; Spies (4)</button>
+          </div>
+        </div>
+
+        <div id="figures-roll-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4"></div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- 4. PRIMARY HISTORICAL FACT VS. UNRESOLVED MYSTERY LEDGER            -->
+    <!-- =================================================================== -->
+    <section id="fact-ledger" class="py-16 sm:py-20 border-b border-white/10 bg-clydeslate-900/75 scroll-mt-16">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+          <div class="space-y-3 max-w-2xl">
+            <span class="px-3 py-1 rounded-full bg-emerald-950/90 border border-emerald-400/40 text-emerald-300 font-mono text-[11px] font-bold uppercase tracking-wider">
+              Primary Record vs. Highland Debate // Archival Audit
+            </span>
+            <h2 class="font-display text-2xl sm:text-4xl font-bold text-white">
+              Coopered Casks, Stuart Papers &amp; Unresolved Questions
+            </h2>
+            <p class="font-serif text-sm sm:text-base text-clydemist-200 leading-relaxed">
+              Separating verified 18th-century naval and archival documentation (including why gold traveled in iron-hooped barrels rather than pirate chests) from the moral questions history still debates.
+            </p>
+          </div>
+          <div class="flex flex-wrap items-center gap-2 font-mono text-xs shrink-0" role="group" aria-label="Filter fact ledger">
+            <button type="button" onclick="filterFactLedger('all')" id="ledger-filter-all" class="px-3.5 py-2 rounded-xl bg-amber-500 text-clydeslate-950 font-extrabold transition-all">All (8)</button>
+            <button type="button" onclick="filterFactLedger('fact')" id="ledger-filter-fact" class="px-3.5 py-2 rounded-xl bg-clydeslate-850 text-emerald-300 border border-emerald-500/35 hover:bg-clydeslate-800 font-bold transition-all">Documented Record (5)</button>
+            <button type="button" onclick="filterFactLedger('craft')" id="ledger-filter-craft" class="px-3.5 py-2 rounded-xl bg-clydeslate-850 text-amber-300 border border-amber-500/35 hover:bg-clydeslate-800 font-bold transition-all">Craft, Debate &amp; Coda (3)</button>
+          </div>
+        </div>
+
+        <div id="fact-ledger-grid" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- 5. 3-PILLAR HISTORICAL MATRIX & PORCH COMPANION LINK                -->
+    <!-- =================================================================== -->
+    <section id="ledger-matrix" class="py-16 sm:py-20 border-b border-white/10 bg-clydeslate-950 scroll-mt-16">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
+        <div class="max-w-3xl space-y-3">
+          <span class="px-3 py-1 rounded-full bg-retinal-950 border border-retinal-400/40 text-retinal-300 font-mono text-[11px] font-bold uppercase tracking-wider">
+            Interactive Framework I // 3-Pillar Historical Matrix
+          </span>
+          <h2 class="font-display text-2xl sm:text-4xl font-bold text-white">
+            Seven Casks, Nine Winters &amp; The Last Blood Price
+          </h2>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+          <article class="p-6 sm:p-7 rounded-2xl bg-clydeslate-850/95 border retinal-border flex flex-col justify-between gap-5 shadow-xl">
+            <div class="space-y-4">
+              <div class="flex items-center justify-between gap-2">
+                <span class="px-2.5 py-1 rounded bg-retinal-950 border border-retinal-400/40 text-retinal-300 font-mono text-[10px] font-bold uppercase tracking-wider">PILLAR I // APR 30, 1746</span>
+                <i class="fa-solid fa-anchor text-retinal-400 text-lg" aria-hidden="true"></i>
+              </div>
+              <div>
+                <div class="text-2xl sm:text-3xl font-display font-extrabold text-retinal-400">7 Casks</div>
+                <div class="text-[11px] font-mono text-clydemist-400 mt-0.5">Le Mars &amp; La Bellone &bull; HMS Greyhound &bull; ~35,000 Coins</div>
+              </div>
+              <h3 class="font-display text-lg sm:text-xl font-bold text-white leading-snug">Coopered Oak Kegs on Arisaig Shingle</h3>
+              <p class="font-serif text-xs sm:text-sm text-slate-200 leading-relaxed">Two weeks after Culloden, French frigates landed seven iron-hooped coopered oak specie casks at Loch nan Uamh under Royal Navy cannon fire. One cask was plundered on the shore; six vanished beneath Loch Arkaig&rsquo;s pines.</p>
+            </div>
+            <blockquote class="p-3.5 rounded-xl bg-clydeslate-950/90 border-l-2 border-retinal-400 font-serif text-xs italic text-retinal-200">
+              &ldquo;One cask was plundered on the beach before the oars pulled clear / Six vanished up Loch Arkaig&rsquo;s pines through heather, sleet, and fear!&rdquo;
+            </blockquote>
+          </article>
+
+          <article class="p-6 sm:p-7 rounded-2xl bg-clydeslate-850/95 border retinal-border flex flex-col justify-between gap-5 shadow-xl">
+            <div class="space-y-4">
+              <div class="flex items-center justify-between gap-2">
+                <span class="px-2.5 py-1 rounded bg-retinal-950 border border-retinal-400/40 text-retinal-300 font-mono text-[10px] font-bold uppercase tracking-wider">PILLAR II // 1746&ndash;1755</span>
+                <i class="fa-solid fa-mountain text-retinal-400 text-lg" aria-hidden="true"></i>
+              </div>
+              <div>
+                <div class="text-2xl sm:text-3xl font-display font-extrabold text-retinal-400">9 Winters</div>
+                <div class="text-[11px] font-mono text-clydemist-400 mt-0.5">Cluny&rsquo;s Cage (Ben Alder) &bull; &pound;1,000 Bounty &bull; Dunkirk 1764</div>
+              </div>
+              <h3 class="font-display text-lg sm:text-xl font-bold text-white leading-snug">Did Cluny Rob a Prince or Feed the Clan?</h3>
+              <p class="font-serif text-xs sm:text-sm text-slate-200 leading-relaxed">After Cluny Castle burned, Ewen MacPherson hid nine winters in Badenoch. Accused of embezzlement by Bonnie Prince Charlie in 1755, Cluny died in deep poverty insisting the gold kept starving Highland families alive.</p>
+            </div>
+            <blockquote class="p-3.5 rounded-xl bg-clydeslate-950/90 border-l-2 border-retinal-400 font-serif text-xs italic text-retinal-200">
+              &ldquo;Did Cluny rob a royal prince or feed the hunted clan? / What worth is gold beside the blood of one true Highland man?&rdquo;
+            </blockquote>
+          </article>
+
+          <article class="p-6 sm:p-7 rounded-2xl bg-clydeslate-850/95 border retinal-border flex flex-col justify-between gap-5 shadow-xl">
+            <div class="space-y-4">
+              <div class="flex items-center justify-between gap-2">
+                <span class="px-2.5 py-1 rounded bg-retinal-950 border border-retinal-400/40 text-retinal-300 font-mono text-[10px] font-bold uppercase tracking-wider">PILLAR III // 1753 &amp; 1850s</span>
+                <i class="fa-solid fa-fire-flame-curved text-retinal-400 text-lg" aria-hidden="true"></i>
+              </div>
+              <div>
+                <div class="text-2xl sm:text-3xl font-display font-extrabold text-retinal-400">June 7, 1753</div>
+                <div class="text-[11px] font-mono text-clydemist-400 mt-0.5">Dr. Archibald Cameron &bull; Pickle the Spy &bull; 1850s Coin Find</div>
+              </div>
+              <h3 class="font-display text-lg sm:text-xl font-bold text-white leading-snug">The Healer&rsquo;s Lantern &amp; Unbroken Mystery</h3>
+              <p class="font-serif text-xs sm:text-sm text-slate-200 leading-relaxed">Betrayed by &ldquo;Pickle the Spy,&rdquo; humane physician Dr. Archibald Cameron became the last Jacobite executed for treason at Tyburn. A century later, 1850s woodmen found French gold in the roots&mdash;yet the burn keeps the rest.</p>
+            </div>
+            <blockquote class="p-3.5 rounded-xl bg-clydeslate-950/90 border-l-2 border-retinal-400 font-serif text-xs italic text-retinal-200">
+              &ldquo;Let the cold burn keep what the pines buried. All good myths need their mystery intact.&rdquo;
+            </blockquote>
+          </article>
+        </div>
+
+        <!-- Porch Co-Creation Companion Callout -->
+        <div class="rounded-3xl bg-gradient-to-br from-clydeslate-900 via-clydeslate-900 to-amber-950/30 border retinal-border p-6 sm:p-8 flex flex-col md:flex-row items-center justify-between gap-6 shadow-xl">
+          <div class="space-y-2 max-w-2xl">
+            <span class="font-mono text-[10px] uppercase tracking-widest text-amber-400 font-bold block">
+              Companion Highland Single // Suggested by @sarakdemir7987
+            </span>
+            <h3 class="font-display text-xl sm:text-2xl font-bold text-white">
+              Also Sparked on the Porch: <em>The Lintel of Fearn Abbey</em> (Single #09)
+            </h3>
+            <p class="font-serif text-sm text-clydemist-200 leading-relaxed">
+              Before sending over the four-era arc for <em>The Gold of Loch Arkaig</em>, channel regular <strong class="text-white">@sarakdemir7987</strong> pointed us toward Easter Ross and the dramatic 1742 collapse of Fearn Abbey&mdash;where Rev. Donald Ross braced the broken lintel stone with his own shoulder while parishioners escaped.
+            </p>
+          </div>
+          <a href="../the-lintel-of-fearn-abbey/" class="px-5 py-3 rounded-xl bg-amber-500 hover:bg-amber-400 text-clydeslate-950 font-mono text-xs font-extrabold inline-flex items-center gap-2 shadow-lg transition-all shrink-0">
+            <span>Explore Single #09 &rarr;</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- 6. 8 VISUAL STORY CHAPTERS & 24FPS CINEMA PREVIEW GALLERY           -->
+    <!-- =================================================================== -->
+    <section id="chronicle-arc" class="py-16 sm:py-20 border-b border-white/10 bg-clydeslate-900/60 scroll-mt-16">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+          <div class="space-y-3 max-w-3xl">
+            <span class="px-3 py-1 rounded-full bg-retinal-950 border border-retinal-400/40 text-retinal-300 font-mono text-[11px] font-bold uppercase tracking-wider">
+              Interactive Framework II // 8 Visual Story Chapters &amp; 24fps Film Stills
+            </span>
+            <h2 class="font-display text-2xl sm:text-4xl font-bold text-white">
+              Scene-by-Scene Visual Architecture (05:30)
+            </h2>
+            <p class="font-serif text-sm sm:text-base text-clydemist-200 leading-relaxed">
+              Preview eight curated stills extracted directly from the 67-scene 24fps music video (<strong class="text-amber-300">Coming Soon</strong>), rendered as a living 1753 Jacobite copperplate intaglio engraving washed with Prussian storm-indigo watercolor and hand-gilded metallic gold leaf. Click any frame to enlarge.
+            </p>
+          </div>
+          <span class="px-4 py-2 rounded-xl bg-amber-500/15 border border-amber-400/45 text-amber-300 font-mono text-xs font-extrabold inline-flex items-center gap-2 shrink-0 self-start md:self-auto">
+            <i class="fa-solid fa-film text-[11px]" aria-hidden="true"></i>
+            <span>Official Video Coming Soon</span>
+          </span>
+        </div>
+
+        <div id="story-chapters-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5"></div>
+
+        <!-- 4-Plate Visual Development Study Strip -->
+        <div class="pt-6 border-t border-white/10 space-y-4">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <h3 class="font-display text-lg sm:text-xl font-bold text-white">
+              Visual Development Archive &mdash; 4 Production Design Studies
+            </h3>
+            <span class="font-mono text-[11px] text-amber-300">Locked Film Style: Concept 4 &bull; 1753 Copperplate &amp; Prussian-Indigo Wash</span>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+            <article class="rounded-2xl overflow-hidden bg-clydeslate-900 border-2 border-amber-400/70 shadow-lg group">
+              <div class="relative aspect-video bg-black overflow-hidden cursor-pointer" onclick="openPlateLightbox('assets/stills/style-04-copperplate-indigo.webp', 'LOCKED FILM STYLE // Concept 4 — 1753 Jacobite Copperplate Engraving &amp; Prussian-Indigo Watercolor Wash')">
+                <img src="assets/stills/style-04-copperplate-indigo.webp" alt="Concept 4: 1753 Jacobite Copperplate Engraving and Prussian-Indigo Watercolor Wash" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy">
+                <span class="absolute top-2 left-2 px-2 py-0.5 rounded bg-amber-400 text-clydeslate-950 font-mono text-[9px] font-extrabold uppercase">LOCKED STYLE // CONCEPT 4</span>
+              </div>
+              <div class="p-4 space-y-1">
+                <h4 class="font-display text-sm font-bold text-white">1753 Copperplate &amp; Prussian Wash</h4>
+                <p class="font-serif text-xs text-clydemist-300 leading-relaxed">Selected intaglio linework with Prussian storm-indigo wash, sage peat, and hand-gilded metallic gold leaf.</p>
+              </div>
+            </article>
+            <article class="rounded-2xl overflow-hidden bg-clydeslate-900 border border-white/10 hover:border-retinal-400/50 transition-colors shadow-lg group">
+              <div class="relative aspect-video bg-black overflow-hidden cursor-pointer" onclick="openPlateLightbox('assets/stills/style-01-chiaroscuro.webp', 'ARCHIVAL STUDY // Concept 1 — Lochaber Chiaroscuro')">
+                <img src="assets/stills/style-01-chiaroscuro.webp" alt="Concept 1: Lochaber Chiaroscuro" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy">
+                <span class="absolute top-2 left-2 px-2 py-0.5 rounded bg-clydeslate-950/90 border border-amber-400/40 text-amber-300 font-mono text-[9px] font-bold uppercase">STUDY // CONCEPT 1</span>
+              </div>
+              <div class="p-4 space-y-1">
+                <h4 class="font-display text-sm font-bold text-white">Lochaber Chiaroscuro</h4>
+                <p class="font-serif text-xs text-clydemist-300 leading-relaxed">Candlelit tenebrist nocturnal cinema study contrasting deep pine shadow against warm brass lantern fire.</p>
+              </div>
+            </article>
+            <article class="rounded-2xl overflow-hidden bg-clydeslate-900 border border-white/10 hover:border-retinal-400/50 transition-colors shadow-lg group">
+              <div class="relative aspect-video bg-black overflow-hidden cursor-pointer" onclick="openPlateLightbox('assets/stills/style-02-bleach-bypass.webp', 'ARCHIVAL STUDY // Concept 2 — Bleach-Bypass Granite')">
+                <img src="assets/stills/style-02-bleach-bypass.webp" alt="Concept 2: Bleach-Bypass Granite" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy">
+                <span class="absolute top-2 left-2 px-2 py-0.5 rounded bg-clydeslate-950/90 border border-amber-400/40 text-amber-300 font-mono text-[9px] font-bold uppercase">STUDY // CONCEPT 2</span>
+              </div>
+              <div class="p-4 space-y-1">
+                <h4 class="font-display text-sm font-bold text-white">Bleach-Bypass Granite</h4>
+                <p class="font-serif text-xs text-clydemist-300 leading-relaxed">Stark desaturated Highland stone and cold rain palette testing silver-slate frost over Ben Alder crags.</p>
+              </div>
+            </article>
+            <article class="rounded-2xl overflow-hidden bg-clydeslate-900 border border-white/10 hover:border-retinal-400/50 transition-colors shadow-lg group">
+              <div class="relative aspect-video bg-black overflow-hidden cursor-pointer" onclick="openPlateLightbox('assets/stills/style-03-oil-canvas.webp', 'ARCHIVAL STUDY // Concept 3 — Highland Oil Canvas')">
+                <img src="assets/stills/style-03-oil-canvas.webp" alt="Concept 3: Highland Oil Canvas" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy">
+                <span class="absolute top-2 left-2 px-2 py-0.5 rounded bg-clydeslate-950/90 border border-amber-400/40 text-amber-300 font-mono text-[9px] font-bold uppercase">STUDY // CONCEPT 3</span>
+              </div>
+              <div class="p-4 space-y-1">
+                <h4 class="font-display text-sm font-bold text-white">Highland Oil Canvas</h4>
+                <p class="font-serif text-xs text-clydemist-300 leading-relaxed">Romantic 19th-century Scottish landscape painting study balancing warm heather ochres with sea-loch mist.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- 7. THE BARD'S STORY & COMPLETE VERIFIED LYRICS VAULT                -->
+    <!-- =================================================================== -->
+    <section class="py-16 sm:py-20 bg-clydeslate-950">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
+
+        <div class="p-6 sm:p-8 rounded-3xl bg-clydeslate-900/95 border retinal-border space-y-4 shadow-xl">
+          <div class="flex items-center gap-2 font-mono text-xs text-retinal-400 uppercase tracking-wider">
+            <i class="fa-solid fa-feather" aria-hidden="true"></i>
+            <span class="font-bold text-white">The Bard&rsquo;s Story &bull; &ldquo;All Good Myths Need Their Mystery Intact&rdquo;</span>
+          </div>
+          <div class="space-y-4">
+            <p class="font-serif text-sm sm:text-base text-slate-200 leading-relaxed">Suggested on the porch by repeat subscriber <strong class="text-white">@sarakdemir7987</strong> (who previously sparked <a href="../the-lintel-of-fearn-abbey/" class="text-amber-300 underline hover:text-amber-200"><em>The Lintel of Fearn Abbey</em></a>), <strong class="text-white">&ldquo;The Gold of Loch Arkaig&rdquo;</strong> explores Scotland&rsquo;s most enduring Jacobite mystery across nearly three centuries. On <strong class="text-white">April 30, 1746</strong>&mdash;just fourteen days after Culloden&mdash;the French ships <em>Mars</em> and <em>Bellone</em> landed seven iron-hooped casks of gold (~35,000 <em>Louis d&rsquo;or</em> coins) on the shingle at <strong class="text-white">Loch nan Uamh</strong> while battling Royal Navy warships in the narrows. One cask was plundered on the shore; six were carried inland and buried beneath the dark pines of <strong class="text-white">Loch Arkaig</strong>.</p>
+            <p class="font-serif text-sm sm:text-base text-slate-200 leading-relaxed">Entrusted to <strong class="text-white">Ewen MacPherson of Cluny</strong>, who lived hidden for nine winters inside his woven birch-and-turf <strong class="text-white">&ldquo;Cage&rdquo;</strong> on <strong class="text-white">Ben Alder</strong>, the vanishing of the gold triggered bitter accusations of theft from an exiled Bonnie Prince Charlie&mdash;even as Cluny swore the coins had gone to keep burnt-out Highland widows and hunted clansmen alive. Six years later, in <strong class="text-white">1753</strong>, gentle physician <strong class="text-white">Dr. Archibald Cameron</strong>&mdash;remembered for tending wounded men on both sides of the &rsquo;45&mdash;returned to Lochaber while the exiled court hunted for the hidden casks, only to be betrayed by &ldquo;Pickle the Spy&rdquo; and dragged to London&rsquo;s Tyburn gallows as the last Jacobite ever executed for treason.</p>
+            <p class="font-serif text-sm sm:text-base text-slate-200 leading-relaxed">From scattered French gold coins unearthed among Loch Arkaig&rsquo;s pine roots in the <strong class="text-white">1850s</strong> to a lone modern walker catching one fleeting glint in a tumbling mountain burn before peat water washes it away, the ballad honors a truth every Highlander understands: some treasures bought bread in the winter, and all good myths need their mystery intact.</p>
+          </div>
+        </div>
+
+        <div id="complete-lyrics" class="p-6 sm:p-8 lg:p-10 rounded-3xl bg-clydeslate-900/95 border-2 retinal-border space-y-6 shadow-2xl scroll-mt-24">
+          <div class="flex flex-wrap items-center justify-between gap-4 border-b border-white/10 pb-5">
+            <div>
+              <span class="font-mono text-[11px] uppercase tracking-wider text-retinal-400 font-bold block">Verified Publishing Text</span>
+              <h2 class="font-display text-2xl sm:text-3xl font-bold text-white">Complete Lyrics &mdash; The Gold of Loch Arkaig</h2>
+            </div>
+            <div class="flex flex-wrap items-center gap-2">
+              <button type="button" onclick="copyDedicatedLyrics()" id="btn-copy-dedicated-lyrics" class="px-4 py-2 rounded-xl bg-retinal-500 hover:bg-retinal-400 text-clydeslate-950 font-mono text-xs font-bold inline-flex items-center gap-2 shadow transition-all">
+                <i class="fa-regular fa-copy" aria-hidden="true"></i>
+                <span id="label-copy-dedicated">Copy Complete Lyrics</span>
+              </button>
+              <button type="button" onclick="window.openBardNoteModal && window.openBardNoteModal(this.dataset.song, 'Singles Vault', 17)" data-song="The Gold of Loch Arkaig" class="px-4 py-2 rounded-xl bg-amber-500/15 hover:bg-amber-500 text-amber-300 hover:text-clydeslate-950 border border-amber-400/50 font-mono text-xs font-bold inline-flex items-center gap-2 shadow transition-all">
+                <i class="fa-regular fa-envelope" aria-hidden="true"></i>
+                <span>Message the Bard</span>
+              </button>
+            </div>
+          </div>
+
+          <div id="lyrics-stanzas-grid" class="grid grid-cols-1 md:grid-cols-2 gap-4">
+            <div class="p-5 rounded-2xl bg-clydeslate-900/90 border border-white/10 space-y-1.5"><span class="text-retinal-400 font-mono text-xs font-bold uppercase tracking-wider block mb-2">[Verse 1]</span><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">Two weeks past dark Culloden Moor, two frigates rode the gale</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">While cannon from the Greyhound tore across each tattered sail</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">When seven chests of French gold crowns came crashing through the foam</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">At Loch nan Uamh&#x27;s shingle shore, too late to bring men home</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">One cask was plundered on the beach before the oars pulled clear</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">Six vanished up Loch Arkaig&#x27;s pines through heather, sleet, and fear!</div></div>
+            <div class="p-5 rounded-2xl bg-clydeslate-900/90 border border-white/10 space-y-1.5"><span class="text-retinal-400 font-mono text-xs font-bold uppercase tracking-wider block mb-2">[Chorus]</span><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">Guard well, guard well, you dark pine roots around Loch Arkaig&#x27;s shore!</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">Six iron chests of French gold crowns that kings will see no more!</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">Beneath the moss and pine</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">Did Cluny rob a royal prince or feed the hunted clan?</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">What worth is gold beside the blood of one true Highland man?</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">From Loch nan Uamh&#x27;s cannon smoke unto the Tyburn tree</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">The mountain keeps its iron oath and sets no secret free!</div></div>
+            <div class="p-5 rounded-2xl bg-clydeslate-900/90 border border-white/10 space-y-1.5"><span class="text-retinal-400 font-mono text-xs font-bold uppercase tracking-wider block mb-2">[Verse 2]</span><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">Nine winters up Ben Alder&#x27;s crag inside a woven cave</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">Old Cluny watched the redcoat files patrol an open grave</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">Down every glen the roof-trees burned, the bairns were blue with cold</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">While letters came from Paris courts demanding back their gold</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">Though Bonnie Charlie in his court cried thief across the sea</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">Did Cluny hoard a royal prize or keep the starving free?</div></div>
+            <div class="p-5 rounded-2xl bg-clydeslate-900/90 border border-white/10 space-y-1.5"><span class="text-retinal-400 font-mono text-xs font-bold uppercase tracking-wider block mb-2">[Chorus]</span><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">Guard well, guard well, you dark pine roots around Loch Arkaig&#x27;s shore!</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">Six iron chests of French gold crowns that kings will see no more!</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">Beneath the moss and pine</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">Did Cluny rob a royal prince or feed the hunted clan?</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">What worth is gold beside the blood of one true Highland man?</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">From Loch nan Uamh&#x27;s cannon smoke unto the Tyburn tree</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">The mountain keeps its iron oath and sets no secret free!</div></div>
+            <div class="p-5 rounded-2xl bg-clydeslate-900/90 border border-white/10 space-y-1.5"><span class="text-retinal-400 font-mono text-xs font-bold uppercase tracking-wider block mb-2">[Verse 3]</span><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">In seventeen and fifty-three when frost lay on the ferns</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">Good Doctor Cameron came back where dark Loch Arkaig turns</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">By hooded lantern through the woods he searched the mossy bank</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">A healer who had bound the wounds of every fallen rank</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">He carried mercy in his hands, no claymore, gun, or pike</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">Yet Pickle&#x27;s whisper sold his trail before the dawn could strike!</div></div>
+            <div class="p-5 rounded-2xl bg-clydeslate-900/90 border border-white/10 space-y-1.5"><span class="text-retinal-400 font-mono text-xs font-bold uppercase tracking-wider block mb-2">[Bridge]</span><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">They drew the gentle doctor south upon a London sledge</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">To pay the last blood price of all beside the gallows&#x27; edge!</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">A hundred winters passed away till woodmen cleared the glade</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">And eighteen-fifties Louis gold flashed bright beneath their spade!</div></div>
+            <div class="p-5 rounded-2xl bg-clydeslate-900/90 border border-white/10 space-y-1.5"><span class="text-retinal-400 font-mono text-xs font-bold uppercase tracking-wider block mb-2">[Chorus]</span><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">Guard well, guard well, you dark pine roots around Loch Arkaig&#x27;s shore!</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">Six iron chests of French gold crowns that kings will see no more!</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">Beneath the moss and pine</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">Did Cluny rob a royal prince or feed the hunted clan?</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">What worth is gold beside the blood of one true Highland man?</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">From Loch nan Uamh&#x27;s cannon smoke unto the Tyburn tree</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">The mountain keeps its iron oath and sets no secret free!</div></div>
+            <div class="p-5 rounded-2xl bg-clydeslate-900/90 border border-white/10 space-y-1.5"><span class="text-retinal-400 font-mono text-xs font-bold uppercase tracking-wider block mb-2">[Outro]</span><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">Today a walker climbs the glen beside a tumbling burn</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">His boot slips on the peaty bank where autumn brackens turn</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">One sudden glint of yellow gold shines upward through the spray</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">Then silt and amber mountain stream wash all that gleam away</div></div>
+            <div class="p-5 rounded-2xl bg-clydeslate-900/90 border border-white/10 space-y-1.5"><span class="text-retinal-400 font-mono text-xs font-bold uppercase tracking-wider block mb-2">[Spoken Outro]</span><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">Let the cold burn keep what the pines buried.</div><div class="font-serif text-sm sm:text-base text-slate-100 leading-relaxed">All good myths need their mystery intact.</div></div>
+          </div>
+
+          <div class="pt-4 border-t border-white/10 flex flex-wrap items-center justify-between gap-3 font-mono text-xs text-clydemist-400">
+            <span>&copy; 2026 The Shady River Bard / Shady River Homestead LLC. All rights reserved.</span>
+            <a href="../" class="text-retinal-400 hover:underline">&larr; Return to The Singles Vault (All 17 Singles)</a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- HIGH-RES PLATE LIGHTBOX MODAL -->
+  <div id="plate-lightbox" onclick="if(event.target === this) closePlateLightbox()" class="fixed inset-0 z-50 hidden bg-black/90 backdrop-blur-md flex items-center justify-center p-4" role="dialog" aria-modal="true" aria-label="High-Resolution Historical Plate Viewer">
+    <div class="relative max-w-5xl w-full space-y-3">
+      <div class="flex items-center justify-between gap-4">
+        <p id="lightbox-caption" class="font-mono text-xs sm:text-sm text-amber-200 font-semibold"></p>
+        <button type="button" onclick="closePlateLightbox()" class="px-3.5 py-1.5 rounded-lg bg-clydeslate-850 hover:bg-clydeslate-800 border border-white/20 text-white font-mono text-xs font-bold shrink-0">Close [Esc]</button>
+      </div>
+      <div class="rounded-2xl overflow-hidden border-2 retinal-border bg-black shadow-2xl">
+        <img id="lightbox-img" src="" alt="" class="w-full max-h-[82vh] object-contain mx-auto">
+      </div>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="border-t border-white/10 bg-clydeslate-900/95 py-10 px-4">
+    <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4 font-mono text-xs text-clydemist-400">
+      <div class="flex items-center gap-3">
+        <img src="../../assets/images/logo-mark.webp" alt="The Shady River Bard" class="w-8 h-8 rounded-lg border border-retinal-400/40">
+        <span>The Shady River Bard &bull; Singles Vault #17 &bull; Official Music Video Coming Soon</span>
+      </div>
+      <div class="flex flex-wrap items-center gap-4">
+        <a href="../" class="hover:text-retinal-400 transition-colors">Singles Vault (17)</a>
+        <a href="../../vault/" class="hover:text-retinal-400 transition-colors">Album Vault</a>
+        <a href="../../practice.html" class="hover:text-retinal-400 transition-colors">Practice Studio</a>
+        <a href="../../" class="hover:text-retinal-400 transition-colors">Home</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- SCRIPTS -->
+  <script src="../../assets/js/a11y.js"></script>
+  <script src="../data/singles-data.js?v=20261228_17"></script>
+  <script>
+    (function() {
+      const HERO_STILLS = [
+  {
+    "src": "assets/art/the-gold-of-loch-arkaig-cover.webp",
+    "full": "assets/art/the-gold-of-loch-arkaig-cover.webp",
+    "label": "1753 • Dark Scots Pines Beside Loch Arkaig, Lochaber",
+    "caption": "Dr. Archibald Cameron's Hooded Lantern Illuminating a Half-Buried 1746 Coopered Oak Specie Cask & French Louis d'or Coins Beside Witness Dog Dougal",
+    "thumb_label": "Lantern & Cask"
+  },
+  {
+    "src": "assets/art/the-gold-of-loch-arkaig-banner.webp",
+    "full": "assets/art/the-gold-of-loch-arkaig-banner.webp",
+    "label": "April 30, 1746 • Loch nan Uamh Shingle Shore, Arisaig",
+    "caption": "Fourteen Days After Culloden: Hauling Iron-Hooped French Gold Casks Ashore While Le Mars & La Bellone Exchange Broadsides With HMS Greyhound",
+    "thumb_label": "Loch nan Uamh"
+  },
+  {
+    "src": "assets/stills/film-s23-clunys-cage-ben-alder.webp",
+    "full": "assets/stills/film-s23-clunys-cage-ben-alder.webp",
+    "label": "1746–1755 • High on Ben Alder, Badenoch",
+    "caption": "Ewen MacPherson of Cluny Enduring Nine Winters Inside His Woven Birch-and-Turf 'Cage' Above Redcoat Patrols",
+    "thumb_label": "Cluny's Cage"
+  },
+  {
+    "src": "assets/stills/film-s47-1850s-spade-louis-gold.webp",
+    "full": "assets/stills/film-s47-1850s-spade-louis-gold.webp",
+    "label": "1850s • Loch Arkaig Woods, Clan Cameron Country",
+    "caption": "A Hundred Winters Later: Woodmen Clearing Pine Roots Turn Up Genuine 18th-Century French Louis d'or Gold Coins Beneath the Spade",
+    "thumb_label": "1850s Coins"
+  },
+  {
+    "src": "assets/stills/film-s58-burn-glint-of-gold.webp",
+    "full": "assets/stills/film-s58-burn-glint-of-gold.webp",
+    "label": "Today • A Tumbling Mountain Burn in Lochaber",
+    "caption": "One Fleeting Glint of French Gold Through Stream Spray Before Amber Silt Folds Back Over the Mystery",
+    "thumb_label": "Highland Burn"
+  }
+];
+      const CHAPTERS = [
+  {
+    "id": "ch-1",
+    "num": "01",
+    "nav_label": "1. Seven Casks (1746)",
+    "folio_header": "CHAPTER I // APRIL 30, 1746 • LOCH NAN UAMH",
+    "title": "Seven Casks Too Late: The Battle of Loch nan Uamh",
+    "classification": "Documented Fact",
+    "classification_tone": "emerald",
+    "drop_lead": "On April 16, 1746, the Jacobite army shattered in under an hour on Culloden Moor. Fourteen days later—unaware that the rising was already dead—two heavily armed French privateer frigates out of Nantes, Le Mars (32 guns) and La Bellone (36 guns), dropped anchor in Loch nan Uamh ('Loch of the Caves', pronounced 'Lokh nan OO-av') on the wild Arisaig coast.",
+    "body_paragraphs": [
+      "Deep in their holds sat a massive Franco-Spanish war subsidy worth roughly 1,200,000 livres—approximately 35,000 gold Louis d'or and Spanish doubloons—packed inside seven iron-hooped coopered oak casks. Almost immediately after the heavy kegs were rowed ashore onto the black shingle beach, three Royal Navy warships—HMS Greyhound, HMS Baltimore, and HMS Terror—cornered the French frigates in the sea-loch narrows. In a fierce multi-hour cannon duel through rolling sea-mist, Le Mars and La Bellone fought off the British squadron and escaped out to sea carrying fleeing Jacobite leaders, though leaving Bonnie Prince Charlie behind.",
+      "Amid the gunfire and chaos on the beach, one of the seven casks was broken open or seized by armed men aligned with Coll MacDonell of Barrisdale. The remaining six casks were hauled overland across steep mountain passes into Lochaber and buried in secret caches around the dark Scots pines of Loch Arkaig ('Lokh ARK-ig'), overseen initially by the Prince's secretary John Murray of Broughton and Dr. Archibald Cameron."
+    ],
+    "primary_source_box": {
+      "badge": "LYRIC ECHO // VERSE 1",
+      "quote": "Two weeks past dark Culloden Moor, two frigates rode the gale\nWhile cannon from the Greyhound tore across each tattered sail\nOne cask was plundered on the beach before the oars pulled clear\nSix vanished up Loch Arkaig's pines through heather, sleet, and fear!"
+    },
+    "plate_primary": "assets/stills/film-s08-greyhound-broadside.webp",
+    "plate_primary_caption": "HMS Greyhound Exchanging Cannon Fire With Le Mars & La Bellone in Loch nan Uamh",
+    "plate_secondary": "assets/stills/film-s15-six-casks-pine-roots.webp",
+    "plate_secondary_caption": "Six Iron-Hooped Oak Casks Buried Beneath Loch Arkaig's Dark Pine Roots",
+    "notes_title": "Primary Naval & Specie Notes",
+    "notes": [
+      {
+        "tag": "WHY COOPERED CASKS, NOT PIRATE CHESTS?",
+        "heading": "18th-Century Naval Specie Kegs (75–90 lbs Each)",
+        "text": "Murray of Broughton's Memorials and The Lyon in Mourning explicitly record 'seven casks.' Navies shipped gold coin in iron-hooped oak barrels because arched staves stayed watertight in surf, resisted splitting on rocky shingle, and balanced cleanly in pairs on Highland pack-pony saddles."
+      },
+      {
+        "tag": "GAELIC PRONUNCIATION GUIDE",
+        "heading": "Loch nan Uamh • Loch Arkaig • Cluny",
+        "text": "Loch nan Uamh ('Loch of the Caves', where Charles first landed in July 1745 and escaped in Sept 1746) is pronounced 'Lokh nan OO-av'; Loch Arkaig is 'Lokh ARK-ig'; Cluny MacPherson is 'KLOO-nee.'"
+      }
+    ]
+  },
+  {
+    "id": "ch-2",
+    "num": "02",
+    "nav_label": "2. Cluny's Cage (1746–55)",
+    "folio_header": "CHAPTER II // 1746 – 1755 • BEN ALDER, BADENOCH",
+    "title": "Nine Winters in 'Cluny's Cage': Thief or Shepherd?",
+    "classification": "Enduring Historical Debate",
+    "classification_tone": "amber",
+    "drop_lead": "When Murray of Broughton was captured by government troops and turned King's Evidence to save his own neck, custody of the buried Loch Arkaig caches passed to Ewen MacPherson of Cluny (1706–1764), Chief of Clan MacPherson.",
+    "body_paragraphs": [
+      "Hanoverian troops torched Cluny Castle in June 1746. Rather than surrender or immediately flee to France, Cluny stayed in his own Badenoch mountains for nine straight winters (1746–1755) despite a £1,000 bounty on his head and permanent Redcoat garrisons patrolling his glens. His most famous refuge high on the granite crags of Ben Alder—immortalized in Jacobite eyewitness memoirs and later by Robert Louis Stevenson in Kidnapped—was 'Cluny's Cage,' an ingenious two-story hideout woven into living birch, holly, turf, and tilted boulders where hearth smoke dispersed invisibly against the grey rock.",
+      "Living penniless and bitter on the Continent, Bonnie Prince Charlie sent repeated couriers demanding every coin of the Loch Arkaig hoard to fund new intrigues and court expenses. When Cluny finally obeyed orders to cross to France in 1755 and could not produce the full 27,000+ Louis d'or entrusted to him, the Prince angrily accused him of embezzlement. Cluny maintained until his impoverished death at Dunkirk in 1764 that while sums had gone to failed couriers and plots, vast amounts had bled out coin by coin to keep burned-out clansmen, widows, and starving families alive through the ruthless post-Culloden winters."
+    ],
+    "primary_source_box": {
+      "badge": "LYRIC ECHO // VERSE 2 & CHORUS",
+      "quote": "Nine winters up Ben Alder's crag inside a woven cave\nOld Cluny watched the redcoat files patrol an open grave\nThough Bonnie Charlie in his court cried thief across the sea\nDid Cluny hoard a royal prize or keep the starving free?"
+    },
+    "plate_primary": "assets/stills/film-s23-clunys-cage-ben-alder.webp",
+    "plate_primary_caption": "Ewen MacPherson of Cluny Inside His Woven Birch-and-Turf Cage on Ben Alder",
+    "plate_secondary": "assets/stills/film-s32-winter-bothy-oatmeal.webp",
+    "plate_secondary_caption": "Coin by Coin: Sustaining Burned-Out Highland Families Through Starving Winters",
+    "notes_title": "The Moral Question in the Stuart Papers",
+    "notes": [
+      {
+        "tag": "WINDSOR CASTLE ARCHIVES",
+        "heading": "Angry Letters vs. Impoverished Exile",
+        "text": "The Stuart Papers preserve Bonnie Prince Charlie's bitter accusations—yet the undeniable historical fact that Cluny MacPherson died in extreme poverty in Dunkirk (1764) strongly undercuts the charge that he stole a fortune for himself."
+      },
+      {
+        "tag": "SEPTEMBER 1746 SHELTER",
+        "heading": "Where the Prince Himself Hid",
+        "text": "Before escaping Scotland from Loch nan Uamh in September 1746, Prince Charles Edward Stuart himself sheltered safely inside Cluny's Cage on Ben Alder for nearly two weeks."
+      }
+    ]
+  },
+  {
+    "id": "ch-3",
+    "num": "03",
+    "nav_label": "3. Dr. Cameron (1753)",
+    "folio_header": "CHAPTER III // MARCH – JUNE 7, 1753 • LOCHABER TO TYBURN",
+    "title": "The Healer's Lantern & Pickle the Spy's Betrayal",
+    "classification": "Documented Fact",
+    "classification_tone": "emerald",
+    "drop_lead": "Of all the tragedies bound to the Loch Arkaig gold, none pierced Highland memory deeper than the fate of Dr. Archibald Cameron of Lochiel (1707–1753)—younger brother of 'The Gentle Lochiel' and a university-trained physician who had studied medicine at Edinburgh, Glasgow, Paris, and Leiden.",
+    "body_paragraphs": [
+      "Archibald had originally advised against launching the 1745 Rising without firm French military backing, yet served loyally beside his brother as clan officer and field surgeon—winning lasting admiration from Jacobites and Hanoverians alike for tending wounded Redcoat prisoners with the exact same mercy he showed his own clansmen.",
+      "Sent back covertly to Scotland in 1749 (drawing 6,000 Louis d'or from Cluny) and again during the ill-fated Elibank Plot of 1752–1753 amid renewed quarrels over the hidden Loch Arkaig casks, Dr. Cameron moved by night through the Highlands. Every step of the conspiracy was secretly sold to London by Alastair Ruadh MacDonell of Glengarry—unmasked by historian Andrew Lang in 1897 as Hanoverian double agent 'Pickle the Spy.' Betrayed near Glenbuckie in March 1753, denied a trial under the 1746 Act of Attainder, and dragged on a wooden sledge to Tyburn on June 7, 1753 despite his wife Jean's desperate pleas to King George II, Dr. Cameron died as the very last Jacobite ever executed for high treason."
+    ],
+    "primary_source_box": {
+      "badge": "LYRIC ECHO // VERSE 3 & BRIDGE",
+      "quote": "By hooded lantern through the woods he searched the mossy bank\nA healer who had bound the wounds of every fallen rank\nHe carried mercy in his hands, no claymore, gun, or pike\nYet Pickle's whisper sold his trail before the dawn could strike!"
+    },
+    "plate_primary": "assets/stills/film-s40-cameron-hooded-lantern.webp",
+    "plate_primary_caption": "1753: Dr. Archibald Cameron Searching the Mossy Pine Bank by Hooded Lantern",
+    "plate_secondary": "assets/stills/film-s44-tyburn-wooden-sledge.webp",
+    "plate_secondary_caption": "June 7, 1753: Drawn South on a Wooden Hurdle Sledge to Tyburn Gallows",
+    "notes_title": "Primary 1753 Documentation",
+    "notes": [
+      {
+        "tag": "UNMASKED IN 1897",
+        "heading": "Alastair Ruadh MacDonell ('Pickle the Spy')",
+        "text": "Using British State Papers, historian Andrew Lang proved that the trusted Highland chief Glengarry was secretly reporting directly to Henry Pelham's government in London under the codename 'Pickle.'"
+      },
+      {
+        "tag": "PUBLIC MOURNING IN LONDON",
+        "heading": "The Last Jacobite Executed for Treason",
+        "text": "Even many Hanoverian Londoners were horrified by the 1753 execution of a humane doctor seven years after Culloden—widely viewed as a grim warning to anyone still reaching for the Loch Arkaig gold."
+      }
+    ]
+  },
+  {
+    "id": "ch-4",
+    "num": "04",
+    "nav_label": "4. 1850s & Today",
+    "folio_header": "CHAPTER IV // THE 1850s & MODERN LOCHABER",
+    "title": "Burnt Pine Roots & Keeping the Mystery Intact",
+    "classification": "Local Record & Poetic Coda",
+    "classification_tone": "sky",
+    "drop_lead": "Even across the surviving Stuart Papers in the Royal Archives at Windsor Castle, partial receipts and angry 1750s correspondence leave thousands of French gold crowns unaccounted for—fueling generations of Lochaber searches.",
+    "body_paragraphs": [
+      "Around the 1850s, a century after Culloden, Lochaber and Clan Cameron histories record that local woodmen clearing timber near Loch Arkaig turned up a genuine scatter of 18th-century French gold Louis d'or coins—traditionally described as emerging from burnt or upturned pine roots. The find reignited Victorian treasure fever across the glen, yet no main hoard ever yielded to the spade.",
+      "Honoring subscriber @sarakdemir7987's closing vision, the ballad ends not with a Hollywood treasure chest pried from the dirt, but with a modern walker's boot slipping on a peaty Highland burn bank. For half a heartbeat, yellow French gold flashes upward through the spray—before cold mountain stream and amber silt fold back over it, leaving the secret to the mountains that paid for it in blood."
+    ],
+    "primary_source_box": {
+      "badge": "LYRIC ECHO // OUTRO & SPOKEN CODA",
+      "quote": "One sudden glint of yellow gold shines upward through the spray\nThen silt and amber mountain stream wash all that gleam away\nLet the cold burn keep what the pines buried.\nAll good myths need their mystery intact."
+    },
+    "plate_primary": "assets/stills/film-s47-1850s-spade-louis-gold.webp",
+    "plate_primary_caption": "The 1850s: Genuine French Louis d'or Gold Coins Flashing Beneath Woodmen's Spades",
+    "plate_secondary": "assets/stills/film-s58-burn-glint-of-gold.webp",
+    "plate_secondary_caption": "Modern Lochaber: One Fleeting Glint Returning Safely Beneath Amber Stream Water",
+    "notes_title": "Porch Co-Creation & Companion Highland Chronicle",
+    "notes": [
+      {
+        "tag": "SUBSCRIBER SPARK // @SARAKDEMIR7987",
+        "heading": "Companion Follow-Up to 'The Lintel of Fearn Abbey'",
+        "text": "Repeat porch regular @sarakdemir7987 suggested both 'The Lintel of Fearn Abbey' (Single #09) and this exact four-era narrative arc for 'The Gold of Loch Arkaig'—including its hushed final coda."
+      },
+      {
+        "tag": "WHAT REMAINS UNACCOUNTED",
+        "heading": "Bread in Winter or Gold Beneath the Peat?",
+        "text": "Between Cluny's emergency relief, failed plots, Murray's confessions, and the 1850s pine-root coins, the Loch Arkaig treasure remains Scotland's most haunting blend of documented tragedy and unbroken mystery."
+      }
+    ]
+  }
+];
+      const FIGURES_ROLL = [
+  {
+    "name": "Ewen MacPherson of Cluny (1706–1764)",
+    "dates": "Clan MacPherson Chief • 1746–1755",
+    "group": "custodians",
+    "outcome": "9 Winters in the Cage",
+    "tone": "amber",
+    "summary": "Entrusted with the hidden Loch Arkaig gold after Murray's capture. Hid nine years on Ben Alder with a £1,000 bounty on his head; accused of theft by Bonnie Prince Charlie in 1755, yet died impoverished in Dunkirk insisting he spent the gold sustaining starving clansfolk."
+  },
+  {
+    "name": "Dr. Archibald Cameron of Lochiel (1707–1753)",
+    "dates": "Physician & Officer • Executed June 7, 1753",
+    "group": "custodians",
+    "outcome": "Last Jacobite Executed",
+    "tone": "rose",
+    "summary": "University-trained physician and younger brother of 'The Gentle Lochiel.' Revered for treating wounded Redcoats and Highlanders alike; returned to Lochaber in 1753, betrayed by 'Pickle the Spy,' and hanged at Tyburn as the final Jacobite executed for high treason."
+  },
+  {
+    "name": "John Murray of Broughton (1718–1777)",
+    "dates": "Prince's Secretary • 1746",
+    "group": "rivals",
+    "outcome": "Turned King's Evidence",
+    "tone": "sky",
+    "summary": "Oversaw the initial burial of the six casks around Loch Arkaig and Glen Mallie in May 1746 before his capture. Turned informer for the Hanoverian Crown to save his life—and left Memorials explicitly documenting the 'seven casks' of French gold."
+  },
+  {
+    "name": "Coll MacDonell of Barrisdale (1698–1750)",
+    "dates": "Loch nan Uamh Shore • April 30, 1746",
+    "group": "rivals",
+    "outcome": "Seized the 7th Cask",
+    "tone": "amber",
+    "summary": "In the smoke and confusion of HMS Greyhound's attack on Loch nan Uamh, armed men aligned with Barrisdale broke open or seized one of the seven landed casks right on the shingle beach before the other six vanished inland."
+  },
+  {
+    "name": "Alastair Ruadh MacDonell of Glengarry (1725–1761)",
+    "dates": "Double Agent • 'Pickle the Spy'",
+    "group": "rivals",
+    "outcome": "Unmasked in 1897",
+    "tone": "rose",
+    "summary": "Trusted Highland chief secretly feeding intelligence on the 1752–1753 Elibank Plot and Loch Arkaig gold searches directly to London's Hanoverian ministers—proven by historian Andrew Lang from British State Papers in 1897."
+  },
+  {
+    "name": "Prince Charles Edward Stuart (1720–1788)",
+    "dates": "Exiled Claimant • Paris & Rome",
+    "group": "rivals",
+    "outcome": "Demanded the Hoard",
+    "tone": "sky",
+    "summary": "Sheltered inside Cluny's Cage on Ben Alder in September 1746 before escaping to France. From bitter Continental exile, he sent repeated demands for every remaining Louis d'or, eventually accusing loyal Cluny MacPherson of theft."
+  }
+];
+      const FACT_LEDGER = [
+  {
+    "category": "fact",
+    "badge": "Documented Fact",
+    "element": "April 30, 1746 Landing of 7 Casks at Loch nan Uamh",
+    "notes": "Confirmed by French privateer logs, Murray of Broughton's Memorials, and Royal Navy records (HMS Greyhound, Baltimore, Terror): Le Mars and La Bellone landed ~1,200,000 livres (~35,000 French Louis d'or and Spanish gold coins) fourteen days after Culloden."
+  },
+  {
+    "category": "craft",
+    "badge": "18th-C. Naval Practice",
+    "element": "Why Iron-Hooped Coopered Oak Casks Instead of Pirate Chests?",
+    "notes": "Primary accounts explicitly call them 'seven casks.' Heavy gold specie (75–90 lbs per 5,000-coin container) was shipped in arched coopered oak kegs because barrels stayed watertight in cold surf, didn't shatter at box corners on rocky shingle, and balanced cleanly in pairs on Highland pack-pony saddles."
+  },
+  {
+    "category": "fact",
+    "badge": "Documented Fact",
+    "element": "1 Cask Plundered on the Beach; 6 Buried Around Loch Arkaig",
+    "notes": "Amid chaos on the Arisaig shingle, men aligned with Coll MacDonell of Barrisdale seized one cask (part later recovered under threat), while six casks were hauled inland into Clan Cameron country around Loch Arkaig and Glen Mallie."
+  },
+  {
+    "category": "fact",
+    "badge": "Documented Fact",
+    "element": "Cluny MacPherson's 9 Winters in 'Cluny's Cage' (1746–1755)",
+    "notes": "After Cluny Castle was burned in June 1746, Cluny evaded a £1,000 bounty and Redcoat garrisons for nine full years in Badenoch—sheltering even Prince Charles in his woven birch-and-holly hideout on Ben Alder in September 1746."
+  },
+  {
+    "category": "craft",
+    "badge": "Enduring Historical Debate",
+    "element": "Did Cluny Embezzle the Gold or Feed Starving Clansfolk?",
+    "notes": "The Stuart Papers at Windsor Castle record Prince Charles's bitter accusations of theft; Cluny swore the funds kept destitute Highland widows, fugitives, and couriers alive. Because Cluny died in deep poverty at Dunkirk in 1764, the ballad leaves the moral verdict honestly before the listener."
+  },
+  {
+    "category": "fact",
+    "badge": "Documented Fact",
+    "element": "Dr. Archibald Cameron Betrayed by 'Pickle' & Executed (June 7, 1753)",
+    "notes": "Captured near Glenbuckie in March 1753 after double agent Alastair Ruadh MacDonell of Glengarry ('Pickle the Spy') informed on the plot, the humane physician was drawn on a hurdle to Tyburn—the last Jacobite ever executed for treason."
+  },
+  {
+    "category": "fact",
+    "badge": "Documented Local Record",
+    "element": "1850s Discovery of French Gold Coins Near Loch Arkaig",
+    "notes": "19th-century Lochaber and Clan Cameron histories record local woodmen unearthing genuine French Louis d'or gold coins among pine roots near Loch Arkaig—reigniting Victorian hunts though no main cache was ever officially recovered."
+  },
+  {
+    "category": "craft",
+    "badge": "Poetic Coda (@sarakdemir7987)",
+    "element": "A Modern Walker Catching One Glint in a Mountain Burn",
+    "notes": "Inspired directly by @sarakdemir7987's porch brief, the closing stanza lets amber peat-water fold back over a single gleaming coin—honoring the Highland truth that all good myths need their mystery intact."
+  }
+];
+      const STORY_CHAPTERS = [
+  {
+    "time": "0:00 – 0:30",
+    "scenes": "S01 – S06",
+    "title": "I. Fog Over Loch nan Uamh & Mapmaker's Folio",
+    "still": "assets/stills/film-s01-loch-nan-uamh-frigates.webp",
+    "note": "Copperplate fog parts over Arisaig as Le Mars and La Bellone drop anchor beside Dougal's watchful vigil on the wet basalt ridge."
+  },
+  {
+    "time": "0:30 – 1:02",
+    "scenes": "S07 – S13",
+    "title": "II. Greyhound's Broadside & Seven Casks Ashore",
+    "still": "assets/stills/film-s10-seven-casks-shore.webp",
+    "note": "Cannon flashes tear the sea-loch mist; one iron-hooped cask is pried open on the shingle while pack-ponies haul six inland through sleet."
+  },
+  {
+    "time": "1:02 – 1:43",
+    "scenes": "S14 – S22",
+    "title": "III. Guard Well, You Dark Pine Roots",
+    "still": "assets/stills/film-s15-six-casks-pine-roots.webp",
+    "note": "Driving 96 BPM duet chorus: six coopered casks buried beneath ancient Loch Arkaig pine roots as Highland smallpipes and fiddle surge."
+  },
+  {
+    "time": "1:43 – 2:14",
+    "scenes": "S23 – S28",
+    "title": "IV. Nine Winters in Cluny's Cage",
+    "still": "assets/stills/film-s27-paris-wax-letter.webp",
+    "note": "High on Ben Alder, Cluny watches Redcoat patrols below while wax-sealed accusations arrive from Paris—contrasted with winter oatmeal shared in burned glens."
+  },
+  {
+    "time": "2:14 – 2:56",
+    "scenes": "S29 – S36",
+    "title": "V. Bread in the Winter & Fiddle Lament",
+    "still": "assets/stills/film-s32-winter-bothy-oatmeal.webp",
+    "note": "Cross-section of buried casks beneath emerald moss, defiant Highland vigil, and a soaring 96 BPM pinewood fiddle solo bridging into 1753."
+  },
+  {
+    "time": "2:56 – 3:27",
+    "scenes": "S37 – S43",
+    "title": "VI. 1753: Dr. Cameron's Hooded Lantern",
+    "still": "assets/stills/film-s40-cameron-hooded-lantern.webp",
+    "note": "Humane physician Dr. Archibald Cameron unrolls his leather surgeon's kit by lantern light—before Pickle the Spy's shadow betrays his trail at dawn."
+  },
+  {
+    "time": "3:27 – 3:50",
+    "scenes": "S44 – S47",
+    "title": "VII. The Sledge to Tyburn & 1850s Spade",
+    "still": "assets/stills/film-s44-tyburn-wooden-sledge.webp",
+    "note": "Drawn south to London's Tyburn gallows on June 7, 1753, then leaping a century forward as woodmen uncover gleaming Louis d'or among burnt roots."
+  },
+  {
+    "time": "3:50 – 5:30",
+    "scenes": "S48 – S66",
+    "title": "VIII. The Modern Burn & Unbroken Mystery",
+    "still": "assets/stills/film-s58-burn-glint-of-gold.webp",
+    "note": "Final full-duet chorus gives way to a modern walker and happy Dougal climbing an autumn burn—one brief gold glint washed safely back into legend."
+  }
+];
+
+      let currentHeroIdx = 0;
+      let currentSpreadIdx = 0;
+      let currentReaderMode = 'chronicle';
+
+      function escapeHtml(s) {
+        return String(s || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&#39;');
+      }
+
+      function tonePillClass(tone) {
+        if (tone === 'emerald') return 'bg-emerald-950/90 border-emerald-400/45 text-emerald-300';
+        if (tone === 'rose') return 'bg-rose-950/90 border-rose-400/45 text-rose-300';
+        if (tone === 'sky') return 'bg-sky-950/90 border-sky-400/45 text-sky-300';
+        return 'bg-amber-950/90 border-amber-400/45 text-amber-300';
+      }
+
+      function renderHeroStills() {
+        const mainImg = document.getElementById('hero-main-img');
+        const lbl = document.getElementById('hero-still-label');
+        const cap = document.getElementById('hero-still-caption');
+        const thumbs = document.getElementById('hero-still-thumbs');
+        const cur = HERO_STILLS[currentHeroIdx];
+        if (mainImg) { mainImg.src = cur.src; mainImg.alt = cur.caption; }
+        if (lbl) lbl.textContent = cur.label;
+        if (cap) cap.textContent = cur.caption;
+        if (thumbs) {
+          thumbs.innerHTML = HERO_STILLS.map((s, i) => `
+            <button type="button" onclick="selectHeroStill(${i})" class="rounded-lg overflow-hidden border ${i === currentHeroIdx ? 'border-amber-400 ring-1 ring-amber-400' : 'border-white/10 opacity-70 hover:opacity-100'} transition-all text-left bg-black">
+              <img src="${escapeHtml(s.src)}" alt="${escapeHtml(s.thumb_label)}" class="w-full aspect-video object-cover">
+              <span class="block px-1 py-0.5 font-mono text-[9px] text-center truncate ${i === currentHeroIdx ? 'text-amber-300 font-bold' : 'text-clydemist-400'}">${escapeHtml(s.thumb_label)}</span>
+            </button>
+          `).join('');
+        }
+      }
+
+      window.selectHeroStill = function(idx) {
+        currentHeroIdx = idx;
+        renderHeroStills();
+      };
+
+      window.openHeroLightbox = function() {
+        const cur = HERO_STILLS[currentHeroIdx];
+        openPlateLightbox(cur.full || cur.src, cur.label + ' — ' + cur.caption);
+      };
+
+      function renderScrollingChronicle() {
+        const rail = document.getElementById('chronicle-rail-nav');
+        const stream = document.getElementById('chronicle-chapters-stream');
+        if (!rail || !stream) return;
+
+        rail.innerHTML = CHAPTERS.map((c, i) => `
+          <a href="#${c.id}" class="rail-item ${i === 0 ? 'active' : ''} block px-3 py-2 rounded-xl border border-white/10 text-clydemist-300 hover:text-white transition-all">
+            <span class="text-[10px] text-amber-400 font-bold block">Ch. ${c.num}</span>
+            <span class="truncate block">${escapeHtml(c.nav_label.replace(/^\d+\.\s*/, ''))}</span>
+          </a>
+        `).join('');
+
+        stream.innerHTML = CHAPTERS.map((ch, i) => `
+          <article id="${ch.id}" data-chapter-idx="${i}" class="p-6 sm:p-8 rounded-3xl bg-clydeslate-950/90 border retinal-border space-y-6 shadow-xl scroll-mt-24">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b border-white/10 pb-4">
+              <span class="font-mono text-xs text-amber-400 font-bold uppercase tracking-wider">${escapeHtml(ch.folio_header)}</span>
+              <span class="px-2.5 py-0.5 rounded-full border font-mono text-[10px] font-bold uppercase ${tonePillClass(ch.classification_tone)}">${escapeHtml(ch.classification)}</span>
+            </div>
+            <h3 class="font-display text-2xl sm:text-3xl font-extrabold text-white leading-tight">${escapeHtml(ch.title)}</h3>
+
+            <div class="grid grid-cols-1 sm:grid-cols-12 gap-3">
+              <div class="sm:col-span-7 rounded-2xl overflow-hidden bg-black border border-amber-400/40 cursor-pointer group" onclick="openPlateLightbox('${escapeHtml(ch.plate_primary)}', '${escapeHtml(ch.plate_primary_caption)}')">
+                <div class="aspect-video overflow-hidden"><img src="${escapeHtml(ch.plate_primary)}" alt="${escapeHtml(ch.plate_primary_caption)}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy"></div>
+                <div class="p-2.5 bg-clydeslate-900 font-mono text-[10px] text-amber-200">${escapeHtml(ch.plate_primary_caption)}</div>
+              </div>
+              <div class="sm:col-span-5 rounded-2xl overflow-hidden bg-black border border-white/15 cursor-pointer group flex flex-col justify-between" onclick="openPlateLightbox('${escapeHtml(ch.plate_secondary)}', '${escapeHtml(ch.plate_secondary_caption)}')">
+                <div class="aspect-video overflow-hidden"><img src="${escapeHtml(ch.plate_secondary)}" alt="${escapeHtml(ch.plate_secondary_caption)}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy"></div>
+                <div class="p-2.5 bg-clydeslate-900 font-mono text-[10px] text-clydemist-300 flex-grow">${escapeHtml(ch.plate_secondary_caption)}</div>
+              </div>
+            </div>
+
+            <div class="space-y-4">
+              <p class="chronicle-dropcap font-serif text-base sm:text-lg text-amber-50 leading-relaxed">${escapeHtml(ch.drop_lead)}</p>
+              ${(ch.body_paragraphs || []).map(p => `<p class="font-serif text-sm sm:text-base text-slate-200 leading-relaxed">${escapeHtml(p)}</p>`).join('')}
+            </div>
+
+            <div class="p-4 sm:p-5 rounded-2xl bg-retinal-950/45 border-l-4 border-retinal-400 border border-retinal-400/30 space-y-1.5">
+              <span class="font-mono text-[10px] text-amber-300 font-bold uppercase tracking-wider block">${escapeHtml(ch.primary_source_box.badge)}</span>
+              <p class="font-serif text-sm text-slate-100 italic whitespace-pre-line leading-relaxed">${escapeHtml(ch.primary_source_box.quote)}</p>
+            </div>
+
+            <div class="pt-2 space-y-3">
+              <div class="font-mono text-xs text-retinal-400 font-bold uppercase tracking-wider">${escapeHtml(ch.notes_title)}</div>
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-3.5">
+                ${(ch.notes || []).map(n => `
+                  <div class="p-4 rounded-xl bg-clydeslate-900/95 border border-amber-400/25 space-y-1">
+                    <span class="font-mono text-[10px] text-amber-400 font-bold uppercase block">${escapeHtml(n.tag)}</span>
+                    <h4 class="font-display text-sm sm:text-base font-bold text-white">${escapeHtml(n.heading)}</h4>
+                    <p class="font-sans text-xs text-clydemist-200 leading-relaxed">${escapeHtml(n.text)}</p>
+                  </div>
+                `).join('')}
+              </div>
+            </div>
+          </article>
+        `).join('');
+
+        if ('IntersectionObserver' in window) {
+          const railLinks = Array.from(document.querySelectorAll('#chronicle-rail-nav .rail-item'));
+          const pctLbl = document.getElementById('chronicle-progress-pct');
+          const barEl = document.getElementById('chronicle-progress-bar');
+          const obs = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+              if (entry.isIntersecting) {
+                const i = parseInt(entry.target.getAttribute('data-chapter-idx'), 10);
+                railLinks.forEach((a, j) => a.classList.toggle('active', j === i));
+                if (pctLbl) pctLbl.textContent = `${i + 1} / ${CHAPTERS.length}`;
+                if (barEl) barEl.style.width = `${((i + 1) / CHAPTERS.length) * 100}%`;
+              }
+            });
+          }, { rootMargin: '-25% 0px -55% 0px', threshold: 0.05 });
+          document.querySelectorAll('#chronicle-chapters-stream article').forEach(art => obs.observe(art));
+        }
+      }
+
+      function renderSpreadMode() {
+        const tabs = document.getElementById('spread-chapter-tabs');
+        const counter = document.getElementById('spread-counter-label');
+        const grid = document.getElementById('spread-content-grid');
+        const dots = document.getElementById('spread-dots');
+        const frame = document.getElementById('spread-book-frame');
+        if (!grid) return;
+
+        const ch = CHAPTERS[currentSpreadIdx];
+        if (counter) counter.textContent = `Chapter ${currentSpreadIdx + 1} of ${CHAPTERS.length}`;
+        if (tabs) {
+          tabs.innerHTML = CHAPTERS.map((c, i) => `
+            <button type="button" onclick="goToSpread(${i})" class="px-3 py-2 rounded-xl border text-left transition-all ${i === currentSpreadIdx ? 'bg-amber-500/20 border-amber-400 text-amber-200 font-bold' : 'bg-clydeslate-950/90 border-white/10 text-clydemist-300 hover:border-amber-400/50 hover:text-white'}">
+              <span class="block text-[9px] text-amber-400">Chapter ${c.num}</span>
+              <span class="truncate block">${escapeHtml(c.nav_label.replace(/^\d+\.\s*/, ''))}</span>
+            </button>
+          `).join('');
+        }
+        if (dots) {
+          dots.innerHTML = CHAPTERS.map((c, i) => `
+            <button type="button" onclick="goToSpread(${i})" aria-label="Go to Chapter ${i + 1}" class="w-3 h-3 rounded-full transition-all ${i === currentSpreadIdx ? 'bg-amber-400 scale-125' : 'bg-clydeslate-700 hover:bg-amber-400'}"></button>
+          `).join('');
+        }
+        const canPrev = currentSpreadIdx > 0;
+        const canNext = currentSpreadIdx < CHAPTERS.length - 1;
+
+        grid.innerHTML = `
+          <div onclick="handlePageSurfaceClick(event, -1)" class="lg:col-span-6 spread-page ${canPrev ? 'spread-page-clickable' : ''} p-6 sm:p-8 lg:p-10 flex flex-col justify-between gap-6 border-b lg:border-b-0 lg:border-r border-white/10">
+            <div class="space-y-4">
+              <div class="flex items-center justify-between font-mono text-[11px] border-b border-amber-400/25 pb-2.5">
+                <span class="text-amber-400 font-bold uppercase">${escapeHtml(ch.folio_header)}</span>
+                <span class="text-clydemist-400">Ch. ${ch.num}</span>
+              </div>
+              <h3 class="font-display text-xl sm:text-3xl font-extrabold text-white leading-tight">${escapeHtml(ch.title)}</h3>
+              <p class="chronicle-dropcap font-serif text-sm sm:text-base text-amber-100 leading-relaxed">${escapeHtml(ch.drop_lead)}</p>
+              ${(ch.body_paragraphs || []).map(p => `<p class="font-serif text-sm text-slate-200 leading-relaxed">${escapeHtml(p)}</p>`).join('')}
+              <div class="p-4 rounded-xl bg-retinal-950/45 border-l-4 border-retinal-400 border border-retinal-400/30 space-y-1.5">
+                <span class="font-mono text-[10px] text-amber-300 font-bold uppercase block">${escapeHtml(ch.primary_source_box.badge)}</span>
+                <p class="font-serif text-xs text-slate-100 italic whitespace-pre-line">${escapeHtml(ch.primary_source_box.quote)}</p>
+              </div>
+            </div>
+            <div class="pt-3 border-t border-white/10 flex items-center justify-between font-mono text-[11px] text-clydemist-400">
+              <span class="turn-hint">${canPrev ? '&larr; Click Left Page for Previous Chapter' : 'Opening Chapter'}</span>
+              <span>Left Folio</span>
+            </div>
+          </div>
+          <div onclick="handlePageSurfaceClick(event, 1)" class="lg:col-span-6 spread-page spread-page-clickable p-6 sm:p-8 lg:p-10 flex flex-col justify-between gap-6">
+            <div class="space-y-5">
+              <div class="flex items-center justify-between font-mono text-[11px] border-b border-amber-400/25 pb-2.5">
+                <span class="text-clydemist-300 uppercase">Archival Plates &amp; Field Notes</span>
+                <span class="px-2 py-0.5 rounded-full border ${tonePillClass(ch.classification_tone)} text-[10px] font-bold">${escapeHtml(ch.classification)}</span>
+              </div>
+              <div class="grid grid-cols-1 sm:grid-cols-12 gap-3">
+                <div class="sm:col-span-7 rounded-xl overflow-hidden bg-black border-2 border-amber-400/45 cursor-pointer group" onclick="event.stopPropagation(); openPlateLightbox('${escapeHtml(ch.plate_primary)}', '${escapeHtml(ch.plate_primary_caption)}')">
+                  <div class="relative aspect-video overflow-hidden"><img src="${escapeHtml(ch.plate_primary)}" alt="${escapeHtml(ch.plate_primary_caption)}" class="w-full h-full object-cover group-hover:scale-105 transition-transform"></div>
+                  <div class="p-2 bg-clydeslate-950 font-mono text-[10px] text-amber-200">${escapeHtml(ch.plate_primary_caption)}</div>
+                </div>
+                <div class="sm:col-span-5 rounded-xl overflow-hidden bg-black border border-white/20 cursor-pointer group flex flex-col justify-between" onclick="event.stopPropagation(); openPlateLightbox('${escapeHtml(ch.plate_secondary)}', '${escapeHtml(ch.plate_secondary_caption)}')">
+                  <div class="relative aspect-video overflow-hidden"><img src="${escapeHtml(ch.plate_secondary)}" alt="${escapeHtml(ch.plate_secondary_caption)}" class="w-full h-full object-cover group-hover:scale-105 transition-transform"></div>
+                  <div class="p-2 bg-clydeslate-950 font-mono text-[10px] text-clydemist-300 flex-grow">${escapeHtml(ch.plate_secondary_caption)}</div>
+                </div>
+              </div>
+              <div class="space-y-2.5">
+                <div class="font-mono text-xs text-retinal-400 font-bold uppercase">${escapeHtml(ch.notes_title)}</div>
+                ${(ch.notes || []).map(n => `
+                  <div class="p-3.5 rounded-xl bg-clydeslate-950/90 border border-amber-400/25 space-y-1">
+                    <span class="font-mono text-[10px] text-amber-400 font-bold uppercase block">${escapeHtml(n.tag)}</span>
+                    <h4 class="font-display text-sm font-bold text-white">${escapeHtml(n.heading)}</h4>
+                    <p class="font-sans text-xs text-clydemist-200 leading-relaxed">${escapeHtml(n.text)}</p>
+                  </div>
+                `).join('')}
+              </div>
+            </div>
+            <div class="pt-3 border-t border-white/10 flex items-center justify-between font-mono text-[11px] text-clydemist-400">
+              <span>Right Folio</span>
+              <span class="turn-hint font-bold text-amber-300">${canNext ? 'Click Right Page for Next Chapter &rarr;' : 'Click Right Page to Return to Ch. 1 &circlearrowleft;'}</span>
+            </div>
+          </div>
+        `;
+        if (frame) { frame.classList.remove('spread-animate'); void frame.offsetWidth; frame.classList.add('spread-animate'); }
+      }
+
+      window.handlePageSurfaceClick = function(event, delta) {
+        if (window.getSelection && window.getSelection().toString().trim().length > 0) return;
+        if (event.target.closest('a, button, img')) return;
+        if (delta > 0) { currentSpreadIdx = (currentSpreadIdx + 1) % CHAPTERS.length; renderSpreadMode(); }
+        else if (delta < 0 && currentSpreadIdx > 0) { currentSpreadIdx -= 1; renderSpreadMode(); }
+      };
+
+      window.goToSpread = function(idx) {
+        if (idx < 0 || idx >= CHAPTERS.length) return;
+        currentSpreadIdx = idx;
+        renderSpreadMode();
+      };
+
+      window.setReaderMode = function(mode) {
+        currentReaderMode = mode;
+        const scrollEl = document.getElementById('chronicle-scroll-mode');
+        const spreadEl = document.getElementById('chronicle-spread-mode');
+        const btnChron = document.getElementById('btn-mode-chronicle');
+        const btnSpread = document.getElementById('btn-mode-spread');
+        if (!scrollEl || !spreadEl) return;
+        if (mode === 'spread') {
+          scrollEl.classList.add('hidden');
+          spreadEl.classList.remove('hidden');
+          renderSpreadMode();
+          if (btnSpread) btnSpread.className = 'px-4 py-2.5 rounded-xl bg-amber-500 text-clydeslate-950 font-extrabold inline-flex items-center gap-2 shadow transition-all';
+          if (btnChron) btnChron.className = 'px-4 py-2.5 rounded-xl bg-clydeslate-850 hover:bg-clydeslate-800 text-clydemist-200 border border-white/15 font-semibold inline-flex items-center gap-2 transition-all';
+        } else {
+          spreadEl.classList.add('hidden');
+          scrollEl.classList.remove('hidden');
+          if (btnChron) btnChron.className = 'px-4 py-2.5 rounded-xl bg-amber-500 text-clydeslate-950 font-extrabold inline-flex items-center gap-2 shadow transition-all';
+          if (btnSpread) btnSpread.className = 'px-4 py-2.5 rounded-xl bg-clydeslate-850 hover:bg-clydeslate-800 text-clydemist-200 border border-white/15 font-semibold inline-flex items-center gap-2 transition-all';
+        }
+      };
+
+      window.filterFiguresRoll = function(group) {
+        const grid = document.getElementById('figures-roll-grid');
+        if (!grid) return;
+        const rows = group === 'all' ? FIGURES_ROLL : FIGURES_ROLL.filter(c => c.group === group);
+        grid.innerHTML = rows.map(c => `
+          <article class="p-5 rounded-2xl bg-clydeslate-900/95 border border-white/10 hover:border-amber-400/45 transition-colors space-y-2.5 shadow-lg">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <span class="font-mono text-[10px] text-amber-300 font-bold uppercase tracking-wider">${escapeHtml(c.dates)}</span>
+              <span class="px-2.5 py-0.5 rounded-full border font-mono text-[10px] font-bold uppercase ${tonePillClass(c.tone)}">${escapeHtml(c.outcome)}</span>
+            </div>
+            <h3 class="font-display text-base sm:text-lg font-bold text-white leading-snug">${escapeHtml(c.name)}</h3>
+            <p class="font-serif text-xs sm:text-sm text-clydemist-200 leading-relaxed">${escapeHtml(c.summary)}</p>
+          </article>
+        `).join('');
+        ['all', 'custodians', 'rivals'].forEach(k => {
+          const btn = document.getElementById('roll-filter-' + k);
+          if (!btn) return;
+          btn.className = k === group
+            ? 'px-3.5 py-2 rounded-xl bg-amber-500 text-clydeslate-950 font-extrabold transition-all'
+            : 'px-3.5 py-2 rounded-xl bg-clydeslate-850 text-clydemist-200 border border-white/15 hover:bg-clydeslate-800 font-bold transition-all';
+        });
+      };
+
+      window.filterFactLedger = function(cat) {
+        const grid = document.getElementById('fact-ledger-grid');
+        if (!grid) return;
+        const rows = cat === 'all' ? FACT_LEDGER : FACT_LEDGER.filter(r => r.category === cat);
+        grid.innerHTML = rows.map(r => `
+          <div class="p-5 rounded-2xl bg-clydeslate-900/95 border ${r.category === 'fact' ? 'border-emerald-500/35' : 'border-amber-400/40'} space-y-2 shadow-lg">
+            <span class="px-2.5 py-0.5 rounded-full font-mono text-[10px] font-bold uppercase tracking-wider inline-block ${r.category === 'fact' ? 'bg-emerald-950 text-emerald-300 border border-emerald-500/40' : 'bg-amber-950 text-amber-300 border border-amber-500/40'}">
+              <i class="fa-solid ${r.category === 'fact' ? 'fa-scale-balanced' : 'fa-compass'} mr-1"></i>${escapeHtml(r.badge)}
+            </span>
+            <h3 class="font-display text-base sm:text-lg font-bold text-white leading-snug">${escapeHtml(r.element)}</h3>
+            <p class="font-serif text-xs sm:text-sm text-clydemist-200 leading-relaxed">${escapeHtml(r.notes)}</p>
+          </div>
+        `).join('');
+        ['all', 'fact', 'craft'].forEach(k => {
+          const btn = document.getElementById('ledger-filter-' + k);
+          if (!btn) return;
+          btn.className = k === cat
+            ? 'px-3.5 py-2 rounded-xl bg-amber-500 text-clydeslate-950 font-extrabold transition-all shadow'
+            : 'px-3.5 py-2 rounded-xl bg-clydeslate-850 text-clydemist-200 border border-white/15 hover:bg-clydeslate-800 font-bold transition-all';
+        });
+      };
+
+      function renderStoryChapters() {
+        const grid = document.getElementById('story-chapters-grid');
+        if (!grid) return;
+        grid.innerHTML = STORY_CHAPTERS.map(ch => `
+          <article class="rounded-2xl overflow-hidden bg-clydeslate-900 border retinal-border flex flex-col justify-between shadow-xl group">
+            <div class="relative aspect-video bg-black overflow-hidden cursor-pointer" onclick="openPlateLightbox('${escapeHtml(ch.still)}', '${escapeHtml(ch.time)} — ${escapeHtml(ch.title)}')">
+              <img src="${escapeHtml(ch.still)}" alt="${escapeHtml(ch.title)}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy">
+              <div class="absolute top-2.5 left-2.5 flex items-center gap-1.5">
+                <span class="px-2.5 py-0.5 rounded bg-clydeslate-950/90 border border-amber-400/50 text-amber-300 font-mono text-[11px] font-bold">${escapeHtml(ch.time)}</span>
+                <span class="px-2 py-0.5 rounded bg-black/80 text-clydemist-300 font-mono text-[10px]">${escapeHtml(ch.scenes)}</span>
+              </div>
+            </div>
+            <div class="p-4 space-y-1.5 flex-grow">
+              <h3 class="font-display text-sm sm:text-base font-bold text-white">${escapeHtml(ch.title)}</h3>
+              <p class="font-serif text-xs text-clydemist-200 leading-relaxed">${escapeHtml(ch.note)}</p>
+            </div>
+          </article>
+        `).join('');
+      }
+
+      document.addEventListener('keydown', function(e) {
+        const lightbox = document.getElementById('plate-lightbox');
+        if (lightbox && !lightbox.classList.contains('hidden')) {
+          if (e.key === 'Escape') closePlateLightbox();
+          return;
+        }
+        if (currentReaderMode === 'spread' && !['INPUT', 'TEXTAREA'].includes((e.target && e.target.tagName) || '')) {
+          if (e.key === 'ArrowRight') { currentSpreadIdx = Math.min(CHAPTERS.length - 1, currentSpreadIdx + 1); renderSpreadMode(); }
+          else if (e.key === 'ArrowLeft') { currentSpreadIdx = Math.max(0, currentSpreadIdx - 1); renderSpreadMode(); }
+        }
+      });
+
+      window.openPlateLightbox = function(src, caption) {
+        const modal = document.getElementById('plate-lightbox');
+        const img = document.getElementById('lightbox-img');
+        const cap = document.getElementById('lightbox-caption');
+        if (!modal || !img) return;
+        img.src = src;
+        img.alt = caption || '';
+        if (cap) cap.textContent = caption || '';
+        modal.classList.remove('hidden');
+      };
+
+      window.closePlateLightbox = function() {
+        const modal = document.getElementById('plate-lightbox');
+        if (modal) modal.classList.add('hidden');
+      };
+
+      window.copyDedicatedLyrics = function() {
+        const s = window.SINGLES_DATA && window.SINGLES_DATA.bySlug && window.SINGLES_DATA.bySlug['the-gold-of-loch-arkaig'];
+        if (!s) return;
+        const text = (s.clean_lyrics_stanzas || []).join('\n\n') + '\n\n' + s.copyright_notice;
+        navigator.clipboard.writeText(text).then(() => {
+          const lbl = document.getElementById('label-copy-dedicated');
+          if (lbl) {
+            lbl.textContent = 'Copied to Clipboard!';
+            setTimeout(() => { lbl.textContent = 'Copy Complete Lyrics'; }, 2200);
+          }
+        });
+      };
+
+      renderHeroStills();
+      renderScrollingChronicle();
+      filterFiguresRoll('all');
+      filterFactLedger('all');
+      renderStoryChapters();
+    })();
+  </script>
+  <script src="../../assets/js/bard-notes.js?v=20260920b"></script>
+</body>
+</html>

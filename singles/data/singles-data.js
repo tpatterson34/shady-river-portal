@@ -3382,7 +3382,124 @@
             "[Spoken Outro]\nAugust twentieth, eighteen forty-seven. Churubusco, México.\nEvery September in Plaza San Jacinto, our trumpets and their pipes still play together for the two hundred brothers from across the sea who tore the white flag down."
       ],
       "copyright_notice": "© 2026 The Shady River Bard / Shady River Homestead LLC. All rights reserved."
-}
+},
+    // =========================================================================
+    // SINGLE 17: THE GOLD OF LOCH ARKAIG (COMING SOON)
+    // Permalink: https://theshadyriverbard.com/singles/the-gold-of-loch-arkaig/
+    // =========================================================================
+    {
+      "id": "the-gold-of-loch-arkaig",
+      "slug": "the-gold-of-loch-arkaig",
+      "permalink": "https://theshadyriverbard.com/singles/the-gold-of-loch-arkaig/",
+      "relative_url": "the-gold-of-loch-arkaig/",
+      "number": 17,
+      "number_padded": "17",
+      "badge": "STANDALONE SINGLE 17 // SCOTTISH HISTORICAL CHRONICLE",
+      "card_badge": "Single #17",
+      "key_tempo_badge": "Key of D Minor // 96 BPM",
+      "key": "D Minor",
+      "bpm": 96,
+      "duration": "05:30",
+      "release_year": 2026,
+      "release_date_display": "Coming Soon",
+      "release_status": "Official Music Video Coming Soon",
+      "hasHistoryBook": true,
+      "historyBookTitle": "The Gold of Loch Arkaig — Interactive Historical Chronicle (1746–1850s)",
+      "title": "The Gold of Loch Arkaig",
+      "title_accent_split": [
+        "The Gold of",
+        "Loch Arkaig"
+      ],
+      "subtitle": "April 30, 1746 to the 1850s (Loch nan Uamh, Loch Arkaig & Ben Alder): Seven Casks of French Jacobite Gold, Nine Winters in Cluny's Cage, Dr. Archibald Cameron's 1753 Betrayal, and a Mountain Burn That Keeps Its Secret",
+      "location": "Loch nan Uamh (Arisaig) • Loch Arkaig (Lochaber) • Ben Alder • Tyburn, London",
+      "genre": "Driving Scottish Male/Female Storytelling Folk-Rock Duet (Smallpipes, Fiddle, Low D Whistle, Cello & Classic Rock)",
+      "thesis": "Fourteen days after Culloden, seven iron-hooped casks of French gold hit the shingle at Loch nan Uamh—too late to save a rebellion, just in time to ignite three centuries of loyalty, suspicion, betrayal, and Highland mystery.",
+      "thesis_attribution": "— Historical Thesis • Inspired by Subscriber @sarakdemir7987 • Lochaber & Badenoch, Scotland (1746–1850s)",
+      "dedication": "Suggested on the porch by repeat subscriber @sarakdemir7987 (who previously sparked 'The Lintel of Fearn Abbey'), and dedicated to the memory of Dr. Archibald Cameron of Lochiel, Ewen MacPherson of Cluny, and the Highland families who endured the bitter winters after Culloden.",
+      "media": {
+        "youtubeId": "[INSERT_YOUTUBE_ID_OR_LEAVE_PENDING]",
+        "youtubeUrl": "[INSERT_YOUTUBE_URL_OR_LEAVE_PENDING]",
+        "spotifyUrl": "[INSERT_SPOTIFY_URL_OR_LEAVE_PENDING]",
+        "appleMusicUrl": "[INSERT_APPLE_MUSIC_URL_OR_LEAVE_PENDING]",
+        "amazonMusicUrl": "[INSERT_AMAZON_MUSIC_URL_OR_LEAVE_PENDING]"
+      },
+      "art_banner": "assets/art/the-gold-of-loch-arkaig-banner.webp",
+      "art_square": "assets/art/the-gold-of-loch-arkaig-cover.webp",
+      "art_alt": "Beneath gnarled Scots pines beside Loch Arkaig in 1753, Dr. Archibald Cameron's hooded brass lantern illuminates a half-buried iron-hooped oak specie cask and spilled French Louis d'or gold coins beside silent witness sheepdog Dougal, rendered in 1753 Jacobite copperplate engraving and Prussian-indigo watercolor wash.",
+      "pillar_badges": [
+        "Coming Soon",
+        "Scottish Historical Series",
+        "Loch nan Uamh (Apr 30, 1746)",
+        "Cluny's Cage (1746–1755)",
+        "Dr. Archibald Cameron (1753)"
+      ],
+      "tags": [
+        "LochArkaig",
+        "JacobiteGold",
+        "ClunyMacPherson",
+        "ClunysCage",
+        "ArchibaldCameron",
+        "LochNanUamh",
+        "PickleTheSpy",
+        "ScottishFolkRock",
+        "PorchInspired"
+      ],
+      "quote": "Guard well, guard well, you dark pine roots around Loch Arkaig's shore!\nSix iron chests of French gold crowns that kings will see no more!\nBeneath the moss and pine\nDid Cluny rob a royal prince or feed the hunted clan?\nWhat worth is gold beside the blood of one true Highland man?",
+      "bards_story": [
+        "Suggested on the porch by repeat subscriber @sarakdemir7987 (who previously sparked The Lintel of Fearn Abbey), 'The Gold of Loch Arkaig' explores Scotland's most enduring Jacobite mystery across nearly three centuries. On April 30, 1746—just fourteen days after Culloden—the French ships Le Mars and La Bellone landed seven iron-hooped coopered casks of gold (~35,000 Louis d'or and Spanish coins) on the shingle at Loch nan Uamh while battling Royal Navy warships led by HMS Greyhound in the narrows.",
+        "One cask was plundered amid chaos on the shore; six were carried inland and buried beneath the dark pines of Loch Arkaig. Entrusted to Ewen MacPherson of Cluny, who lived hidden for nine winters inside his woven birch-and-turf 'Cage' on Ben Alder, the vanishing of the gold triggered bitter accusations of theft from an exiled Bonnie Prince Charlie—even as Cluny swore the coins had gone to keep burnt-out Highland widows and hunted clansmen alive before dying impoverished in Dunkirk in 1764.",
+        "In 1753, gentle physician Dr. Archibald Cameron—remembered for tending wounded men on both sides of the '45—returned to Lochaber while the exiled court hunted for the hidden casks, only to be betrayed by Alastair Ruadh MacDonell of Glengarry ('Pickle the Spy') and executed at Tyburn on June 7, 1753 as the last Jacobite ever put to death for treason. From scattered French gold coins unearthed among Loch Arkaig's pine roots in the 1850s to a lone modern walker catching one fleeting glint in a tumbling mountain burn before peat water washes it away, the ballad honors a truth every Highlander understands: some treasures bought bread in the winter, and all good myths need their mystery intact."
+      ],
+      "musical_direction": {
+        "summary": "Driving Scottish Male/Female Storytelling Folk-Rock Duet in D Minor at 96 BPM (05:30).",
+        "details": "Built around urgent acoustic guitar, punchy bodhrán and drums, Highland smallpipes, fiery fiddle, bowed cello, low D whistle, and overdriven classic-rock electric guitar swells—alternating between female mezzo-soprano and male baritone verses before uniting on the anthemic choruses."
+      },
+      "historical_pillars_intro": "Every verse of 'The Gold of Loch Arkaig' follows primary 1746–1755 Jacobite memoirs, Stuart Papers correspondence at Windsor Castle, Royal Navy logs, and Lochaber oral tradition.",
+      "historical_pillars": [
+        {
+          "badge": "PILLAR I // APRIL 30, 1746 • LOCH NAN UAMH",
+          "title": "Seven Coopered Casks Under HMS Greyhound's Guns",
+          "stat_highlight": "~35,000 Coins",
+          "stat_sub": "Le Mars & La Bellone • 1 Plundered on Shore • 6 Buried Inland",
+          "icon": "fa-solid fa-anchor",
+          "summary": "Fourteen days after Culloden, French privateers landed ~1,200,000 livres in seven iron-hooped coopered oak casks (watertight 75–90 lb naval specie kegs built for rocky surf and pack-pony saddles) while fighting off HMS Greyhound, Baltimore, and Terror.",
+          "analysis": "Amid chaos on the shingle beach, Barrisdale's armed men seized one cask while six were hauled across rugged mountain passes and buried beneath the Scots pines around Loch Arkaig.",
+          "lyric_echo": "One cask was plundered on the beach before the oars pulled clear / Six vanished up Loch Arkaig's pines through heather, sleet, and fear!"
+        },
+        {
+          "badge": "PILLAR II // 1746–1755 • BEN ALDER",
+          "title": "Nine Winters in Cluny's Cage: Thief or Shepherd?",
+          "stat_highlight": "9 Winters",
+          "stat_sub": "Ewen MacPherson of Cluny • £1,000 Bounty • Impoverished Exile (1764)",
+          "icon": "fa-solid fa-mountain",
+          "summary": "After Hanoverian troops burned Cluny Castle in June 1746, Clan MacPherson chief Ewen MacPherson hid nine straight years in Badenoch—most famously in his two-story woven birch-and-holly 'Cage' on Ben Alder.",
+          "analysis": "Exiled Bonnie Prince Charlie later accused Cluny of embezzling the hidden gold; Cluny swore it bled out coin by coin keeping destitute Highland widows and hunted clansmen alive, and died in poverty in Dunkirk.",
+          "lyric_echo": "Though Bonnie Charlie in his court cried thief across the sea / Did Cluny hoard a royal prize or keep the starving free?"
+        },
+        {
+          "badge": "PILLAR III // 1753 & 1850s • TYBURN TO THE BURN",
+          "title": "Dr. Cameron's Lantern, Pickle's Betrayal & Pine-Root Gold",
+          "stat_highlight": "June 7, 1753",
+          "stat_sub": "Last Jacobite Executed for Treason • 1850s Lochaber Coin Find",
+          "icon": "fa-solid fa-fire-flame-curved",
+          "summary": "Humane physician Dr. Archibald Cameron returned to Scotland in 1753 amid searches for the hidden casks, was sold out by Hanoverian double agent 'Pickle the Spy' (Glengarry), and drawn on a hurdle to Tyburn.",
+          "analysis": "A century later in the 1850s, local woodmen unearthed genuine French gold Louis d'or coins among pine roots near Loch Arkaig—yet the main hoard, if any remained, kept its Highland mystery intact.",
+          "lyric_echo": "Let the cold burn keep what the pines buried. All good myths need their mystery intact."
+        }
+      ],
+      "clean_lyrics_stanzas": [
+        "[Verse 1]\nTwo weeks past dark Culloden Moor, two frigates rode the gale\nWhile cannon from the Greyhound tore across each tattered sail\nWhen seven chests of French gold crowns came crashing through the foam\nAt Loch nan Uamh's shingle shore, too late to bring men home\nOne cask was plundered on the beach before the oars pulled clear\nSix vanished up Loch Arkaig's pines through heather, sleet, and fear!",
+        "[Chorus]\nGuard well, guard well, you dark pine roots around Loch Arkaig's shore!\nSix iron chests of French gold crowns that kings will see no more!\nBeneath the moss and pine\nDid Cluny rob a royal prince or feed the hunted clan?\nWhat worth is gold beside the blood of one true Highland man?\nFrom Loch nan Uamh's cannon smoke unto the Tyburn tree\nThe mountain keeps its iron oath and sets no secret free!",
+        "[Verse 2]\nNine winters up Ben Alder's crag inside a woven cave\nOld Cluny watched the redcoat files patrol an open grave\nDown every glen the roof-trees burned, the bairns were blue with cold\nWhile letters came from Paris courts demanding back their gold\nThough Bonnie Charlie in his court cried thief across the sea\nDid Cluny hoard a royal prize or keep the starving free?",
+        "[Chorus]\nGuard well, guard well, you dark pine roots around Loch Arkaig's shore!\nSix iron chests of French gold crowns that kings will see no more!\nBeneath the moss and pine\nDid Cluny rob a royal prince or feed the hunted clan?\nWhat worth is gold beside the blood of one true Highland man?\nFrom Loch nan Uamh's cannon smoke unto the Tyburn tree\nThe mountain keeps its iron oath and sets no secret free!",
+        "[Verse 3]\nIn seventeen and fifty-three when frost lay on the ferns\nGood Doctor Cameron came back where dark Loch Arkaig turns\nBy hooded lantern through the woods he searched the mossy bank\nA healer who had bound the wounds of every fallen rank\nHe carried mercy in his hands, no claymore, gun, or pike\nYet Pickle's whisper sold his trail before the dawn could strike!",
+        "[Bridge]\nThey drew the gentle doctor south upon a London sledge\nTo pay the last blood price of all beside the gallows' edge!\nA hundred winters passed away till woodmen cleared the glade\nAnd eighteen-fifties Louis gold flashed bright beneath their spade!",
+        "[Chorus]\nGuard well, guard well, you dark pine roots around Loch Arkaig's shore!\nSix iron chests of French gold crowns that kings will see no more!\nBeneath the moss and pine\nDid Cluny rob a royal prince or feed the hunted clan?\nWhat worth is gold beside the blood of one true Highland man?\nFrom Loch nan Uamh's cannon smoke unto the Tyburn tree\nThe mountain keeps its iron oath and sets no secret free!",
+        "[Outro]\nToday a walker climbs the glen beside a tumbling burn\nHis boot slips on the peaty bank where autumn brackens turn\nOne sudden glint of yellow gold shines upward through the spray\nThen silt and amber mountain stream wash all that gleam away",
+        "[Spoken Outro]\nLet the cold burn keep what the pines buried.\nAll good myths need their mystery intact."
+      ],
+      "copyright_notice": "© 2026 The Shady River Bard / Shady River Homestead LLC. All rights reserved."
+    }
   ];
 
   const bySlug = {};
