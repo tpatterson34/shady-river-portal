@@ -3097,8 +3097,8 @@
       "bpm": 72,
       "duration": "06:38",
       "release_year": 2026,
-      "release_date_display": "Coming Soon",
-      "release_status": "Official Music Video Coming Soon • 4-Stem Practice Live",
+      "release_date_display": "Dec 30, 2026",
+      "release_status": "Official Audio & Music Video Out Now • 4-Stem Practice Live",
       "hasHistoryBook": true,
       "historyBookTitle": "The Last Chord of Kharkiv (Three Hundred Kobzars in the Snow) Interactive Historical Chronicle (1934 & 1997)",
       "practice_url": "../practice.html?album=singles&song=the-last-chord-of-kharkiv",
@@ -3138,9 +3138,7 @@
       "hero_art_caption_label": "December 1934 • Pine Ravine Outside Cossack Lopan",
       "hero_art_caption_title": "Blind Master Kobzar Ostap Cradles His Fretless 60-String Cherry-Wood Bandura Beside Burning Embers & Carpathian Shepherd Sich",
       "media": {
-            "youtubeVideoUrl": "",
-            "comingSoonBadge": "Coming Soon",
-            "comingSoonLabel": "Official 24fps Cinema Music Video Coming Soon",
+            "youtubeVideoUrl": "https://youtu.be/3W75me_fL7o",
             "spotifyUrl": "[INSERT_SPOTIFY_URL_OR_LEAVE_PENDING]",
             "appleMusicUrl": "[INSERT_APPLE_MUSIC_URL_OR_LEAVE_PENDING]",
             "amazonMusicUrl": "[INSERT_AMAZON_MUSIC_URL_OR_LEAVE_PENDING]"
