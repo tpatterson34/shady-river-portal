@@ -2188,7 +2188,30 @@
     // Keyboard Shortcuts
     document.addEventListener('keydown', e => {
       const tag = document.activeElement ? document.activeElement.tagName.toLowerCase() : '';
-      if (tag === 'input' || tag === 'textarea') return;
+      if (tag === 'input' || tag === 'textarea' || tag === 'select') return;
+
+      if (e.code === 'KeyT') {
+        e.preventDefault();
+        toggleTvMode();
+        return;
+      }
+      if (e.code === 'Escape') {
+        if (state.tvMode) toggleTvMode();
+        if (els.chordModal) els.chordModal.classList.add('hidden');
+        const tmModal = document.getElementById('ws-timemachine-modal');
+        if (tmModal) tmModal.classList.add('hidden');
+        const tunerModal = document.getElementById('ws-tuner-modal');
+        if (tunerModal && !tunerModal.classList.contains('hidden') && window.WoodshedAudio) {
+          window.WoodshedAudio.stopTuner();
+          tunerModal.classList.add('hidden');
+        }
+        return;
+      }
+
+      // Yield Spacebar and stem hotkeys when user is in The Woodshed
+      if (window.WoodshedApp && window.WoodshedApp.ui && window.WoodshedApp.ui.mode === 'woodshed') {
+        return;
+      }
 
       switch (e.code) {
         case 'Space':
@@ -2210,14 +2233,6 @@
         case 'KeyM':
           e.preventDefault();
           toggleMasterMute();
-          break;
-        case 'KeyT':
-          e.preventDefault();
-          toggleTvMode();
-          break;
-        case 'Escape':
-          if (state.tvMode) toggleTvMode();
-          if (els.chordModal) els.chordModal.classList.add('hidden');
           break;
         case 'BracketLeft':
           e.preventDefault();
@@ -2603,8 +2618,21 @@
       }
     });
 
+    const startInWoodshed = urlParams.get('mode') === 'woodshed' || window.location.hash === '#woodshed';
     if (initialPkg) {
-      loadPracticePackage(initialPkg);
+      if (startInWoodshed) {
+        state.pendingInitialPkg = initialPkg;
+      } else {
+        loadPracticePackage(initialPkg);
+      }
+    }
+  }
+
+  function ensureInitialSongLoaded() {
+    if (!state.currentPackage && state.pendingInitialPkg) {
+      const pkg = state.pendingInitialPkg;
+      state.pendingInitialPkg = null;
+      loadPracticePackage(pkg);
     }
   }
 
@@ -2632,7 +2660,8 @@
     applyCapo,
     simplifyChord,
     setPlaybackRate,
-    loadPracticePackage
+    loadPracticePackage,
+    ensureInitialSongLoaded
   };
 
 })();

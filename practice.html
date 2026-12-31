@@ -52,8 +52,9 @@
     };
   </script>
 
-  <!-- Custom Practice Stylesheet -->
+  <!-- Custom Practice & Woodshed Stylesheets -->
   <link rel="stylesheet" href="assets/css/practice.css?v=20261007A">
+  <link rel="stylesheet" href="assets/css/woodshed.css?v=20261231A">
 </head>
 <body class="bg-stone-950 text-stone-200 min-h-screen flex flex-col antialiased selection:bg-amber-500 selection:text-stone-950">
 
@@ -72,14 +73,22 @@
           Vault
         </a>
         <span class="text-stone-700 hidden md:inline">/</span>
-        <div class="inline-flex items-center gap-2 px-2.5 py-1 rounded-full bg-amber-950/50 border border-amber-500/40 text-amber-400 text-xs font-mono font-semibold truncate">
-          <i class="fa-solid fa-sliders text-[11px]"></i>
-          <span>Practice Mode</span>
+        <!-- Mode Switcher: Song Studio vs The Woodshed -->
+        <div class="inline-flex items-center rounded-full bg-stone-900 border border-stone-800 p-0.5 text-xs font-mono shadow-inner">
+          <button id="btn-mode-studio" class="ws-mode-pill-active-amber px-3 py-1 rounded-full text-stone-300 hover:text-white transition-all flex items-center gap-1.5" title="Multi-Stem Song Practice Studio">
+            <i class="fa-solid fa-sliders text-[11px]"></i>
+            <span>Song Studio</span>
+          </button>
+          <button id="btn-mode-woodshed" class="px-3 py-1 rounded-full text-stone-300 hover:text-amber-300 transition-all flex items-center gap-1.5" title="The Woodshed: Guitar Lessons, Speed Lab & CAGED Chords">
+            <i class="fa-solid fa-guitar text-[11px]"></i>
+            <span>The Woodshed</span>
+          </button>
         </div>
       </div>
 
-      <!-- Action Toolbar (Album Filter, Song Selector, Key/Transpose, TV Mode, Help) -->
+      <!-- Action Toolbar (Album Filter, Song Selector, Key/Transpose, TV Mode) -->
       <div class="flex items-center gap-2 shrink-0">
+        <div id="studio-header-controls" class="flex items-center gap-2">
         
         <!-- Desktop/Tablet Album Filter & Song Selector -->
         <div class="hidden sm:flex items-center gap-1.5">
@@ -158,6 +167,7 @@
           <i class="fa-solid fa-guitar text-amber-400 text-xs"></i>
           <span class="hidden md:inline">Chords</span>
         </button>
+        </div>
 
         <!-- TV Display Mode Button (Enlarged teleprompter chords for TV viewing) -->
         <button id="btn-tv-mode" class="px-2.5 py-1.5 rounded-lg bg-stone-900 border border-stone-800 hover:border-amber-500/60 text-stone-300 hover:text-white text-xs font-mono transition-colors flex items-center gap-1.5" title="Toggle TV Mode (Enlarged chords & lyrics for TV / 10-foot viewing)">
@@ -170,6 +180,11 @@
 
   <!-- Main Practice Stage -->
   <main class="flex-grow max-w-[1720px] w-full mx-auto px-4 sm:px-6 lg:px-8 xl:px-12 py-6 space-y-6">
+
+    <!-- =================================================================== -->
+    <!-- STAGE A: SONG STUDIO (4-Stem Mixer & Synced Catalog Tablature)      -->
+    <!-- =================================================================== -->
+    <div id="song-studio-stage" class="space-y-6">
 
     <!-- Mobile Album & Song Switcher (< sm only) -->
     <div class="sm:hidden grid grid-cols-2 gap-2 p-3 rounded-2xl bg-[#14110e] border border-stone-800/80 shadow-md">
@@ -536,6 +551,172 @@
       </div>
 
     </div>
+    </div>
+
+    <!-- =================================================================== -->
+    <!-- STAGE B: THE WOODSHED (Guitar Lessons, Speed Lab & CAGED Matrix)    -->
+    <!-- =================================================================== -->
+    <div id="woodshed-stage" class="hidden space-y-5">
+
+      <!-- 1. Family Player Profile, Acoustic/Electric Rig Switcher & Time-Machine Bar -->
+      <div class="p-4 sm:p-5 rounded-2xl bg-[#14110e] border border-stone-800/90 shadow-xl flex flex-col lg:flex-row lg:items-center justify-between gap-4">
+        <div class="flex flex-wrap items-center gap-3">
+          <div>
+            <div class="flex items-center gap-2">
+              <h1 class="font-display text-xl sm:text-2xl font-bold text-white tracking-tight">The Woodshed</h1>
+              <span class="px-2 py-0.5 rounded text-[10px] font-mono bg-amber-500/15 text-amber-300 border border-amber-500/30">Guitar Academy</span>
+            </div>
+            <p class="text-xs font-mono text-stone-400">Independent Acoustic &amp; Electric Progression &bull; CAGED Harmony &bull; Speed Builder</p>
+          </div>
+
+          <div class="h-8 w-px bg-stone-800 hidden sm:block"></div>
+
+          <!-- Family Player Profile Picker -->
+          <div class="flex items-center gap-1.5 font-mono text-xs">
+            <span class="text-stone-500 text-[11px]">Player:</span>
+            <select id="ws-player-select" class="px-2.5 py-1.5 rounded-lg bg-stone-900 border border-stone-800 text-amber-300 font-bold focus:outline-none focus:border-amber-500 cursor-pointer" aria-label="Select family player profile">
+              <option>Tony</option>
+            </select>
+            <button id="ws-btn-add-player" class="px-2 py-1.5 rounded-lg bg-stone-900 hover:bg-stone-800 border border-stone-800 text-stone-300 hover:text-white" title="Add another player profile (great for kids & family)">
+              <i class="fa-solid fa-user-plus text-[11px]"></i>
+            </button>
+          </div>
+
+          <!-- Independent Acoustic vs Electric Rig Tracks -->
+          <div class="flex items-center gap-1.5 font-mono text-xs">
+            <button id="ws-rig-acoustic" class="ws-rig-acoustic active px-3 py-1.5 rounded-xl bg-stone-900 border border-stone-800 text-stone-300 flex items-center gap-1.5 transition-all" title="Switch to Acoustic Guitar progress & dreadnought tone">
+              <i class="fa-solid fa-guitar text-xs"></i>
+              <span>Acoustic</span>
+              <span id="ws-ac-badge" class="px-1.5 py-0.5 rounded bg-black/40 text-[10px]">0/24</span>
+            </button>
+            <button id="ws-rig-electric" class="ws-rig-electric px-3 py-1.5 rounded-xl bg-stone-900 border border-stone-800 text-stone-300 flex items-center gap-1.5 transition-all" title="Switch to Electric Guitar progress & tube-amp tone">
+              <i class="fa-solid fa-bolt text-xs"></i>
+              <span>Electric</span>
+              <span id="ws-el-badge" class="px-1.5 py-0.5 rounded bg-black/40 text-[10px]">0/24</span>
+            </button>
+            <div id="ws-electric-tone-wrap" class="hidden">
+              <button id="ws-btn-electric-tone" class="px-2.5 py-1.5 rounded-xl bg-sky-950/50 hover:bg-sky-900/60 border border-sky-500/40 text-sky-300 text-[11px] font-bold transition-colors" title="Toggle Electric Clean vs Overdrive Crunch Synth Tone">
+                Amp: Clean
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Stats, Chromatic Tuner & Time-Machine Save Vault -->
+        <div class="flex flex-wrap items-center gap-2 font-mono text-xs">
+          <div class="px-2.5 py-1.5 rounded-xl bg-stone-900/90 border border-stone-800 text-stone-400 flex items-center gap-2.5">
+            <span title="Practice time on current instrument"><i class="fa-regular fa-clock text-amber-400 mr-1"></i><strong id="ws-stat-time" class="text-stone-200">0m</strong></span>
+            <span class="text-stone-700">&bull;</span>
+            <span title="Practice day streak"><i class="fa-solid fa-fire text-orange-400 mr-1"></i><strong id="ws-stat-streak" class="text-stone-200">0d</strong></span>
+          </div>
+
+          <button id="ws-btn-open-tuner" class="px-3 py-1.5 rounded-xl bg-stone-900 hover:bg-stone-800 border border-stone-800 hover:border-emerald-500/50 text-stone-200 flex items-center gap-1.5 transition-colors" title="Open Microphone & Ear Guitar Tuner">
+            <i class="fa-solid fa-gauge-high text-emerald-400 text-xs"></i>
+            <span>Tuner</span>
+          </button>
+
+          <button id="ws-btn-open-timemachine" class="px-3 py-1.5 rounded-xl bg-amber-950/40 hover:bg-amber-900/50 border border-amber-500/40 text-amber-300 flex items-center gap-1.5 transition-colors" title="Export/Import family save file or pick a historical checkpoint in time">
+            <i class="fa-solid fa-clock-rotate-left text-xs"></i>
+            <span>Save / Restore</span>
+            <span id="ws-stat-snaps" class="px-1.5 py-0.2 rounded bg-amber-500/20 text-[10px] font-bold">1</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- 2. Master Metronome, Speed Ladder & Multi-Layer Audio Console -->
+      <div class="p-4 sm:p-5 rounded-2xl bg-[#14110e] border border-stone-800/90 shadow-xl space-y-3.5">
+        <div class="flex flex-col xl:flex-row xl:items-center justify-between gap-4">
+
+          <!-- Play/Stop + Tempo Slider + Fine Nudge + Tap -->
+          <div class="flex flex-wrap items-center gap-3">
+            <button id="ws-btn-play" class="px-4 py-2.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-stone-950 font-mono text-xs font-extrabold flex items-center gap-2 shadow-lg shadow-amber-950/50 transition-all active:scale-95" title="Start / Stop Woodshed Engine (Spacebar)">
+              <i id="ws-play-icon" class="fa-solid fa-play ml-0.5"></i>
+              <span id="ws-play-label">Start Practice</span>
+            </button>
+
+            <div class="flex items-center gap-1.5 bg-stone-900 border border-stone-800 rounded-xl px-3 py-1.5 font-mono text-xs">
+              <button data-bpm-nudge="-5" class="px-1.5 py-0.5 rounded hover:bg-stone-800 text-stone-400 hover:text-white">-5</button>
+              <button data-bpm-nudge="-1" class="px-1.5 py-0.5 rounded hover:bg-stone-800 text-stone-400 hover:text-white">-1</button>
+              <span id="ws-bpm-val" class="text-amber-400 font-extrabold w-20 text-center text-sm">84 BPM</span>
+              <button data-bpm-nudge="1" class="px-1.5 py-0.5 rounded hover:bg-stone-800 text-stone-400 hover:text-white">+1</button>
+              <button data-bpm-nudge="5" class="px-1.5 py-0.5 rounded hover:bg-stone-800 text-stone-400 hover:text-white">+5</button>
+            </div>
+
+            <input type="range" id="ws-bpm-slider" min="40" max="200" value="84" class="stem-slider master-slider w-32 sm:w-40" aria-label="Metronome Tempo BPM">
+
+            <button id="ws-btn-tap-tempo" class="px-2.5 py-1.5 rounded-xl bg-stone-900 hover:bg-stone-800 border border-stone-800 text-stone-300 font-mono text-xs" title="Click repeatedly to tap in a tempo">
+              Tap
+            </button>
+
+            <!-- Live 4-Beat Visual Metronome Orbs -->
+            <div class="flex items-center gap-2 px-3 py-1.5 rounded-xl bg-stone-900/90 border border-stone-800 font-mono text-xs">
+              <div class="flex items-center gap-1.5">
+                <span class="ws-beat-orb" data-wsbeat="1"></span>
+                <span class="ws-beat-orb" data-wsbeat="2"></span>
+                <span class="ws-beat-orb" data-wsbeat="3"></span>
+                <span class="ws-beat-orb" data-wsbeat="4"></span>
+              </div>
+              <span id="ws-hud-bar" class="text-stone-400 ml-1">Bar 1</span>
+              <span class="text-stone-700">|</span>
+              <span id="ws-hud-live-status" class="text-amber-300 font-semibold">Ready</span>
+            </div>
+          </div>
+
+          <!-- Independent Audio Layer On/Off Switches -->
+          <div class="flex flex-wrap items-center gap-1.5 font-mono text-xs">
+            <span class="text-[10px] uppercase tracking-wider text-stone-500 mr-1">Audio Layers:</span>
+            <button id="ws-toggle-metronome" class="ws-layer-toggle layer-on px-2.5 py-1.5 rounded-lg border flex items-center gap-1.5" title="Toggle Metronome Beat Click On/Off">
+              <i class="fa-solid fa-bell text-[11px]"></i>
+              <span>Metronome</span>
+            </button>
+            <button id="ws-toggle-subclick" class="ws-layer-toggle layer-off px-2.5 py-1.5 rounded-lg border flex items-center gap-1.5" title="Toggle Subdivision Ghost Clicks (8th/Triplet/16th)">
+              <i class="fa-solid fa-ellipsis text-[11px]"></i>
+              <span>Subdivs</span>
+            </button>
+            <button id="ws-toggle-guitar" class="ws-layer-toggle layer-on px-2.5 py-1.5 rounded-lg border flex items-center gap-1.5" title="Toggle Synthesized Guitar Guide On/Off">
+              <i class="fa-solid fa-guitar text-[11px]"></i>
+              <span>Guitar Synth</span>
+            </button>
+            <button id="ws-toggle-groove" class="ws-layer-toggle layer-on px-2.5 py-1.5 rounded-lg border flex items-center gap-1.5" title="Toggle Drum & Bass Backing Groove (CAGED Progressions)">
+              <i class="fa-solid fa-drum text-[11px]"></i>
+              <span>Drums &amp; Bass</span>
+            </button>
+            <button id="ws-toggle-ladder" class="ws-layer-toggle layer-off px-2.5 py-1.5 rounded-lg border flex items-center gap-1.5" title="Auto-Tempo Speed Ladder: Bumps +4 BPM every 4 clean bars in Drills">
+              <i class="fa-solid fa-arrow-trend-up text-[11px]"></i>
+              <span>Speed Ladder</span>
+            </button>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- 3. Woodshed Sub-Navigation Tabs -->
+      <div class="grid grid-cols-2 sm:grid-cols-4 gap-2 font-mono text-xs">
+        <button data-wstab="curriculum" class="ws-subtab active p-3 rounded-xl bg-[#15120f] border border-stone-800 text-stone-300 font-semibold flex items-center justify-center gap-2">
+          <i class="fa-solid fa-graduation-cap text-amber-400"></i>
+          <span>Guided Lessons (24)</span>
+        </button>
+        <button data-wstab="speed" class="ws-subtab p-3 rounded-xl bg-[#15120f] border border-stone-800 text-stone-300 font-semibold flex items-center justify-center gap-2">
+          <i class="fa-solid fa-bolt text-sky-400"></i>
+          <span>Speed &amp; Technique Lab</span>
+        </button>
+        <button data-wstab="progressions" class="ws-subtab p-3 rounded-xl bg-[#15120f] border border-stone-800 text-stone-300 font-semibold flex items-center justify-center gap-2">
+          <i class="fa-solid fa-layer-group text-emerald-400"></i>
+          <span>CAGED Progressions (18)</span>
+        </button>
+        <button data-wstab="chords" class="ws-subtab p-3 rounded-xl bg-[#15120f] border border-stone-800 text-stone-300 font-semibold flex items-center justify-center gap-2">
+          <i class="fa-solid fa-book-open text-purple-400"></i>
+          <span>All Chords Explorer</span>
+        </button>
+      </div>
+
+      <!-- 4. Dynamic Woodshed Panels -->
+      <div id="ws-panel-curriculum"></div>
+      <div id="ws-panel-speed" class="hidden"></div>
+      <div id="ws-panel-progressions" class="hidden"></div>
+      <div id="ws-panel-chords" class="hidden"></div>
+
+    </div>
 
   </main>
 
@@ -585,6 +766,70 @@
     </div>
   </div>
 
+  <!-- Woodshed Save Vault & Time-Machine Restore Modal -->
+  <div id="ws-timemachine-modal" class="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/80 backdrop-blur-sm hidden">
+    <div class="relative bg-[#14110e] border border-amber-500/35 rounded-2xl max-w-2xl w-full p-6 space-y-4 shadow-2xl max-h-[90vh] overflow-y-auto custom-scrollbar">
+      <div class="flex items-center justify-between border-b border-stone-800 pb-3">
+        <div class="flex items-center gap-2 text-amber-400 font-mono text-xs uppercase tracking-wider font-bold">
+          <i class="fa-solid fa-clock-rotate-left"></i>
+          <span>Woodshed Family Save Vault &amp; Time-Machine Restore</span>
+        </div>
+        <button id="ws-timemachine-close" class="text-stone-400 hover:text-white p-1" aria-label="Close modal">
+          <i class="fa-solid fa-xmark text-sm"></i>
+        </button>
+      </div>
+      <div id="ws-timemachine-body" class="space-y-4"></div>
+    </div>
+  </div>
+
+  <!-- Woodshed Chromatic Guitar Tuner Modal -->
+  <div id="ws-tuner-modal" class="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/80 backdrop-blur-sm hidden">
+    <div class="relative bg-[#14110e] border border-emerald-500/35 rounded-2xl max-w-md w-full p-6 space-y-5 shadow-2xl text-center">
+      <div class="flex items-center justify-between border-b border-stone-800 pb-3">
+        <div class="flex items-center gap-2 text-emerald-400 font-mono text-xs uppercase tracking-wider font-bold">
+          <i class="fa-solid fa-gauge-high"></i>
+          <span>Chromatic Guitar Tuner</span>
+        </div>
+        <button id="ws-tuner-close" class="text-stone-400 hover:text-white p-1" aria-label="Close tuner">
+          <i class="fa-solid fa-xmark text-sm"></i>
+        </button>
+      </div>
+
+      <div class="space-y-2 py-2">
+        <div id="ws-tuner-note" class="font-display text-5xl font-black text-white">—</div>
+        <div id="ws-tuner-freq" class="font-mono text-xs text-stone-400">440.0 Hz</div>
+        <div id="ws-tuner-string" class="font-mono text-xs text-amber-400 font-bold">Standard Tuning (E A D G B e)</div>
+      </div>
+
+      <div class="px-2 space-y-2">
+        <div class="ws-tuner-track">
+          <div id="ws-tuner-needle" class="ws-tuner-needle"></div>
+        </div>
+        <div class="flex justify-between text-[10px] font-mono text-stone-500">
+          <span>-50c (Flat)</span>
+          <span class="text-emerald-400 font-bold">0c</span>
+          <span>+50c (Sharp)</span>
+        </div>
+      </div>
+
+      <div id="ws-tuner-status" class="text-xs font-mono text-stone-400">
+        Allow microphone access to detect pitch, or pluck reference strings below:
+      </div>
+
+      <div class="pt-2 border-t border-stone-800 space-y-2">
+        <div class="text-[10px] font-mono uppercase tracking-wider text-stone-500">Audition Reference Tuning Tones</div>
+        <div class="grid grid-cols-6 gap-1.5 font-mono text-xs">
+          <button data-ref-string-midi="40" class="py-2 rounded-lg bg-stone-900 hover:bg-amber-500 hover:text-stone-950 border border-stone-800 font-bold">6E</button>
+          <button data-ref-string-midi="45" class="py-2 rounded-lg bg-stone-900 hover:bg-amber-500 hover:text-stone-950 border border-stone-800 font-bold">5A</button>
+          <button data-ref-string-midi="50" class="py-2 rounded-lg bg-stone-900 hover:bg-amber-500 hover:text-stone-950 border border-stone-800 font-bold">4D</button>
+          <button data-ref-string-midi="55" class="py-2 rounded-lg bg-stone-900 hover:bg-amber-500 hover:text-stone-950 border border-stone-800 font-bold">3G</button>
+          <button data-ref-string-midi="59" class="py-2 rounded-lg bg-stone-900 hover:bg-amber-500 hover:text-stone-950 border border-stone-800 font-bold">2B</button>
+          <button data-ref-string-midi="64" class="py-2 rounded-lg bg-stone-900 hover:bg-amber-500 hover:text-stone-950 border border-stone-800 font-bold">1e</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
   <!-- Footer -->
   <footer class="footer-section border-t border-stone-800/80 bg-[#0a0807] py-8 mt-12">
     <div class="max-w-[1720px] mx-auto px-4 sm:px-6 lg:px-8 xl:px-12 flex flex-col sm:flex-row items-center justify-between gap-4 font-mono text-xs text-stone-400">
@@ -602,6 +847,9 @@
   </footer>
 
   <!-- Scripts -->
-  <script src="assets/js/practice.js?v=20261220_S16"></script>
+  <script src="assets/js/practice.js?v=20261231_WS1"></script>
+  <script src="assets/js/woodshed-data.js?v=20261231_WS1"></script>
+  <script src="assets/js/woodshed-audio.js?v=20261231_WS1"></script>
+  <script src="assets/js/woodshed.js?v=20261231_WS1"></script>
 </body>
 </html>
