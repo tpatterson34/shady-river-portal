@@ -10,7 +10,7 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://tpatterson34.github.io/the-shady-river-bard/">
   <meta property="og:title" content="The Shady River Bard — Discography & Incubator Vault">
-  <meta property="og:description" content="Explore 29 released concept albums with full liner notes, 17 standalone singles, and 18 unreleased incubator projects. Vote on what we record next.">
+  <meta property="og:description" content="Explore 29 released concept albums with full liner notes, 17 standalone singles, and 19 unreleased incubator projects. Vote on what we record next.">
   <meta property="og:image" content="https://tpatterson34.github.io/the-shady-river-bard/assets/covers/album-01.jpg">
   <meta name="twitter:card" content="summary_large_image">
   
@@ -19,7 +19,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
   <script src="https://cdn.tailwindcss.com"></script>
-  <script src="data/albums-data.js?v=20261226"></script>
+  <script src="data/albums-data.js?v=20261230_19"></script>
   <script>
     tailwind.config = {
       darkMode: 'class',
@@ -284,7 +284,7 @@
           <div class="text-[10px] font-mono text-stone-400 mt-0.5">Full Concept Records</div>
         </button>
         <button type="button" onclick="switchSection('vault'); document.getElementById('main-content').scrollIntoView({behavior:'smooth'});" class="text-left bg-soil-800/70 hover:bg-soil-700/80 border border-white/10 hover:border-amber-400/50 rounded-xl p-3.5 sm:p-4 transition-all group">
-          <div class="text-2xl sm:text-3xl font-serif font-bold text-amber-400" id="stat-vault">18</div>
+          <div class="text-2xl sm:text-3xl font-serif font-bold text-amber-400" id="stat-vault">19</div>
           <div class="text-[11px] sm:text-xs text-stone-300 uppercase tracking-wider mt-0.5 font-semibold">Incubator Concepts</div>
           <div class="text-[10px] font-mono text-stone-400 mt-0.5">Studio Laboratory Vault</div>
         </button>
@@ -1095,7 +1095,7 @@
         if (window.CATALOG || window.BARD_CATALOG || window.DISCOGRAPHY_DATA) {
           catalog = window.CATALOG || window.BARD_CATALOG || window.DISCOGRAPHY_DATA;
         } else {
-          const res = await fetch('data/albums.json?v=20261226');
+          const res = await fetch('data/albums.json?v=20261230_19');
           catalog = await res.json();
         }
 

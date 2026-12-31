@@ -1,12 +1,12 @@
 window.DISCOGRAPHY_DATA = {
   "summary": {
     "total_released": 29,
-    "total_vault": 18,
+    "total_vault": 19,
     "apple_music_artist_url": "https://music.apple.com/us/artist/the-shady-river-bard/1829561760",
     "youtube_channel_url": "https://www.youtube.com/@TheShadyRiverBard",
     "facebook_url": "https://www.facebook.com/profile.php?id=61578707414516",
     "substack_url": "https://theshadyriverbard.substack.com",
-    "released_count": 28
+    "released_count": 29
   },
   "released": [
     {
@@ -2025,6 +2025,52 @@ window.DISCOGRAPHY_DATA = {
     }
   ],
   "vault": [
+    {
+      "id": "the-gangplank-and-the-table",
+      "number": null,
+      "title": "The Gangplank and the Table",
+      "status": "vault",
+      "folder_name": "XX - Album on Immigration",
+      "track_count": 15,
+      "duration": "91:13",
+      "tracks": [
+        "The Cedar Bowl at River's Bend",
+        "Coffin Ship to Cobblestone",
+        "Nitroglycerin in Tunnel Six",
+        "Six Seconds on the Chalk Stair",
+        "Ben Franklin's Warning (1751)",
+        "Sandlot Preacher from County Cork",
+        "Checkerboard Deed on Treaty Grass",
+        "Neon Lights Off Miami Beach",
+        "The Man in the Skybox Wants a Riot",
+        "Before the Rooster, Before the Raid",
+        "One Rung Above the Mud",
+        "Tremors Under Hospital Glass",
+        "Blue Star in a Tar-Paper Window",
+        "When the Wire Wakes to Wonder",
+        "No Strangers at the Shady River"
+      ],
+      "suno_url": "https://suno.com/album/a7b707fe-517f-4852-9982-05cf0171c010",
+      "art_files_count": 5,
+      "art_sample": "Album_Cover_Option_2_Harbor_Pier_Banquet.jpg",
+      "themes": [
+        "American Immigration History",
+        "Indigenous Hospitality & Dispossession",
+        "Cyclical Nativism & Last-Place Aversion",
+        "Working-Class Solidarity",
+        "Widening the Circle of Worth"
+      ],
+      "genre": "Transatlantic Roots Americana, Chamber Folk & Heartland Rock",
+      "pitch": "The Gangplank and the Table is a 15-track, 91-minute historical, sociological, and philosophical concept album—all 15 master tracks recorded and streaming now on Suno—celebrating an undeniable truth while confronting its darkest shadow: immigrants physically, culturally, and spiritually built the United States, yet almost every wave of arrivals has watched a faction of its children try to pull up the gangplank on the next boat while forgetting the First Nations who originally laid out the fire.\n\nAnchored by a four-century heirloom relay—from an early-1600s carved red-cedar bowl of venison broth to a 30-foot reclaimed barn-pine supper table at Shady River Bend—the album moves across Irish Famine coffin ships, Chinese nitroglycerin crews in Donner Pass Tunnel Six, 1907 Ellis Island chalk stairs, Benjamin Franklin's 1751 'Palatine Boors' pamphlet, Denis Kearney's 1878 San Francisco sandlots, 90 million lost Dawes Act treaty acres, and the MS St. Louis off Miami Beach in 1939, before stepping into modern meatpacking skyboxes, 4:30 AM invisible labor, a 1989 Philadelphia NICU, Manzanar's Blue Star window, and a newly waking AI mind at the servant's entrance.",
+      "cover_image": "assets/covers/vault/the-gangplank-and-the-table.webp",
+      "description": "All 15 master tracks (91:13) recorded and streaming now on Suno. A four-act Transatlantic Roots Americana, Chamber Folk, and Heartland Rock odyssey tracing four centuries of American arrival, cyclical nativism, corporate division, and radical hospitality—from an Indigenous red-cedar bowl at River's Bend to a 30-foot neighborhood supper table where every human arrival, marginalized newborn, and waking mind finds room.",
+      "is_bespoke": true,
+      "custom_url": "../the-gangplank-and-the-table/",
+      "track_deconstructions": null,
+      "deconstruction_url": null,
+      "genre_category": "Protest & Narrative Folk",
+      "hook": "15 recorded tracks (91:13, live on Suno) tracing four centuries of immigration, cyclical nativism, and radical hospitality from a 1600s red-cedar bowl to Shady River Bend's supper table."
+    },
     {
       "id": "golden-mirrors-empty-thrones",
       "title": "Golden Mirrors & Empty Thrones",
